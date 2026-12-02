@@ -1,0 +1,1655 @@
+local component = require("component")
+local event = require("event")
+local keyboard = require("keyboard")
+local term = require("term")
+local unicode = require("unicode")
+local nbt = require("nbt")
+
+local data = nbt.patch(component.data)
+local gpu = component.gpu
+
+
+local MC_COLORS = {
+  ["0"] = 0x000000, -- Black
+  ["1"] = 0x0000AA, -- Dark Blue
+  ["2"] = 0x00AA00, -- Dark Green
+  ["3"] = 0x00AAAA, -- Dark Aqua
+  ["4"] = 0xAA0000, -- Dark Red
+  ["5"] = 0xAA00AA, -- Dark Purple
+  ["6"] = 0xFFAA00, -- Gold
+  ["7"] = 0xAAAAAA, -- Gray
+  ["8"] = 0x555555, -- Dark Gray
+  ["9"] = 0x5555FF, -- Blue (e.g., 256k)
+  ["a"] = 0x55FF55, -- Green
+  ["b"] = 0x55FFFF, -- Aqua
+  ["c"] = 0xFF5555, -- Red (e.g., 4096k)
+  ["d"] = 0xFF55FF, -- Light Purple (e.g., 1024k)
+  ["e"] = 0xFFFF55, -- Yellow
+  ["f"] = 0xFFFFFF, -- White
+}
+
+local function stripColors(str)
+  return (str:gsub("§[0-9a-fklmnorA-FKLMNOR]", ""))
+end
+
+local function drawColoredClipped(x, y, maxW, str, defaultColor)
+  local origColor = gpu.getForeground()
+  defaultColor = defaultColor or origColor
+  gpu.setForeground(defaultColor)
+
+  local curX = x
+  local remainingW = maxW
+  local pos = 1
+
+  while pos <= #str and remainingW > 0 do
+    local s, e, code = str:find("§([0-9a-fklmnorA-FKLMNOR])", pos)
+    local chunk = s and str:sub(pos, s - 1) or str:sub(pos)
+
+    if #chunk > 0 then
+      local charLen = unicode.len(chunk)
+      if charLen > remainingW then
+        chunk = unicode.sub(chunk, 1, remainingW)
+        charLen = remainingW
+      end
+      gpu.set(curX, y, chunk)
+      curX = curX + charLen
+      remainingW = remainingW - charLen
+    end
+
+    if not s then
+      break
+    end
+
+    code = code:lower()
+    if code == "r" then
+      gpu.setForeground(defaultColor)
+    elseif MC_COLORS[code] then
+      gpu.setForeground(MC_COLORS[code])
+    end
+
+    pos = e + 1
+  end
+
+  gpu.setForeground(origColor)
+  return curX - x
+end
+
+local function isStorageCell(cell)
+  if not cell or not cell.name then
+    return false
+  end
+  local name = cell.name:lower()
+  return name:find("storagecell", 1, true) ~= nil
+      or name:find("storage.fluid", 1, true) ~= nil
+      or name:find("fluid_storage", 1, true) ~= nil
+      or name:find("storage.essentia", 1, true) ~= nil
+      or name:find("essentia_storage", 1, true) ~= nil
+      or name:find("storage.physical", 1, true) ~= nil
+end
+
+local function skipWhitespace(str, pos)
+  while pos <= #str do
+    local byte = str:byte(pos)
+    if byte ~= 32 and byte ~= 9 and byte ~= 10 and byte ~= 13 then
+      break
+    end
+    pos = pos + 1
+  end
+  return pos
+end
+
+local LUA_ESCAPES = {
+  a = "\a",
+  b = "\b",
+  f = "\f",
+  n = "\n",
+  r = "\r",
+  t = "\t",
+  v = "\v",
+  ["\\"] = "\\",
+  ['"'] = '"',
+}
+
+local function readLuaString(str, pos)
+  if str:sub(pos, pos) ~= '"' then
+    return nil
+  end
+
+  local start = pos + 1
+  pos = start
+  local parts = nil
+
+  while pos <= #str do
+    local char = str:sub(pos, pos)
+    if char == '"' then
+      if not parts then
+        return str:sub(start, pos - 1), pos + 1
+      end
+      parts[#parts + 1] = str:sub(start, pos - 1)
+      return table.concat(parts), pos + 1
+    elseif char == "\\" then
+      parts = parts or {}
+      parts[#parts + 1] = str:sub(start, pos - 1)
+      pos = pos + 1
+      local escaped = str:sub(pos, pos)
+      local decoded = LUA_ESCAPES[escaped]
+
+      if decoded then
+        parts[#parts + 1] = decoded
+        pos = pos + 1
+      elseif escaped:match("%d") then
+        local digits = str:sub(pos):match("^(%d%d?%d?)")
+        local code = tonumber(digits)
+        if not code or code > 255 then
+          return nil
+        end
+        parts[#parts + 1] = string.char(code)
+        pos = pos + #digits
+      else
+        return nil
+      end
+      start = pos
+    else
+      pos = pos + 1
+local function skipWhitespace(str, pos)
+  while pos <= #str do
+    local byte = str:byte(pos)
+    if byte ~= 32 and byte ~= 9 and byte ~= 10 and byte ~= 13 then
+      break
+    end
+    pos = pos + 1
+  end
+  return pos
+end
+
+local LUA_ESCAPES = {
+  a = "\a",
+  b = "\b",
+  f = "\f",
+  n = "\n",
+  r = "\r",
+  t = "\t",
+  v = "\v",
+  ["\\"] = "\\",
+  ['"'] = '"',
+}
+
+local function readLuaString(str, pos)
+  if str:sub(pos, pos) ~= '"' then
+    return nil
+  end
+
+  local start = pos + 1
+  pos = start
+  local parts = nil
+
+  while pos <= #str do
+    local char = str:sub(pos, pos)
+    if char == '"' then
+      if not parts then
+        return str:sub(start, pos - 1), pos + 1
+      end
+      parts[#parts + 1] = str:sub(start, pos - 1)
+      return table.concat(parts), pos + 1
+    elseif char == "\\" then
+      parts = parts or {}
+      parts[#parts + 1] = str:sub(start, pos - 1)
+      pos = pos + 1
+      local escaped = str:sub(pos, pos)
+      local decoded = LUA_ESCAPES[escaped]
+
+      if decoded then
+        parts[#parts + 1] = decoded
+        pos = pos + 1
+      elseif escaped:match("%d") then
+        local digits = str:sub(pos):match("^(%d%d?%d?)")
+        local code = tonumber(digits)
+        if not code or code > 255 then
+          return nil
+        end
+        parts[#parts + 1] = string.char(code)
+        pos = pos + #digits
+      else
+        return nil
+      end
+      start = pos
+    else
+      pos = pos + 1
+    end
+  end
+
+  return nil
+end
+
+local function parseHashmapEntry(line, wanted)
+  local pos = skipWhitespace(line, 1)
+  if line:sub(pos, pos) ~= "[" then
+    return nil
+  end
+
+  local key
+  key, pos = readLuaString(line, pos + 1)
+  if not key then
+    return nil
+  end
+
+  pos = skipWhitespace(line, pos)
+  if line:sub(pos, pos) ~= "]" then
+    return nil
+  end
+  pos = skipWhitespace(line, pos + 1)
+  if line:sub(pos, pos) ~= "=" then
+    return nil
+  end
+  pos = skipWhitespace(line, pos + 1)
+
+  if not wanted[key] then
+    return key
+  end
+
+  local value
+  value = readLuaString(line, pos)
+  return key, value
+end
+
+local function scanHashmap(filename, wanted, onMatch, stopWhenFound)
+  local file = io.open(filename, "r") or io.open("/home/" .. filename, "r")
+  if not file then
+    return false
+  end
+
+  local remaining = 0
+  for _ in pairs(wanted) do
+    remaining = remaining + 1
+  end
+
+  local lineNum = 0
+  for line in file:lines() do
+    local key, value = parseHashmapEntry(line, wanted)
+    if key and value ~= nil and wanted[key] then
+      onMatch(key, value)
+      if stopWhenFound then
+        wanted[key] = nil
+        remaining = remaining - 1
+        if remaining == 0 then
+          break
+        end
+      end
+    end
+    lineNum = lineNum + 1
+    if lineNum % 5000 == 0 then
+      os.sleep(0)
+    end
+  end
+  file:close()
+  return true
+end
+
+local function addFluidItem(cellData, slotKey, rawFluid, neededFluids, mode, fieldPrefix)
+  local lookup = rawFluid:match("^%s*(.-)%s*$")
+  neededFluids[lookup] = true
+  table.insert(cellData.items, {
+    slot = tostring(slotKey),
+    key = rawFluid,
+    fluidLookup = lookup,
+    fluidMode = mode,
+    fluidField = fieldPrefix,
+    noIdSuffix = true,
+  })
+end
+  return nil
+end
+
+local function parseHashmapEntry(line, wanted)
+  local pos = skipWhitespace(line, 1)
+  if line:sub(pos, pos) ~= "[" then
+    return nil
+  end
+
+  local key
+  key, pos = readLuaString(line, pos + 1)
+  if not key then
+    return nil
+  end
+
+  pos = skipWhitespace(line, pos)
+  if line:sub(pos, pos) ~= "]" then
+    return nil
+  end
+  pos = skipWhitespace(line, pos + 1)
+  if line:sub(pos, pos) ~= "=" then
+    return nil
+  end
+  pos = skipWhitespace(line, pos + 1)
+
+  if not wanted[key] then
+    return key
+  end
+
+  local value
+  value = readLuaString(line, pos)
+  return key, value
+end
+
+local function scanHashmap(filename, wanted, onMatch, stopWhenFound)
+  local file = io.open(filename, "r") or io.open("/home/" .. filename, "r")
+  if not file then
+    return false
+  end
+
+  local remaining = 0
+  for _ in pairs(wanted) do
+    remaining = remaining + 1
+  end
+
+  local lineNum = 0
+  for line in file:lines() do
+    local key, value = parseHashmapEntry(line, wanted)
+    if key and value ~= nil and wanted[key] then
+      onMatch(key, value)
+      if stopWhenFound then
+        wanted[key] = nil
+        remaining = remaining - 1
+        if remaining == 0 then
+          break
+        end
+      end
+    end
+    lineNum = lineNum + 1
+    if lineNum % 5000 == 0 then
+      os.sleep(0)
+    end
+  end
+  file:close()
+  return true
+end
+
+local function addFluidItem(cellData, slotKey, rawFluid, neededFluids, mode, fieldPrefix)
+  local lookup = rawFluid:match("^%s*(.-)%s*$")
+  neededFluids[lookup] = true
+  table.insert(cellData.items, {
+    slot = tostring(slotKey),
+    key = rawFluid,
+    fluidLookup = lookup,
+    fluidMode = mode,
+    fluidField = fieldPrefix,
+    noIdSuffix = true,
+  })
+end
+
+local function parsePartitionEntry(slotKey, entry, cellData, needed,
+    resolvedCache, neededFluids)
+local function parsePartitionEntry(slotKey, entry, cellData, needed,
+    resolvedCache, neededFluids)
+  if type(entry) == "string" and entry ~= "" then
+    cellData.unpartitioned = false
+    local clean = entry:match("^%s*(.-)%s*$")
+    addFluidItem(cellData, slotKey, clean, neededFluids, "filter")
+    addFluidItem(cellData, slotKey, clean, neededFluids, "filter")
+    return
+  end
+
+  if type(entry) ~= "table" then
+    return
+  end
+
+  local eTag = type(entry.tag) == "table" and entry.tag or entry
+  local fluidName = eTag.FluidName or eTag.fluidName or eTag.fluid
+    or (type(eTag.Fluid) == "string" and eTag.Fluid)
+    or (type(eTag.Fluid) == "table" and (eTag.Fluid.FluidName or eTag.Fluid.name))
+  local aspectName = eTag.AspectTag or eTag.aspectTag or eTag.Aspect or eTag.aspect
+  local gasName = eTag.GasName or eTag.gasName or eTag.Gas or eTag.gas
+
+  if type(fluidName) == "string" and fluidName ~= "" then
+    cellData.unpartitioned = false
+    addFluidItem(cellData, slotKey, fluidName, neededFluids, "fluid")
+    addFluidItem(cellData, slotKey, fluidName, neededFluids, "fluid")
+  elseif type(aspectName) == "string" and aspectName ~= "" then
+    cellData.unpartitioned = false
+    table.insert(cellData.items, {
+      slot = tostring(slotKey),
+      key = "aspect:" .. aspectName,
+      name = "Essentia: " .. aspectName,
+      noIdSuffix = true,
+    })
+  elseif type(gasName) == "string" and gasName ~= "" then
+    cellData.unpartitioned = false
+    addFluidItem(cellData, slotKey, gasName, neededFluids, "gas")
+    addFluidItem(cellData, slotKey, gasName, neededFluids, "gas")
+  elseif entry.id then
+    cellData.unpartitioned = false
+    local key = string.format("%d:%d", entry.id, entry.Damage or 0)
+    if not resolvedCache[key] then
+      needed[key] = true
+    end
+    table.insert(cellData.items, { slot = tostring(slotKey), key = key })
+  else
+    for k, v in pairs(eTag) do
+      if type(v) == "string" and v ~= "" then
+        cellData.unpartitioned = false
+        local fieldPrefix = tostring(k) .. ":"
+        addFluidItem(cellData, slotKey, v, neededFluids, "field", fieldPrefix)
+        local fieldPrefix = tostring(k) .. ":"
+        addFluidItem(cellData, slotKey, v, neededFluids, "field", fieldPrefix)
+        return
+      end
+    end
+  end
+end
+
+-- Persistent in-memory cache 
+-- Persistent in-memory cache 
+local resolvedCache = {}
+local fluidNameCache = {}
+local fluidNameCache = {}
+local transposers = {}
+local totalCells = 0
+local defaultExpanded = true
+local hasScannedOnce = false
+local hashmapWarning = nil
+local hashmapWarning = nil
+
+local function setStatusFooter(msg)
+  local w, h = gpu.getResolution()
+  gpu.setBackground(0x1E2436)
+  gpu.setForeground(0xFFFF55)
+  gpu.fill(1, h, w, 1, " ")
+  gpu.set(1, h, unicode.sub(msg, 1, w))
+  gpu.setBackground(0x000000)
+end
+
+local function findOreDict(tag)
+  local oreDict = tag.oreFilter or tag.OreFilter or tag.ore
+    or tag.oredict or tag.OreDict
+  if oreDict ~= nil then
+    return oreDict
+  end
+
+  for key, value in pairs(tag) do
+    if type(value) == "string" and tostring(key):lower():find("ore", 1, true) then
+      return value
+    end
+  end
+end
+local function findOreDict(tag)
+  local oreDict = tag.oreFilter or tag.OreFilter or tag.ore
+    or tag.oredict or tag.OreDict
+  if oreDict ~= nil then
+    return oreDict
+  end
+
+  for key, value in pairs(tag) do
+    if type(value) == "string" and tostring(key):lower():find("ore", 1, true) then
+      return value
+    end
+  end
+end
+
+local function parseCellTag(tag, cellData, needed, neededFluids)
+  for key, value in pairs(tag) do
+    if type(value) == "string" and value ~= "" then
+      local name = tostring(key)
+      if name:find("Aspect", 1, true) then
+        cellData.unpartitioned = false
+        table.insert(cellData.items, {
+          slot = name,
+          key = "aspect:" .. value,
+          name = "Essentia: " .. value,
+          noIdSuffix = true,
+        })
+      elseif name:match("^[Ff]ilter%d+$") or name:match("^[Ff]luid%d+$") then
+        local slot = name:match("(%d+)$")
+        cellData.unpartitioned = false
+        addFluidItem(cellData, "#" .. slot, value, neededFluids, "fluid")
+      end
+    end
+  end
+local function parseCellTag(tag, cellData, needed, neededFluids)
+  for key, value in pairs(tag) do
+    if type(value) == "string" and value ~= "" then
+      local name = tostring(key)
+      if name:find("Aspect", 1, true) then
+        cellData.unpartitioned = false
+        table.insert(cellData.items, {
+          slot = name,
+          key = "aspect:" .. value,
+          name = "Essentia: " .. value,
+          noIdSuffix = true,
+        })
+      elseif name:match("^[Ff]ilter%d+$") or name:match("^[Ff]luid%d+$") then
+        local slot = name:match("(%d+)$")
+        cellData.unpartitioned = false
+        addFluidItem(cellData, "#" .. slot, value, neededFluids, "fluid")
+      end
+    end
+  end
+
+  local filterTables = {
+    tag.list, tag.Filter, tag.filter, tag.Partition,
+    tag.partition, tag.Aspects, tag.aspects,
+  }
+  for _, filterTable in ipairs(filterTables) do
+    if type(filterTable) == "table" then
+      for slot, entry in pairs(filterTable) do
+        parsePartitionEntry(slot, entry, cellData, needed,
+          resolvedCache, neededFluids)
+      end
+    end
+  end
+  local filterTables = {
+    tag.list, tag.Filter, tag.filter, tag.Partition,
+    tag.partition, tag.Aspects, tag.aspects,
+  }
+  for _, filterTable in ipairs(filterTables) do
+    if type(filterTable) == "table" then
+      for slot, entry in pairs(filterTable) do
+        parsePartitionEntry(slot, entry, cellData, needed,
+          resolvedCache, neededFluids)
+      end
+    end
+  end
+
+  if cellData.unpartitioned then
+    local extraKeys = {}
+    for key, value in pairs(tag) do
+      local name = tostring(key)
+      local emptyList = name == "list" and type(value) == "table" and next(value) == nil
+      local emptyFilter = (name:match("^[Ff]ilter%d+$") or name:match("^[Ff]luid%d+$"))
+        and value == ""
+      if name ~= "it" and name ~= "ic" and name ~= "et" and name ~= "ec"
+          and name ~= "upgrades" and name ~= "FuzzyMode"
+          and not emptyList and not emptyFilter
+          and not name:match("^[#@]%d+$") then
+        table.insert(extraKeys, name)
+      end
+    end
+    if #extraKeys > 0 then
+      table.sort(extraKeys)
+      cellData.unknownNbtKeys = table.concat(extraKeys, ", ")
+    end
+  end
+end
+
+local function scanTransposer(addr, previousExpansion, needed, neededFluids)
+  local tp = component.proxy(addr)
+  local tpData = { id = addr, cells = {} }
+
+  for side = 0, 5 do
+    if tp.getInventorySize(side) == 10 then
+      local stacks = tp.getAllStacks and tp.getAllStacks(side)
+      local rawStacks = stacks and stacks.getAll() or nil
+      local offset = (rawStacks and rawStacks[0] ~= nil) and -1 or 0
+
+      for slot = 1, 10 do
+        local cell = rawStacks and rawStacks[slot + offset] or tp.getStackInSlot(side, slot)
+        if cell and cell.name and not cell.tag then
+          cell = tp.getStackInSlot(side, slot) or cell
+        end
+
+        if isStorageCell(cell) then
+          local tag = cell.tag and data.decodeNBT(cell.tag) or nil
+          local oreDict = type(tag) == "table" and findOreDict(tag) or nil
+          local stateKey = addr .. ":" .. side .. ":" .. slot
+          local expanded = previousExpansion[stateKey]
+          if expanded == nil then
+            expanded = defaultExpanded
+          end
+          local label = cell.label or cell.name
+          local cellData = {
+            side = side,
+            slot = slot,
+            label = label,
+            plainLabel = stripColors(label),
+            oreDict = oreDict,
+            items = {},
+            unpartitioned = oreDict == nil,
+            expanded = expanded,
+          }
+
+          if type(tag) == "table" then
+            parseCellTag(tag, cellData, needed, neededFluids)
+          end
+  if cellData.unpartitioned then
+    local extraKeys = {}
+    for key, value in pairs(tag) do
+      local name = tostring(key)
+      local emptyList = name == "list" and type(value) == "table" and next(value) == nil
+      local emptyFilter = (name:match("^[Ff]ilter%d+$") or name:match("^[Ff]luid%d+$"))
+        and value == ""
+      if name ~= "it" and name ~= "ic" and name ~= "et" and name ~= "ec"
+          and name ~= "upgrades" and name ~= "FuzzyMode"
+          and not emptyList and not emptyFilter
+          and not name:match("^[#@]%d+$") then
+        table.insert(extraKeys, name)
+      end
+    end
+    if #extraKeys > 0 then
+      table.sort(extraKeys)
+      cellData.unknownNbtKeys = table.concat(extraKeys, ", ")
+    end
+  end
+end
+
+local function scanTransposer(addr, previousExpansion, needed, neededFluids)
+  local tp = component.proxy(addr)
+  local tpData = { id = addr, cells = {} }
+
+  for side = 0, 5 do
+    if tp.getInventorySize(side) == 10 then
+      local stacks = tp.getAllStacks and tp.getAllStacks(side)
+      local rawStacks = stacks and stacks.getAll() or nil
+      local offset = (rawStacks and rawStacks[0] ~= nil) and -1 or 0
+
+      for slot = 1, 10 do
+        local cell = rawStacks and rawStacks[slot + offset] or tp.getStackInSlot(side, slot)
+        if cell and cell.name and not cell.tag then
+          cell = tp.getStackInSlot(side, slot) or cell
+        end
+
+        if isStorageCell(cell) then
+          local tag = cell.tag and data.decodeNBT(cell.tag) or nil
+          local oreDict = type(tag) == "table" and findOreDict(tag) or nil
+          local stateKey = addr .. ":" .. side .. ":" .. slot
+          local expanded = previousExpansion[stateKey]
+          if expanded == nil then
+            expanded = defaultExpanded
+          end
+          local label = cell.label or cell.name
+          local cellData = {
+            side = side,
+            slot = slot,
+            label = label,
+            plainLabel = stripColors(label),
+            oreDict = oreDict,
+            items = {},
+            unpartitioned = oreDict == nil,
+            expanded = expanded,
+          }
+
+          if type(tag) == "table" then
+            parseCellTag(tag, cellData, needed, neededFluids)
+          end
+
+          table.sort(cellData.items, function(a, b)
+            local na = tonumber(a.slot:match("(%d+)"))
+            local nb = tonumber(b.slot:match("(%d+)"))
+            if na and nb then
+              return na < nb
+            end
+            return a.slot < b.slot
+          end)
+          table.insert(tpData.cells, cellData)
+        end
+      end
+    end
+  end
+
+  return tpData
+end
+
+local function resolveItemNames(needed, isRefresh)
+  local count = 0
+  for _ in pairs(needed) do
+    count = count + 1
+  end
+  if count == 0 then
+    return
+  end
+
+  local message = string.format("Resolving %d new item IDs...", count)
+  if isRefresh then
+    setStatusFooter(" " .. message)
+  else
+    print(message)
+  end
+
+  local opened = scanHashmap("itempanel.lua", needed, function(key, name)
+    resolvedCache[key] = name
+  end, true)
+  if not opened then
+    hashmapWarning = "itempanel.lua unavailable; item names may be unknown."
+  end
+end
+
+local function resolveFluidNames(neededFluids)
+  local exactRequests = {}
+  local lowerRequests = {}
+  local wanted = {}
+
+  for raw in pairs(neededFluids) do
+    if not fluidNameCache[raw] then
+      wanted[raw] = true
+      local exact = exactRequests[raw] or {}
+      exact[#exact + 1] = raw
+      exactRequests[raw] = exact
+
+      local lower = raw:lower()
+      if lower ~= raw then
+        wanted[lower] = true
+        local fallback = lowerRequests[lower] or {}
+        fallback[#fallback + 1] = raw
+        lowerRequests[lower] = fallback
+      end
+    end
+  end
+
+  if not next(wanted) then
+    return
+  end
+
+  local opened = scanHashmap("fluid.lua", wanted, function(key, name)
+    local exact = exactRequests[key]
+    if exact then
+      for _, raw in ipairs(exact) do
+        fluidNameCache[raw] = { name = name, exact = true }
+      end
+    end
+
+    local fallback = lowerRequests[key]
+    if fallback then
+      for _, raw in ipairs(fallback) do
+        local cached = fluidNameCache[raw]
+        if not cached or not cached.exact then
+          fluidNameCache[raw] = { name = name, exact = false }
+        end
+      end
+    end
+  end, false)
+  if not opened then
+    hashmapWarning = hashmapWarning
+      and (hashmapWarning .. " fluid.lua unavailable; fluid names remain raw.")
+      or "fluid.lua unavailable; fluid names remain raw."
+  end
+end
+
+local function resolveCellItems(cells, neededFluids)
+  local activeItemKeys = {}
+  for _, tp in ipairs(cells) do
+    for _, cell in ipairs(tp.cells) do
+      for _, item in ipairs(cell.items) do
+        if item.fluidLookup then
+          local fluidInfo = fluidNameCache[item.fluidLookup]
+          local displayName = fluidInfo and fluidInfo.name or item.key
+          if item.fluidMode == "filter" then
+            item.key = (fluidInfo and "fluid:" or "filter:") .. item.key
+            item.name = fluidInfo and ("Fluid: " .. displayName) or displayName
+          elseif item.fluidMode == "field" then
+            item.key = (fluidInfo and "fluid:" or item.fluidField) .. item.key
+            item.name = fluidInfo and ("Fluid: " .. displayName)
+              or (item.fluidField .. " " .. displayName)
+          elseif item.fluidMode == "gas" then
+            item.key = "gas:" .. item.key
+            item.name = "Gas: " .. displayName
+          else
+            item.key = "fluid:" .. item.key
+            item.name = "Fluid: " .. displayName
+          end
+          item.fluidLookup = nil
+          item.fluidMode = nil
+          item.fluidField = nil
+        else
+          activeItemKeys[item.key] = true
+          if not item.name then
+            item.name = resolvedCache[item.key] or "Unknown Item"
+          table.sort(cellData.items, function(a, b)
+            local na = tonumber(a.slot:match("(%d+)"))
+            local nb = tonumber(b.slot:match("(%d+)"))
+            if na and nb then
+              return na < nb
+            end
+            return a.slot < b.slot
+          end)
+          table.insert(tpData.cells, cellData)
+        end
+      end
+    end
+  end
+
+  return tpData
+end
+
+local function resolveItemNames(needed, isRefresh)
+  local count = 0
+  for _ in pairs(needed) do
+    count = count + 1
+  end
+  if count == 0 then
+    return
+  end
+
+  local message = string.format("Resolving %d new item IDs...", count)
+  if isRefresh then
+    setStatusFooter(" " .. message)
+  else
+    print(message)
+  end
+
+  local opened = scanHashmap("itempanel.lua", needed, function(key, name)
+    resolvedCache[key] = name
+  end, true)
+  if not opened then
+    hashmapWarning = "itempanel.lua unavailable; item names may be unknown."
+  end
+end
+
+local function resolveFluidNames(neededFluids)
+  local exactRequests = {}
+  local lowerRequests = {}
+  local wanted = {}
+
+  for raw in pairs(neededFluids) do
+    if not fluidNameCache[raw] then
+      wanted[raw] = true
+      local exact = exactRequests[raw] or {}
+      exact[#exact + 1] = raw
+      exactRequests[raw] = exact
+
+      local lower = raw:lower()
+      if lower ~= raw then
+        wanted[lower] = true
+        local fallback = lowerRequests[lower] or {}
+        fallback[#fallback + 1] = raw
+        lowerRequests[lower] = fallback
+      end
+    end
+  end
+
+  if not next(wanted) then
+    return
+  end
+
+  local opened = scanHashmap("fluid.lua", wanted, function(key, name)
+    local exact = exactRequests[key]
+    if exact then
+      for _, raw in ipairs(exact) do
+        fluidNameCache[raw] = { name = name, exact = true }
+      end
+    end
+
+    local fallback = lowerRequests[key]
+    if fallback then
+      for _, raw in ipairs(fallback) do
+        local cached = fluidNameCache[raw]
+        if not cached or not cached.exact then
+          fluidNameCache[raw] = { name = name, exact = false }
+        end
+      end
+    end
+  end, false)
+  if not opened then
+    hashmapWarning = hashmapWarning
+      and (hashmapWarning .. " fluid.lua unavailable; fluid names remain raw.")
+      or "fluid.lua unavailable; fluid names remain raw."
+  end
+end
+
+local function resolveCellItems(cells, neededFluids)
+  local activeItemKeys = {}
+  for _, tp in ipairs(cells) do
+    for _, cell in ipairs(tp.cells) do
+      for _, item in ipairs(cell.items) do
+        if item.fluidLookup then
+          local fluidInfo = fluidNameCache[item.fluidLookup]
+          local displayName = fluidInfo and fluidInfo.name or item.key
+          if item.fluidMode == "filter" then
+            item.key = (fluidInfo and "fluid:" or "filter:") .. item.key
+            item.name = fluidInfo and ("Fluid: " .. displayName) or displayName
+          elseif item.fluidMode == "field" then
+            item.key = (fluidInfo and "fluid:" or item.fluidField) .. item.key
+            item.name = fluidInfo and ("Fluid: " .. displayName)
+              or (item.fluidField .. " " .. displayName)
+          elseif item.fluidMode == "gas" then
+            item.key = "gas:" .. item.key
+            item.name = "Gas: " .. displayName
+          else
+            item.key = "fluid:" .. item.key
+            item.name = "Fluid: " .. displayName
+          end
+          item.fluidLookup = nil
+          item.fluidMode = nil
+          item.fluidField = nil
+        else
+          activeItemKeys[item.key] = true
+          if not item.name then
+            item.name = resolvedCache[item.key] or "Unknown Item"
+          end
+        end
+      end
+    end
+  end
+
+  for key in pairs(resolvedCache) do
+    if not activeItemKeys[key] then
+      resolvedCache[key] = nil
+    end
+  end
+  for raw in pairs(fluidNameCache) do
+    if not neededFluids[raw] then
+      fluidNameCache[raw] = nil
+    end
+  end
+end
+
+local function scanNetwork(isRefresh)
+  local previousExpansion = {}
+  for _, tp in ipairs(transposers) do
+    for _, cell in ipairs(tp.cells) do
+      previousExpansion[tp.id .. ":" .. cell.side .. ":" .. cell.slot] = cell.expanded
+    end
+  end
+
+  hashmapWarning = nil
+  if isRefresh then
+    setStatusFooter(" Refreshing Transposers...")
+  else
+    print("Scanning Transposers...")
+  end
+
+  local needed = {}
+  local neededFluids = {}
+  local newTransposers = {}
+  local newTotalCells = 0
+  local transposerCount = 0
+
+  for address in component.list("transposer") do
+    local tpData = scanTransposer(address, previousExpansion, needed, neededFluids)
+  end
+
+  for key in pairs(resolvedCache) do
+    if not activeItemKeys[key] then
+      resolvedCache[key] = nil
+    end
+  end
+  for raw in pairs(fluidNameCache) do
+    if not neededFluids[raw] then
+      fluidNameCache[raw] = nil
+    end
+  end
+end
+
+local function scanNetwork(isRefresh)
+  local previousExpansion = {}
+  for _, tp in ipairs(transposers) do
+    for _, cell in ipairs(tp.cells) do
+      previousExpansion[tp.id .. ":" .. cell.side .. ":" .. cell.slot] = cell.expanded
+    end
+  end
+
+  hashmapWarning = nil
+  if isRefresh then
+    setStatusFooter(" Refreshing Transposers...")
+  else
+    print("Scanning Transposers...")
+  end
+
+  local needed = {}
+  local neededFluids = {}
+  local newTransposers = {}
+  local newTotalCells = 0
+  local transposerCount = 0
+
+  for address in component.list("transposer") do
+    local tpData = scanTransposer(address, previousExpansion, needed, neededFluids)
+    if #tpData.cells > 0 then
+      table.insert(newTransposers, tpData)
+      newTotalCells = newTotalCells + #tpData.cells
+      newTotalCells = newTotalCells + #tpData.cells
+    end
+
+    transposerCount = transposerCount + 1
+    if transposerCount % 10 == 0 then
+    transposerCount = transposerCount + 1
+    if transposerCount % 10 == 0 then
+      os.sleep(0)
+    end
+  end
+
+  if not hasScannedOnce then
+    defaultExpanded = newTotalCells <= 25
+    defaultExpanded = newTotalCells <= 25
+    for _, tp in ipairs(newTransposers) do
+      for _, cell in ipairs(tp.cells) do
+        cell.expanded = defaultExpanded
+      end
+    end
+    hasScannedOnce = true
+  end
+
+  resolveItemNames(needed, isRefresh)
+  resolveFluidNames(neededFluids)
+  resolveCellItems(newTransposers, neededFluids)
+  resolveItemNames(needed, isRefresh)
+  resolveFluidNames(neededFluids)
+  resolveCellItems(newTransposers, neededFluids)
+
+  transposers = newTransposers
+  totalCells = newTotalCells
+end
+
+-- Interactive TUI State & Rendering
+local filterText = ""
+local searching = false
+local scrollOffset = 1
+local matchedTransposers = {}
+local totalLineCount = 0
+local visibleRows = {}
+local matchedTransposers = {}
+local totalLineCount = 0
+local visibleRows = {}
+local visibleCellCount = 0
+
+local function cellMatches(tp, cell, q)
+  if q == "" then
+    return true
+  end
+  if tp.id:lower():find(q, 1, true) then
+    return true
+  end
+  if cell.plainLabel:lower():find(q, 1, true) then
+    return true
+  end
+  if cell.oreDict and cell.oreDict:lower():find(q, 1, true) then
+    return true
+  end
+  if cell.unknownNbtKeys and cell.unknownNbtKeys:lower():find(q, 1, true) then
+    return true
+  end
+  for _, item in ipairs(cell.items) do
+    if item.name:lower():find(q, 1, true) or item.key:lower():find(q, 1, true) then
+      return true
+    end
+  end
+  return false
+end
+
+local function cellIsExpanded(cell, query)
+  return query ~= "" or cell.expanded
+end
+
+local function expandedDetailCount(cell)
+  if cell.unknownNbtKeys or cell.unpartitioned then
+    return 1
+  end
+  return (cell.oreDict ~= nil and 1 or 0) + #cell.items
+end
+
+local function rebuildView()
+  matchedTransposers = {}
+local function cellIsExpanded(cell, query)
+  return query ~= "" or cell.expanded
+end
+
+local function expandedDetailCount(cell)
+  if cell.unknownNbtKeys or cell.unpartitioned then
+    return 1
+  end
+  return (cell.oreDict ~= nil and 1 or 0) + #cell.items
+end
+
+local function rebuildView()
+  matchedTransposers = {}
+  visibleCellCount = 0
+  totalLineCount = 0
+  local query = filterText:lower()
+  totalLineCount = 0
+  local query = filterText:lower()
+
+  for _, tp in ipairs(transposers) do
+    local matchedCells
+    if query == "" then
+      matchedCells = tp.cells
+    else
+      matchedCells = {}
+      for _, cell in ipairs(tp.cells) do
+        if cellMatches(tp, cell, query) then
+          table.insert(matchedCells, cell)
+        end
+      end
+      if #matchedCells == #tp.cells then
+        matchedCells = tp.cells
+    local matchedCells
+    if query == "" then
+      matchedCells = tp.cells
+    else
+      matchedCells = {}
+      for _, cell in ipairs(tp.cells) do
+        if cellMatches(tp, cell, query) then
+          table.insert(matchedCells, cell)
+        end
+      end
+      if #matchedCells == #tp.cells then
+        matchedCells = tp.cells
+      end
+    end
+
+    if #matchedCells > 0 then
+      table.insert(matchedTransposers, { transposer = tp, cells = matchedCells })
+      totalLineCount = totalLineCount + 2 + #matchedCells
+      table.insert(matchedTransposers, { transposer = tp, cells = matchedCells })
+      totalLineCount = totalLineCount + 2 + #matchedCells
+      for _, cell in ipairs(matchedCells) do
+        visibleCellCount = visibleCellCount + 1
+        if cellIsExpanded(cell, query) then
+          totalLineCount = totalLineCount + expandedDetailCount(cell)
+        end
+      end
+    end
+  end
+
+  if totalLineCount == 0 then
+    totalLineCount = 1
+  end
+end
+
+local function makeVisibleRow(kind, value, query)
+  if kind == "transposer" then
+    return {
+      kind = "text",
+      text = string.format("Transposer [%s] (%d cells)", value.transposer.id, #value.cells),
+      color = 0x55FFFF,
+    }
+  elseif kind == "cell" then
+    local expanded = cellIsExpanded(value, query)
+    local summary = ""
+    if not expanded then
+      if value.unknownNbtKeys then
+        summary = "  (NBT: " .. value.unknownNbtKeys .. ")"
+      elseif value.unpartitioned then
+        summary = "  (Unpartitioned)"
+      elseif value.oreDict ~= nil then
+        local oreDict = value.oreDict ~= "" and value.oreDict or "Blank OreDict"
+        summary = "  -> OreDict: " .. oreDict
+      else
+        summary = string.format("  (%d entries)", #value.items)
+      end
+    end
+    return {
+      kind = "cell",
+      cell = value,
+      prefix = string.format("  %s [Side %d, Slot %d] ",
+        expanded and "[-]" or "[+]", value.side, value.slot),
+      coloredLabel = value.label,
+      summary = summary,
+    }
+  elseif kind == "unknownNbt" then
+    return { kind = "text", text = "      (Other NBT: " .. value.unknownNbtKeys .. ")", color = 0xFFAA00 }
+  elseif kind == "unpartitioned" then
+    return { kind = "text", text = "      (Unpartitioned)", color = 0x777777 }
+  elseif kind == "oreDict" then
+    local oreDict = value.oreDict ~= "" and value.oreDict or "(Blank OreDict Filter)"
+    return { kind = "text", text = "      OreDict -> " .. oreDict, color = 0xFFAA00 }
+  elseif kind == "item" then
+    local text = value.noIdSuffix
+      and string.format("      %s -> %s", value.slot, value.name)
+      or string.format("      %s -> %s (%s)", value.slot, value.name, value.key)
+    return { kind = "text", text = text, color = 0xCCCCCC }
+  elseif kind == "separator" then
+    return { kind = "text", text = "------------", color = 0x555555 }
+  end
+  return { kind = "text", text = "  No matching cells found.", color = 0xFF5555 }
+end
+
+local function buildVisibleRows(viewHeight)
+  local rows = {}
+  local firstLine = scrollOffset
+  local lastLine = scrollOffset + viewHeight - 1
+  local query = filterText:lower()
+
+  local function addRow(lineNumber, kind, value)
+    if lineNumber >= firstLine and lineNumber <= lastLine then
+      rows[lineNumber - firstLine + 1] = makeVisibleRow(kind, value, query)
+    end
+  end
+        if cellIsExpanded(cell, query) then
+          totalLineCount = totalLineCount + expandedDetailCount(cell)
+        end
+      end
+    end
+  end
+
+  if totalLineCount == 0 then
+    totalLineCount = 1
+  end
+end
+
+local function makeVisibleRow(kind, value, query)
+  if kind == "transposer" then
+    return {
+      kind = "text",
+      text = string.format("Transposer [%s] (%d cells)", value.transposer.id, #value.cells),
+      color = 0x55FFFF,
+    }
+  elseif kind == "cell" then
+    local expanded = cellIsExpanded(value, query)
+    local summary = ""
+    if not expanded then
+      if value.unknownNbtKeys then
+        summary = "  (NBT: " .. value.unknownNbtKeys .. ")"
+      elseif value.unpartitioned then
+        summary = "  (Unpartitioned)"
+      elseif value.oreDict ~= nil then
+        local oreDict = value.oreDict ~= "" and value.oreDict or "Blank OreDict"
+        summary = "  -> OreDict: " .. oreDict
+      else
+        summary = string.format("  (%d entries)", #value.items)
+      end
+    end
+    return {
+      kind = "cell",
+      cell = value,
+      prefix = string.format("  %s [Side %d, Slot %d] ",
+        expanded and "[-]" or "[+]", value.side, value.slot),
+      coloredLabel = value.label,
+      summary = summary,
+    }
+  elseif kind == "unknownNbt" then
+    return { kind = "text", text = "      (Other NBT: " .. value.unknownNbtKeys .. ")", color = 0xFFAA00 }
+  elseif kind == "unpartitioned" then
+    return { kind = "text", text = "      (Unpartitioned)", color = 0x777777 }
+  elseif kind == "oreDict" then
+    local oreDict = value.oreDict ~= "" and value.oreDict or "(Blank OreDict Filter)"
+    return { kind = "text", text = "      OreDict -> " .. oreDict, color = 0xFFAA00 }
+  elseif kind == "item" then
+    local text = value.noIdSuffix
+      and string.format("      %s -> %s", value.slot, value.name)
+      or string.format("      %s -> %s (%s)", value.slot, value.name, value.key)
+    return { kind = "text", text = text, color = 0xCCCCCC }
+  elseif kind == "separator" then
+    return { kind = "text", text = "------------", color = 0x555555 }
+  end
+  return { kind = "text", text = "  No matching cells found.", color = 0xFF5555 }
+end
+
+local function buildVisibleRows(viewHeight)
+  local rows = {}
+  local firstLine = scrollOffset
+  local lastLine = scrollOffset + viewHeight - 1
+  local query = filterText:lower()
+
+  local function addRow(lineNumber, kind, value)
+    if lineNumber >= firstLine and lineNumber <= lastLine then
+      rows[lineNumber - firstLine + 1] = makeVisibleRow(kind, value, query)
+    end
+  end
+
+  if #matchedTransposers == 0 then
+    addRow(1, "empty")
+    return rows
+  end
+
+  local lineNumber = 1
+  for _, group in ipairs(matchedTransposers) do
+    addRow(lineNumber, "transposer", group)
+    lineNumber = lineNumber + 1
+
+    for _, cell in ipairs(group.cells) do
+      addRow(lineNumber, "cell", cell)
+      lineNumber = lineNumber + 1
+
+      if cellIsExpanded(cell, query) then
+        local detailCount = expandedDetailCount(cell)
+        local firstDetail = math.max(0, firstLine - lineNumber)
+        local lastDetail = math.min(detailCount - 1, lastLine - lineNumber)
+
+        for offset = firstDetail, lastDetail do
+          local kind, value
+  if #matchedTransposers == 0 then
+    addRow(1, "empty")
+    return rows
+  end
+
+  local lineNumber = 1
+  for _, group in ipairs(matchedTransposers) do
+    addRow(lineNumber, "transposer", group)
+    lineNumber = lineNumber + 1
+
+    for _, cell in ipairs(group.cells) do
+      addRow(lineNumber, "cell", cell)
+      lineNumber = lineNumber + 1
+
+      if cellIsExpanded(cell, query) then
+        local detailCount = expandedDetailCount(cell)
+        local firstDetail = math.max(0, firstLine - lineNumber)
+        local lastDetail = math.min(detailCount - 1, lastLine - lineNumber)
+
+        for offset = firstDetail, lastDetail do
+          local kind, value
+          if cell.unknownNbtKeys then
+            kind, value = "unknownNbt", cell
+            kind, value = "unknownNbt", cell
+          elseif cell.unpartitioned then
+            kind = "unpartitioned"
+          elseif cell.oreDict ~= nil and offset == 0 then
+            kind, value = "oreDict", cell
+          else
+            local itemIndex = offset + 1 - (cell.oreDict ~= nil and 1 or 0)
+            kind, value = "item", cell.items[itemIndex]
+          end
+          addRow(lineNumber + offset, kind, value)
+        end
+        lineNumber = lineNumber + detailCount
+      end
+
+      if lineNumber > lastLine then
+        return rows
+      end
+    end
+
+    addRow(lineNumber, "separator")
+    lineNumber = lineNumber + 1
+    if lineNumber > lastLine then
+      return rows
+            kind = "unpartitioned"
+          elseif cell.oreDict ~= nil and offset == 0 then
+            kind, value = "oreDict", cell
+          else
+            local itemIndex = offset + 1 - (cell.oreDict ~= nil and 1 or 0)
+            kind, value = "item", cell.items[itemIndex]
+          end
+          addRow(lineNumber + offset, kind, value)
+        end
+        lineNumber = lineNumber + detailCount
+      end
+
+      if lineNumber > lastLine then
+        return rows
+      end
+    end
+
+    addRow(lineNumber, "separator")
+    lineNumber = lineNumber + 1
+    if lineNumber > lastLine then
+      return rows
+    end
+  end
+
+  return rows
+  return rows
+end
+
+local function render()
+  local w, h = gpu.getResolution()
+  local viewHeight = h - 2
+  local maxScroll = math.max(1, totalLineCount - viewHeight + 1)
+  local maxScroll = math.max(1, totalLineCount - viewHeight + 1)
+  if scrollOffset > maxScroll then scrollOffset = maxScroll end
+  if scrollOffset < 1 then scrollOffset = 1 end
+  visibleRows = buildVisibleRows(viewHeight)
+  visibleRows = buildVisibleRows(viewHeight)
+
+  -- Top Header Bar
+  gpu.setBackground(0x1E2436)
+  gpu.setForeground(0xFFFFFF)
+  gpu.fill(1, 1, w, 1, " ")
+  local headerLeft = string.format(" ME Cell Inspector | %d Transposers | %d/%d Cells", #transposers, visibleCellCount, totalCells)
+  local headerRight = string.format("Line %d-%d of %d ", scrollOffset,
+    math.min(totalLineCount, scrollOffset + viewHeight - 1), totalLineCount)
+  local headerRight = string.format("Line %d-%d of %d ", scrollOffset,
+    math.min(totalLineCount, scrollOffset + viewHeight - 1), totalLineCount)
+  gpu.set(1, 1, unicode.sub(headerLeft, 1, w))
+  if w > #headerLeft + #headerRight then
+    gpu.set(w - #headerRight + 1, 1, headerRight)
+  end
+
+  -- Main Viewport
+  gpu.setBackground(0x000000)
+  gpu.fill(1, 2, w, viewHeight, " ")
+
+  for row = 1, viewHeight do
+    local line = visibleRows[row]
+    local line = visibleRows[row]
+    if not line then
+      break
+    end
+    local y = row + 1
+
+    if line.kind == "cell" then
+      gpu.setForeground(0xAAAAAA)
+      gpu.set(1, y, unicode.sub(line.prefix, 1, w))
+      local usedW = unicode.len(line.prefix)
+
+      if usedW < w then
+        usedW = usedW + drawColoredClipped(1 + usedW, y, w - usedW, line.coloredLabel, 0xFFFFFF)
+      end
+
+      if line.summary ~= "" and usedW < w then
+        gpu.setForeground(0x888888)
+        gpu.set(1 + usedW, y, unicode.sub(line.summary, 1, w - usedW))
+      end
+    else
+      gpu.setForeground(line.color or 0xFFFFFF)
+      gpu.set(1, y, unicode.sub(line.text, 1, w))
+    end
+  end
+
+  -- Bottom Status / Search Bar 
+  -- Bottom Status / Search Bar 
+  gpu.setBackground(0x1E2436)
+  gpu.setForeground(0xFFFFFF)
+  gpu.fill(1, h, w, 1, " ")
+
+  local footer
+  if searching then
+    footer = " Search: " .. filterText .. "_  [Enter: Done | Esc: Clear]"
+  elseif hashmapWarning then
+    footer = " Warning: " .. hashmapWarning .. " [R] Refresh [Q] Quit"
+  elseif hashmapWarning then
+    footer = " Warning: " .. hashmapWarning .. " [R] Refresh [Q] Quit"
+  elseif filterText ~= "" then
+    footer = string.format(" Filter: %s  [/] Edit  [Esc] Clear  [R] Refresh  [Q] Quit", filterText)
+  else
+    footer = " [Up/Dn] Scroll [PgUp/Dn] Page [/] Search [E] Expand [R] Refresh [Q] Quit"
+  end
+  gpu.set(1, h, unicode.sub(footer, 1, w))
+  gpu.setBackground(0x000000)
+end
+
+-- Initial scan and enter interactive loop
+scanNetwork(false)
+rebuildView()
+rebuildView()
+render()
+
+local running = true
+local function handleKeyDown(char, code, viewHeight)
+  if searching then
+    if code == keyboard.keys.enter or char == 13 then
+      searching = false
+      render()
+    elseif code == keyboard.keys.escape or char == 27 then
+      searching = false
+      filterText = ""
+      scrollOffset = 1
+      rebuildView()
+      render()
+    elseif code == keyboard.keys.back or char == 8 then
+      if unicode.len(filterText) > 0 then
+        filterText = unicode.sub(filterText, 1, -2)
+        scrollOffset = 1
+        rebuildView()
+        render()
+      end
+    elseif char >= 32 and char < 127 then
+      filterText = filterText .. string.char(char)
+      scrollOffset = 1
+      rebuildView()
+      render()
+    end
+    return
+  end
+
+  if code == keyboard.keys.q then
+    running = false
+  elseif code == keyboard.keys.r or code == keyboard.keys.f5 then
+    scanNetwork(true)
+    rebuildView()
+    render()
+  elseif char == string.byte("/") or code == keyboard.keys.f then
+    searching = true
+    render()
+  elseif code == keyboard.keys.escape and filterText ~= "" then
+    filterText = ""
+    scrollOffset = 1
+    rebuildView()
+    render()
+  elseif code == keyboard.keys.e then
+    defaultExpanded = not defaultExpanded
+    for _, tp in ipairs(transposers) do
+      for _, cell in ipairs(tp.cells) do
+        cell.expanded = defaultExpanded
+      end
+    end
+    rebuildView()
+    render()
+  elseif code == keyboard.keys.up or code == keyboard.keys.k or code == keyboard.keys.w then
+    scrollOffset = scrollOffset - 1
+    render()
+  elseif code == keyboard.keys.down or code == keyboard.keys.j or code == keyboard.keys.s then
+    scrollOffset = scrollOffset + 1
+    render()
+  elseif code == keyboard.keys.pageUp then
+    scrollOffset = scrollOffset - math.max(1, viewHeight - 2)
+    render()
+  elseif code == keyboard.keys.pageDown or code == keyboard.keys.space then
+    scrollOffset = scrollOffset + math.max(1, viewHeight - 2)
+    render()
+  elseif code == keyboard.keys.home then
+    scrollOffset = 1
+    render()
+  elseif code == keyboard.keys["end"] then
+    scrollOffset = math.max(1, totalLineCount - viewHeight + 1)
+    render()
+  end
+end
+local function handleKeyDown(char, code, viewHeight)
+  if searching then
+    if code == keyboard.keys.enter or char == 13 then
+      searching = false
+      render()
+    elseif code == keyboard.keys.escape or char == 27 then
+      searching = false
+      filterText = ""
+      scrollOffset = 1
+      rebuildView()
+      render()
+    elseif code == keyboard.keys.back or char == 8 then
+      if unicode.len(filterText) > 0 then
+        filterText = unicode.sub(filterText, 1, -2)
+        scrollOffset = 1
+        rebuildView()
+        render()
+      end
+    elseif char >= 32 and char < 127 then
+      filterText = filterText .. string.char(char)
+      scrollOffset = 1
+      rebuildView()
+      render()
+    end
+    return
+  end
+
+  if code == keyboard.keys.q then
+    running = false
+  elseif code == keyboard.keys.r or code == keyboard.keys.f5 then
+    scanNetwork(true)
+    rebuildView()
+    render()
+  elseif char == string.byte("/") or code == keyboard.keys.f then
+    searching = true
+    render()
+  elseif code == keyboard.keys.escape and filterText ~= "" then
+    filterText = ""
+    scrollOffset = 1
+    rebuildView()
+    render()
+  elseif code == keyboard.keys.e then
+    defaultExpanded = not defaultExpanded
+    for _, tp in ipairs(transposers) do
+      for _, cell in ipairs(tp.cells) do
+        cell.expanded = defaultExpanded
+      end
+    end
+    rebuildView()
+    render()
+  elseif code == keyboard.keys.up or code == keyboard.keys.k or code == keyboard.keys.w then
+    scrollOffset = scrollOffset - 1
+    render()
+  elseif code == keyboard.keys.down or code == keyboard.keys.j or code == keyboard.keys.s then
+    scrollOffset = scrollOffset + 1
+    render()
+  elseif code == keyboard.keys.pageUp then
+    scrollOffset = scrollOffset - math.max(1, viewHeight - 2)
+    render()
+  elseif code == keyboard.keys.pageDown or code == keyboard.keys.space then
+    scrollOffset = scrollOffset + math.max(1, viewHeight - 2)
+    render()
+  elseif code == keyboard.keys.home then
+    scrollOffset = 1
+    render()
+  elseif code == keyboard.keys["end"] then
+    scrollOffset = math.max(1, totalLineCount - viewHeight + 1)
+    render()
+  end
+end
+
+local function handleScroll(direction)
+  scrollOffset = scrollOffset - direction * 3
+  render()
+end
+
+local function handleTouch(y, screenHeight)
+  if y < 2 or y > screenHeight - 1 then
+    return
+  end
+
+  local clicked = visibleRows[y - 1]
+  if clicked and clicked.kind == "cell" then
+    clicked.cell.expanded = not clicked.cell.expanded
+    rebuildView()
+    render()
+  end
+end
+
+while running do
+  local eventName, _, a, b, c = event.pull()
+  local _, height = gpu.getResolution()
+  if eventName == "key_down" then
+    handleKeyDown(a, b, height - 2)
+  elseif eventName == "scroll" then
+    handleScroll(c)
+  elseif eventName == "touch" then
+    handleTouch(b, height)
+local function handleScroll(direction)
+  scrollOffset = scrollOffset - direction * 3
+  render()
+end
+
+local function handleTouch(y, screenHeight)
+  if y < 2 or y > screenHeight - 1 then
+    return
+  end
+
+  local clicked = visibleRows[y - 1]
+  if clicked and clicked.kind == "cell" then
+    clicked.cell.expanded = not clicked.cell.expanded
+    rebuildView()
+    render()
+  end
+end
+
+while running do
+  local eventName, _, a, b, c = event.pull()
+  local _, height = gpu.getResolution()
+  if eventName == "key_down" then
+    handleKeyDown(a, b, height - 2)
+  elseif eventName == "scroll" then
+    handleScroll(c)
+  elseif eventName == "touch" then
+    handleTouch(b, height)
+  end
+end
+
+-- Clean exit
+gpu.setBackground(0x000000)
+gpu.setForeground(0xFFFFFF)
+term.clear()

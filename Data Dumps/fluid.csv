@@ -1,0 +1,1476 @@
+ID,Name,Localized Name,Temperature,Luminosity,Density,Viscosity,Placeable,Block ID,Block Class
+1,water,Water,300,0,1000,1000,true,minecraft:water,cofh.asmhooks.block.BlockWater
+2,lava,Lava,1300,15,3000,6000,true,minecraft:lava,net.minecraft.block.BlockStaticLiquid
+3,ic2uumatter,UU-Matter,300,0,3000,3000,true,IC2:fluidUuMatter,ic2.core.block.BlockIC2Fluid
+4,ic2constructionfoam,Construction Foam,300,0,10000,50000,true,IC2:fluidConstructionFoam,ic2.core.block.BlockIC2Fluid
+5,ic2coolant,IC2 Coolant,300,0,1000,3000,true,IC2:fluidCoolant,ic2.core.block.BlockIC2Fluid
+6,ic2hotcoolant,IC2 Hot Coolant,1200,0,1000,3000,true,IC2:fluidHotCoolant,ic2.core.block.BlockIC2Fluid
+7,ic2pahoehoelava,Pahoehoe Lava,1200,10,50000,250000,true,IC2:fluidPahoehoeLava,ic2.core.block.BlockIC2Fluid
+8,ic2biomass,Biomass,300,0,1000,3000,true,IC2:fluidBiomass,ic2.core.block.BlockIC2Fluid
+9,ic2biogas,Biogas,300,0,1000,3000,true,IC2:fluidBiogas,ic2.core.block.BlockIC2Fluid
+10,ic2distilledwater,Distilled Water,300,0,1000,1000,true,IC2:fluidDistilledWater,ic2.core.block.BlockIC2Fluid
+11,ic2superheatedsteam,Superheated Steam,600,0,-3000,100,true,IC2:fluidSuperheatedSteam,ic2.core.block.BlockIC2Fluid
+12,ic2steam,Steam,420,0,-800,300,true,IC2:fluidSteam,ic2.core.block.BlockIC2Fluid
+13,ic2hotwater,Heated Water,350,0,1000,1000,true,IC2:fluidHotWater,ic2.core.block.BlockIC2Fluid
+14,fluxgoo,Flux Goo,300,7,8,6000,true,Thaumcraft:blockFluxGoo,thaumcraft.common.blocks.BlockFluxGoo
+15,fluidpure,Purifying Fluid,300,10,1000,1000,true,Thaumcraft:blockFluidPure,thaumcraft.common.blocks.BlockFluidPure
+16,fluiddeath,Liquid Death,300,8,1000,1500,true,Thaumcraft:blockFluidDeath,thaumcraft.common.blocks.BlockFluidDeath
+17,slime.blue,Liquid Blueslime,300,0,1000,1000,true,TConstruct:liquid.slime,tconstruct.blocks.slime.SlimeFluid
+18,iron.molten,Molten Iron,1300,12,3000,6000,true,TConstruct:fluid.molten.iron,tconstruct.smeltery.blocks.TConstructFluid
+19,gold.molten,Molten Gold,1300,12,3000,6000,true,TConstruct:fluid.molten.gold,tconstruct.smeltery.blocks.TConstructFluid
+20,copper.molten,Molten Copper,1300,12,3000,6000,true,TConstruct:fluid.molten.copper,tconstruct.smeltery.blocks.TConstructFluid
+21,tin.molten,Molten Tin,1300,12,3000,6000,true,TConstruct:fluid.molten.tin,tconstruct.smeltery.blocks.TConstructFluid
+22,aluminum.molten,Molten Aluminum,1300,12,3000,6000,true,TConstruct:fluid.molten.aluminum,tconstruct.smeltery.blocks.TConstructFluid
+23,cobalt.molten,Molten Cobalt,1300,12,3000,6000,true,TConstruct:fluid.molten.cobalt,tconstruct.smeltery.blocks.TConstructFluid
+24,ardite.molten,Molten Ardite,1300,12,3000,6000,true,TConstruct:fluid.molten.ardite,tconstruct.smeltery.blocks.TConstructFluid
+25,bronze.molten,Molten Bronze,1300,12,3000,6000,true,TConstruct:fluid.molten.bronze,tconstruct.smeltery.blocks.TConstructFluid
+26,aluminumbrass.molten,Molten Aluminum Brass,1300,12,3000,6000,true,TConstruct:fluid.molten.alubrass,tconstruct.smeltery.blocks.TConstructFluid
+27,manyullyn.molten,Molten Manyullyn,1300,12,3000,6000,true,TConstruct:fluid.molten.manyullyn,tconstruct.smeltery.blocks.TConstructFluid
+28,alumite.molten,Molten Obzinite,1300,12,3000,6000,true,TConstruct:fluid.molten.alumite,tconstruct.smeltery.blocks.TConstructFluid
+29,obsidian.molten,Molten Obsidian,1300,12,3000,6000,true,TConstruct:fluid.molten.obsidian,tconstruct.smeltery.blocks.TConstructFluid
+30,steel.molten,Molten Steel,1300,12,3000,6000,true,TConstruct:fluid.molten.steel,tconstruct.smeltery.blocks.TConstructFluid
+31,glass.molten,Molten Glass,1300,12,3000,6000,true,TConstruct:fluid.molten.glass,tconstruct.smeltery.blocks.TConstructFluid
+32,stone.seared,Seared Stone,1300,12,3000,6000,true,TConstruct:molten.stone,tconstruct.smeltery.blocks.TConstructFluid
+33,emerald.liquid,Liquified Emerald,1300,12,3000,6000,true,TConstruct:molten.emerald,tconstruct.smeltery.blocks.TConstructFluid
+34,quartz.molten,Molten Nether Quartz,1300,12,3000,6000,true,TConstruct:molten.quartz,tconstruct.smeltery.blocks.TConstructFluid
+35,nickel.molten,Molten Nickel,1300,12,3000,6000,true,TConstruct:fluid.molten.nickel,tconstruct.smeltery.blocks.TConstructFluid
+36,lead.molten,Molten Lead,1300,12,3000,6000,true,TConstruct:fluid.molten.lead,tconstruct.smeltery.blocks.TConstructFluid
+37,silver.molten,Molten Silver,1300,12,3000,6000,true,TConstruct:fluid.molten.silver,tconstruct.smeltery.blocks.TConstructFluid
+38,platinum.molten,Molten Shiny,1300,12,3000,6000,true,TConstruct:fluid.molten.shiny,tconstruct.smeltery.blocks.TConstructFluid
+39,invar.molten,Molten Invar,1300,12,3000,6000,true,TConstruct:fluid.molten.invar,tconstruct.smeltery.blocks.TConstructFluid
+40,electrum.molten,Molten Electrum,1300,12,3000,6000,true,TConstruct:fluid.molten.electrum,tconstruct.smeltery.blocks.TConstructFluid
+41,ender,Liquid Ender,295,0,3000,6000,true,TConstruct:fluid.ender,tconstruct.smeltery.blocks.TConstructFluid
+42,lumium.molten,Molten Lumium,1300,12,3000,6000,true,TConstruct:fluid.molten.lumium,tconstruct.smeltery.blocks.TConstructFluid
+43,signalum.molten,Molten Signalum,1300,12,3000,6000,true,TConstruct:fluid.molten.signalum,tconstruct.smeltery.blocks.TConstructFluid
+44,mithril.molten,Molten Mana Infused Metal,1300,12,3000,6000,true,TConstruct:fluid.molten.mithril,tconstruct.smeltery.blocks.TConstructFluid
+45,enderium.molten,Molten Enderium,1300,12,3000,6000,true,TConstruct:fluid.molten.enderium,tconstruct.smeltery.blocks.TConstructFluid
+46,blood,Blood,1300,0,3000,6000,true,TConstruct:liquid.blood,tconstruct.smeltery.blocks.BloodBlock
+47,glue,Glue,200,0,6000,6000,true,TConstruct:liquid.glue,tconstruct.smeltery.blocks.GlueFluid
+48,pigiron.molten,Pig Iron,1300,0,3000,6000,true,TConstruct:fluid.molten.pigiron,tconstruct.smeltery.blocks.PigIronMoltenBlock
+49,milk,Milk,290,0,1200,1200,false,null,null
+50,melonjuice,Melon Juice,300,0,1000,1000,false,null,null
+51,mushroomstew,fluid.mushroomStew,300,0,1200,1200,false,null,null
+52,oil,Oil,295,0,800,10000,true,BuildCraft|Energy:blockOil,buildcraft.core.lib.block.BlockBuildCraftFluid
+53,fuel,Fuel,295,0,1000,1000,true,BuildCraft|Energy:blockFuel,buildcraft.core.lib.block.BlockBuildCraftFluid
+54,redplasma,fluid.redplasma,300,30,10000,10000,true,BuildCraft|Energy:blockRedPlasma,buildcraft.core.lib.block.BlockBuildCraftFluid
+55,poison,Poison,300,0,1000,1000,true,BiomesOPlenty:poison,biomesoplenty.common.fluids.blocks.BlockPoisonFluid
+56,hell_blood,Blood,300,0,1000,1000,true,BiomesOPlenty:hell_blood,biomesoplenty.common.fluids.blocks.BlockBloodFluid
+57,honey,Honey,300,0,1000,1500,true,BiomesOPlenty:honey,biomesoplenty.common.fluids.blocks.BlockHoneyFluid
+58,endergoo,Ender Goo,220,0,1500,1500,true,HardcoreEnderExpansion:ender_goo,chylex.hee.block.BlockEnderGoo
+59,bioethanol,Ethanol,295,0,790,1000,true,Forestry:fluid.bioethanol,forestry.core.fluids.BlockForestryFluid
+60,biomass,Biomass,295,0,400,6560,true,Forestry:fluid.biomass,forestry.core.fluids.BlockForestryFluid
+61,glass,Liquid Glass,1200,0,2400,10000,true,Forestry:fluid.glass,forestry.core.fluids.BlockForestryFluid
+62,for.honey,Honey,295,0,1420,73600,true,Forestry:fluid.honey,forestry.core.fluids.BlockForestryFluid
+63,ice,Crushed Ice,265,0,920,1000,true,Forestry:fluid.ice,forestry.core.fluids.BlockForestryFluid
+64,juice,Fruit Juice,295,0,1000,1000,true,Forestry:fluid.juice,forestry.core.fluids.BlockForestryFluid
+65,seedoil,Seed Oil,295,0,885,5000,true,Forestry:fluid.seedoil,forestry.core.fluids.BlockForestryFluid
+66,short.mead,Short Mead,295,0,1000,1200,true,Forestry:fluid.short.mead,forestry.core.fluids.BlockForestryFluid
+67,mead,Mead,295,0,1000,1200,true,Forestry:fluid.mead,forestry.core.fluids.BlockForestryFluid
+68,creosote,Creosote Oil,295,0,800,1500,true,Railcraft:fluid.creosote,mods.railcraft.common.fluids.BlockRailcraftFluid
+69,steam,Steam,375,0,-1000,500,true,Railcraft:fluid.steam,mods.railcraft.common.fluids.BlockRailcraftFluidFinite
+70,nutrient_distillation,Nutrient Distillation,300,0,1500,3000,true,EnderIO:blockNutrient_distillation,crazypants.enderio.fluid.BlockFluidEio
+71,hootch,Hootch,300,0,900,1000,true,EnderIO:blockHootch,crazypants.enderio.fluid.BlockFluidEio
+72,rocket_fuel,Rocket Fuel,295,0,900,1000,true,EnderIO:blockRocket_fuel,crazypants.enderio.fluid.BlockFluidEio
+73,fire_water,Fire Water,2600,0,900,1000,true,EnderIO:blockFire_water,crazypants.enderio.fluid.BlockFluidEio
+74,liquid_sunshine,Liquid Sunshine,300,0,200,400,true,EnderIO:blockLiquid_sunshine,crazypants.enderio.fluid.BlockFluidEio
+75,cloud_seed,Cloud Seed,300,0,500,800,true,EnderIO:blockCloud_seed,crazypants.enderio.fluid.BlockFluidEio
+76,cloud_seed_concentrated,Concentrated Cloud Seed,300,0,1000,1200,true,EnderIO:blockCloud_seed_concentrated,crazypants.enderio.fluid.BlockFluidEio
+77,ender_distillation,Dew of the Void,175,0,200,1000,true,EnderIO:blockEnder_distillation,crazypants.enderio.fluid.BlockFluidEio
+78,vapor_of_levity,Vapor of Levity,5,0,-10,100,true,EnderIO:blockVapor_of_levity,crazypants.enderio.fluid.BlockFluidEio
+79,gelatinmixture,Gelatin Mixture,300,0,1000,1000,false,null,null
+80,meatextract,Meat Extract,300,0,1000,1000,false,null,null
+81,unknownnutrientagar,Unknown Nutrient Agar,300,0,1000,1000,false,null,null
+82,seaweedbroth,Seaweed Broth,300,0,1000,1000,false,null,null
+83,concrete,Concrete,300,0,1000,1000,true,dreamcraft:dreamcraft_Concrete,eu.usrv.yamcore.fluids.ModSimpleBaseFluid
+84,fluidmilk,Milk,300,0,1000,1050,true,Automagy:blockFluidMilk,tuhljin.automagy.blocks.fluid.BlockFluidMilk
+85,fluidmushroom,Mushroom Soup,300,0,1000,1500,true,Automagy:blockFluidMushroom,tuhljin.automagy.blocks.fluid.BlockFluidMushroom
+86,fluidvishroom,Vishroom Soup,300,8,1000,1500,true,Automagy:blockFluidVishroom,tuhljin.automagy.blocks.fluid.BlockFluidVishroom
+87,lifeessence,Life Essence,295,0,2000,2000,true,AWWayofTime:lifeEssence,WayofTime.alchemicalWizardry.common.block.LifeEssenceBlock
+88,acid,Acid,300,0,1000,1000,false,null,null
+89,sap,Sap,300,0,1000,1000,false,null,null
+90,resin,Resin,300,0,1000,1000,false,null,null
+91,latex,Latex,300,0,1000,1000,false,null,null
+92,turpentine,Turpentine,300,0,1000,1000,false,null,null
+93,binnie.growthmedium,Growth Medium,300,0,1000,1000,false,null,null
+94,binnie.bacteria,Bacteria,300,0,1000,1000,false,null,null
+95,binnie.bacteriapoly,Polymerizing Bacteria,300,0,1000,1000,false,null,null
+96,binnie.dna.raw,Raw DNA,300,0,1000,1000,false,null,null
+97,binnie.bacteriavector,Bacteria Vector,300,0,1000,1000,false,null,null
+98,witchery:fluidspirit,Fluid Spirit,300,0,500,2000,true,witchery:spiritflowing,com.emoniph.witchery.blocks.BlockFlowingSpirit
+99,witchery:hollowtears,Hollow Tears,300,0,100,1500,true,witchery:hollowtears,com.emoniph.witchery.blocks.BlockFlowingSpirit
+100,witchery:brew,Brew,300,0,100,1500,true,witchery:brew,com.emoniph.witchery.brewing.BlockBrew
+101,witchery:brewgas,Brew Gas,300,0,1000,1000,false,null,null
+102,witchery:brewliquid,Brew Liquid,300,0,1000,1000,true,witchery:brewliquid,com.emoniph.witchery.brewing.BlockBrewLiquidEffect
+103,witchery:fluiddisease,Fluid Disease,300,0,50,3000,true,witchery:disease,com.emoniph.witchery.blocks.BlockDisease
+104,mutagen,Mutagen,295,0,1000,1000,true,gendustry:fluid.Mutagen,net.bdew.gendustry.fluids.BlockFluid
+105,liquiddna,Liquid DNA,295,0,1000,1000,true,gendustry:fluid.LiquidDNA,net.bdew.gendustry.fluids.BlockFluid
+106,protein,Protein,295,0,1000,1000,true,gendustry:fluid.Protein,net.bdew.gendustry.fluids.BlockFluid
+107,air,Air,295,0,-100,200,false,null,null
+108,liquidoxygen,Liquid Oxygen,90,0,1000,1000,false,null,null
+109,liquidnitrogen,Liquid Nitrogen,77,0,1000,1000,false,null,null
+110,liquidair,Liquid Air,77,0,1000,1000,false,null,null
+111,oxygen,Oxygen,295,0,-100,200,false,null,null
+112,hydrogen,Hydrogen,295,0,-100,200,false,null,null
+113,deuterium,Deuterium,295,0,-100,200,false,null,null
+114,tritium,Tritium,295,0,-100,200,false,null,null
+115,helium,Helium,295,0,-100,200,false,null,null
+116,argon,Argon,295,0,-100,200,false,null,null
+117,radon,Radon,295,0,-100,200,false,null,null
+118,fluorine,Fluorine,53,0,-100,200,false,null,null
+119,titaniumtetrachloride,Titaniumtetrachloride,295,0,1000,1000,false,null,null
+120,helium-3,Helium-3,295,0,-100,200,false,null,null
+121,methane,Methane,295,0,-100,200,false,null,null
+122,nitrogen,Nitrogen,295,0,-100,200,false,null,null
+123,nitrogendioxide,Nitrogen Dioxide,295,0,-100,200,false,null,null
+124,liquid_extra_heavy_oil,Very Heavy Oil,295,0,1000,1000,false,null,null
+125,liquid_epichlorhydrin,Epichlorohydrin,295,0,1000,1000,false,null,null
+126,liquid_drillingfluid,Drilling Fluid,295,0,1000,1000,false,null,null
+127,liquid_toluene,Toluene,295,0,1000,1000,false,null,null
+128,liquid_nitrationmixture,Nitration Mixture,295,0,1000,1000,false,null,null
+129,liquid_heavy_oil,Heavy Oil,295,0,1000,1000,false,null,null
+130,liquid_medium_oil,Raw Oil,295,0,1000,1000,false,null,null
+131,liquid_light_oil,Light Oil,295,0,1000,1000,false,null,null
+132,gas_natural_gas,Natural Gas,295,0,-100,200,false,null,null
+133,liquid_hydricsulfur,Hydrogen Sulfide,295,0,-100,200,false,null,null
+134,gas_sulfuricgas,Sulfuric Gas,295,0,-100,200,false,null,null
+135,gas_gas,Refinery Gas,295,0,-100,200,false,null,null
+136,liquid_sulfuricnaphtha,Sulfuric Naphtha,295,0,1000,1000,false,null,null
+137,liquid_sufluriclight_fuel,Sulfuric Light Fuel,295,0,1000,1000,false,null,null
+138,liquid_sulfuricheavy_fuel,Sulfuric Heavy Fuel,295,0,1000,1000,false,null,null
+139,liquid_naphtha,Naphtha,295,0,1000,1000,false,null,null
+140,liquid_light_fuel,Light Fuel,295,0,1000,1000,false,null,null
+141,liquid_heavy_fuel,Heavy Fuel,295,0,1000,1000,false,null,null
+142,liquid_lpg,LPG,295,0,1000,1000,false,null,null
+143,charcoal_byproducts,Charcoal Byproducts,775,0,-100,200,false,null,null
+144,molten.bisphenol_a,Molten Bisphenol A,432,0,1000,1000,false,null,null
+145,uuamplifier,UU Amplifier,295,0,1000,1000,false,null,null
+146,chlorine,Chlorine,295,0,-100,200,false,null,null
+147,mercury,Mercury,295,0,1000,1000,false,null,null
+148,nitrofuel,Cetane-Boosted Diesel,295,0,1000,1000,false,null,null
+149,sodiumpersulfate,Sodium Persulfate,295,0,1000,1000,false,null,null
+150,glyceryl,Glyceryl Trinitrate,295,0,1000,1000,false,null,null
+151,lubricant,Lubricant,295,0,1000,1000,false,null,null
+152,fishoil,Fish Oil,295,0,1000,1000,false,null,null
+153,sulfuricacid,Sulfuric Acid,295,0,1000,1000,false,null,null
+154,mcguffium,Mc Guffium 239,295,0,1000,1000,false,null,null
+155,refinedglue,Refined Glue,295,0,1000,1000,false,null,null
+156,hotfryingoil,Hot Frying Oil,400,0,1000,1000,false,null,null
+157,sodiumpotassium,Sodium Potassium,295,0,1000,1000,false,null,null
+158,pollution,Pollution,295,0,1000,1000,false,null,null
+159,enrichedbacterialsludge,Enriched Bacterial Sludge,300,15,1000,1000,false,null,null
+160,fermentedbacterialsludge,Fermented Bacterial Sludge,300,8,1000,1000,false,null,null
+161,dimensionallytranscendentresidue,Dimensionally Transcendent Residue,2000000000,0,1000,1000,false,null,null
+162,exciteddtcc,Excited Dimensionally Transcendent Crude Catalyst,500000000,0,1000,1000,false,null,null
+163,exciteddtpc,Excited Dimensionally Transcendent Prosaic Catalyst,500000000,0,1000,1000,false,null,null
+164,exciteddtrc,Excited Dimensionally Transcendent Resplendent Catalyst,500000000,0,1000,1000,false,null,null
+165,exciteddtec,Excited Dimensionally Transcendent Exotic Catalyst,500000000,0,1000,1000,false,null,null
+166,exciteddtsc,Excited Dimensionally Transcendent Stellar Catalyst,500000000,0,1000,1000,false,null,null
+167,rawstarmatter,Condensed Raw Stellar Plasma Mixture,10000000,0,1000,1000,false,null,null
+168,spatialfluid,Spatially Enlarged Fluid,0,0,1000,1000,false,null,null
+169,temporalfluid,Tachyon Rich Temporal Fluid,0,0,1000,1000,false,null,null
+170,primordialmatter,Liquid Primordial Matter,2000000000,0,1000,1000,false,null,null
+171,quarkgluonplasma,Degenerate Quark Gluon Plasma,2000000000,0,1000,1000,false,null,null
+172,phononmedium,Lossless Phonon Transfer Medium,500,0,1000,1000,false,null,null
+173,phononcrystalsolution,Saturated Phononic Crystal Solution,500,0,1000,1000,false,null,null
+174,antimatter,Semi-Stable Antimatter,1000000,0,1000,1000,false,null,null
+175,protomatter,Protomatter,1,0,1000,1000,false,null,null
+176,plasma.infinity,Infinity Plasma,10000,15,55536,10,false,null,null
+177,plasma.bedrockium,Bedrockium Plasma,10000,15,55536,10,false,null,null
+178,plasma.cosmicneutronium,Cosmic Neutronium Plasma,10000,15,55536,10,false,null,null
+179,molten.cosmicneutronium,Molten Cosmic Neutronium,9900,15,1000,1000,false,null,null
+180,plasma.ichorium,Ichorium Plasma,9000,15,55536,10,false,null,null
+181,molten.ichorium,Molten Ichorium,9000,15,1000,1000,false,null,null
+182,inactivecosmicsolder,Inactive Cosmic Solder,1000000,0,1000,1000,false,null,null
+183,boundlesscosmicsolder,Boundless Cosmic Solder,1000000,0,1000,1000,false,null,null
+184,computationbase,Computation Base,100000000,15,1000,1000,false,null,null
+185,fieryblood,Fiery Blood,6400,0,1000,1000,false,null,null
+186,holywater,Holy Water,295,0,1000,1000,false,null,null
+187,squidink,Squid Ink,295,0,1000,1000,false,null,null
+188,indigo,Indigo Dye,295,0,1000,1000,false,null,null
+189,dye.watermixed.dyeblack,Water Mixed Black Dye,295,0,1000,1000,false,null,null
+190,dye.chemical.dyeblack,Chemical Black Dye,295,0,1000,1000,false,null,null
+191,dye.watermixed.dyered,Water Mixed Red Dye,295,0,1000,1000,false,null,null
+192,dye.chemical.dyered,Chemical Red Dye,295,0,1000,1000,false,null,null
+193,dye.watermixed.dyegreen,Water Mixed Green Dye,295,0,1000,1000,false,null,null
+194,dye.chemical.dyegreen,Chemical Green Dye,295,0,1000,1000,false,null,null
+195,dye.watermixed.dyebrown,Water Mixed Brown Dye,295,0,1000,1000,false,null,null
+196,dye.chemical.dyebrown,Chemical Brown Dye,295,0,1000,1000,false,null,null
+197,dye.watermixed.dyeblue,Water Mixed Blue Dye,295,0,1000,1000,false,null,null
+198,dye.chemical.dyeblue,Chemical Blue Dye,295,0,1000,1000,false,null,null
+199,dye.watermixed.dyepurple,Water Mixed Purple Dye,295,0,1000,1000,false,null,null
+200,dye.chemical.dyepurple,Chemical Purple Dye,295,0,1000,1000,false,null,null
+201,dye.watermixed.dyecyan,Water Mixed Cyan Dye,295,0,1000,1000,false,null,null
+202,dye.chemical.dyecyan,Chemical Cyan Dye,295,0,1000,1000,false,null,null
+203,dye.watermixed.dyelightgray,Water Mixed Light Gray Dye,295,0,1000,1000,false,null,null
+204,dye.chemical.dyelightgray,Chemical Light Gray Dye,295,0,1000,1000,false,null,null
+205,dye.watermixed.dyegray,Water Mixed Gray Dye,295,0,1000,1000,false,null,null
+206,dye.chemical.dyegray,Chemical Gray Dye,295,0,1000,1000,false,null,null
+207,dye.watermixed.dyepink,Water Mixed Pink Dye,295,0,1000,1000,false,null,null
+208,dye.chemical.dyepink,Chemical Pink Dye,295,0,1000,1000,false,null,null
+209,dye.watermixed.dyelime,Water Mixed Lime Dye,295,0,1000,1000,false,null,null
+210,dye.chemical.dyelime,Chemical Lime Dye,295,0,1000,1000,false,null,null
+211,dye.watermixed.dyeyellow,Water Mixed Yellow Dye,295,0,1000,1000,false,null,null
+212,dye.chemical.dyeyellow,Chemical Yellow Dye,295,0,1000,1000,false,null,null
+213,dye.watermixed.dyelightblue,Water Mixed Light Blue Dye,295,0,1000,1000,false,null,null
+214,dye.chemical.dyelightblue,Chemical Light Blue Dye,295,0,1000,1000,false,null,null
+215,dye.watermixed.dyemagenta,Water Mixed Magenta Dye,295,0,1000,1000,false,null,null
+216,dye.chemical.dyemagenta,Chemical Magenta Dye,295,0,1000,1000,false,null,null
+217,dye.watermixed.dyeorange,Water Mixed Orange Dye,295,0,1000,1000,false,null,null
+218,dye.chemical.dyeorange,Chemical Orange Dye,295,0,1000,1000,false,null,null
+219,dye.watermixed.dyewhite,Water Mixed White Dye,295,0,1000,1000,false,null,null
+220,dye.chemical.dyewhite,Chemical White Dye,295,0,1000,1000,false,null,null
+221,molten.glass,Molten Glass,1500,3,1000,1000,false,null,null
+222,molten.redstone,Molten Redstone,500,0,1000,1000,false,null,null
+223,molten.blaze,Molten Blaze,6400,15,1000,1000,false,null,null
+224,wet.concrete,Wet Concrete,300,0,1000,1000,false,null,null
+225,molten.granitered,Molten Red Granite,1520,3,1000,1000,false,null,null
+226,molten.graniteblack,Molten Black Granite,1520,3,1000,1000,false,null,null
+227,activatednetherite,Activated Netherite,50000000,15,1000,1000,false,null,null
+228,carbondioxide,Carbon Dioxide,295,0,-100,200,false,null,null
+229,ammonia,Ammonia,295,0,-100,200,false,null,null
+230,molten.aluminium,Molten Aluminium,933,0,1000,1000,false,null,null
+231,plasma.aluminium,Aluminium Plasma,10000,15,55536,10,false,null,null
+232,molten.americium,Molten Americium,1449,3,1000,1000,false,null,null
+233,plasma.americium,Americium Plasma,10000,15,55536,10,false,null,null
+234,molten.antimony,Molten Antimony,903,0,1000,1000,false,null,null
+235,plasma.antimony,Antimony Plasma,10000,15,55536,10,false,null,null
+236,plasma.argon,Argon Plasma,10000,15,55536,10,false,null,null
+237,molten.arsenic,Molten Arsenic,1090,1,1000,1000,false,null,null
+238,plasma.arsenic,Arsenic Plasma,10000,15,55536,10,false,null,null
+239,molten.barium,Molten Barium,1000,1,1000,1000,false,null,null
+240,plasma.barium,Barium Plasma,10000,15,55536,10,false,null,null
+241,molten.beryllium,Molten Beryllium,1560,4,1000,1000,false,null,null
+242,plasma.beryllium,Beryllium Plasma,10000,15,55536,10,false,null,null
+243,molten.bismuth,Molten Bismuth,544,0,1000,1000,false,null,null
+244,plasma.bismuth,Bismuth Plasma,10000,15,55536,10,false,null,null
+245,molten.boron,Molten Boron,2349,8,1000,1000,false,null,null
+246,plasma.boron,Boron Plasma,10000,15,55536,10,false,null,null
+247,molten.caesium,Molten Caesium,301,0,1000,1000,false,null,null
+248,plasma.caesium,Caesium Plasma,10000,15,55536,10,false,null,null
+249,plasma.calcium,Calcium Plasma,10000,15,55536,10,false,null,null
+250,plasma.carbon,Carbon Plasma,10000,15,55536,10,false,null,null
+251,plasma.cadmium,Cadmium Plasma,10000,15,55536,10,false,null,null
+252,molten.cerium,Molten Cerium,1068,1,1000,1000,false,null,null
+253,plasma.cerium,Cerium Plasma,10000,15,55536,10,false,null,null
+254,plasma.chlorine,Chlorine Plasma,10000,15,55536,10,false,null,null
+255,molten.chrome,Molten Chrome,2180,7,1000,1000,false,null,null
+256,plasma.chrome,Chrome Plasma,10000,15,55536,10,false,null,null
+257,molten.cobalt,Molten Cobalt,1768,5,1000,1000,false,null,null
+258,plasma.cobalt,Cobalt Plasma,10000,15,55536,10,false,null,null
+259,molten.copper,Molten Copper,1357,2,1000,1000,false,null,null
+260,plasma.copper,Copper Plasma,10000,15,55536,10,false,null,null
+261,molten.desh,Molten Desh,2500,9,1000,1000,false,null,null
+262,plasma.desh,Desh Plasma,10000,15,55536,10,false,null,null
+263,molten.dysprosium,Molten Dysprosium,1680,4,1000,1000,false,null,null
+264,plasma.dysprosium,Dysprosium Plasma,10000,15,55536,10,false,null,null
+265,plasma.empty,Empty Plasma,10000,15,55536,10,false,null,null
+266,molten.erbium,Molten Erbium,1802,5,1000,1000,false,null,null
+267,plasma.erbium,Erbium Plasma,10000,15,55536,10,false,null,null
+268,molten.europium,Molten Europium,1099,1,1000,1000,false,null,null
+269,plasma.europium,Europium Plasma,10000,15,55536,10,false,null,null
+270,molten.flerovium_gt5u,Molten Flerovium,1000,1,1000,1000,false,null,null
+271,plasma.flerovium_gt5u,Flerovium Plasma,10000,15,55536,10,false,null,null
+272,plasma.fluorine,Fluorine Plasma,10000,15,55536,10,false,null,null
+273,plasma.francium_gt5u,Francium Plasma,10000,15,55536,10,false,null,null
+274,molten.gadolinium,Molten Gadolinium,1585,4,1000,1000,false,null,null
+275,plasma.gadolinium,Gadolinium Plasma,10000,15,55536,10,false,null,null
+276,molten.gallium,Molten Gallium,302,0,1000,1000,false,null,null
+277,plasma.gallium,Gallium Plasma,10000,15,55536,10,false,null,null
+278,molten.gold,Molten Gold,1337,2,1000,1000,false,null,null
+279,plasma.gold,Gold Plasma,10000,15,55536,10,false,null,null
+280,molten.holmium,Molten Holmium,1734,5,1000,1000,false,null,null
+281,plasma.holmium,Holmium Plasma,10000,15,55536,10,false,null,null
+282,plasma.hydrogen,Hydrogen Plasma,10000,15,55536,10,false,null,null
+283,plasma.helium,Helium Plasma,10000,15,55536,10,false,null,null
+284,molten.indium,Molten Indium,429,0,1000,1000,false,null,null
+285,plasma.indium,Indium Plasma,10000,15,55536,10,false,null,null
+286,molten.iridium,Molten Iridium,2719,10,1000,1000,false,null,null
+287,plasma.iridium,Iridium Plasma,10000,15,55536,10,false,null,null
+288,molten.iron,Molten Iron,1811,5,1000,1000,false,null,null
+289,plasma.iron,Iron Plasma,10000,15,55536,10,false,null,null
+290,molten.lanthanum,Molten Lanthanum,1193,2,1000,1000,false,null,null
+291,plasma.lanthanum,Lanthanum Plasma,10000,15,55536,10,false,null,null
+292,molten.lead,Molten Lead,600,0,1000,1000,false,null,null
+293,plasma.lead,Lead Plasma,10000,15,55536,10,false,null,null
+294,molten.lithium,Molten Lithium,454,0,1000,1000,false,null,null
+295,plasma.lithium,Lithium Plasma,10000,15,55536,10,false,null,null
+296,molten.lutetium,Molten Lutetium,1925,6,1000,1000,false,null,null
+297,plasma.lutetium,Lutetium Plasma,10000,15,55536,10,false,null,null
+298,molten.magic,Molten Magic,5000,15,1000,1000,false,null,null
+299,plasma.magic,Magic Plasma,10000,15,55536,10,false,null,null
+300,molten.magnesium,Molten Magnesium,923,0,1000,1000,false,null,null
+301,plasma.magnesium,Magnesium Plasma,10000,15,55536,10,false,null,null
+302,molten.manganese,Molten Manganese,1519,3,1000,1000,false,null,null
+303,plasma.manganese,Manganese Plasma,10000,15,55536,10,false,null,null
+304,plasma.mercury,Mercury Plasma,10000,15,55536,10,false,null,null
+305,molten.meteoriciron,Molten Meteoric Iron,1811,5,1000,1000,false,null,null
+306,plasma.meteoriciron,Meteoric Iron Plasma,10000,15,55536,10,false,null,null
+307,molten.molybdenum,Molten Molybdenum,2896,11,1000,1000,false,null,null
+308,plasma.molybdenum,Molybdenum Plasma,10000,15,55536,10,false,null,null
+309,molten.naquadah,Molten Naquadah,5400,15,1000,1000,false,null,null
+310,plasma.naquadah,Naquadah Plasma,10000,15,55536,10,false,null,null
+311,molten.neodymium,Molten Neodymium,1297,2,1000,1000,false,null,null
+312,plasma.neodymium,Neodymium Plasma,10000,15,55536,10,false,null,null
+313,molten.neutronium,Molten Neutronium,10000,15,1000,1000,false,null,null
+314,plasma.neutronium,Neutronium Plasma,10000,15,55536,10,false,null,null
+315,molten.nickel,Molten Nickel,1728,5,1000,1000,false,null,null
+316,plasma.nickel,Nickel Plasma,10000,15,55536,10,false,null,null
+317,molten.niobium,Molten Niobium,2750,10,1000,1000,false,null,null
+318,plasma.niobium,Niobium Plasma,10000,15,55536,10,false,null,null
+319,plasma.nitrogen,Nitrogen Plasma,10000,15,55536,10,false,null,null
+320,plasma.null,NULL Plasma,10000,15,55536,10,false,null,null
+321,molten.oriharukon,Molten Oriharukon,5400,15,1000,1000,false,null,null
+322,plasma.oriharukon,Oriharukon Plasma,10000,15,55536,10,false,null,null
+323,molten.osmium,Molten Osmium,3306,13,1000,1000,false,null,null
+324,plasma.osmium,Osmium Plasma,10000,15,55536,10,false,null,null
+325,plasma.oxygen,Oxygen Plasma,10000,15,55536,10,false,null,null
+326,molten.palladium,Molten Palladium,1828,5,1000,1000,false,null,null
+327,plasma.palladium,Palladium Plasma,10000,15,55536,10,false,null,null
+328,plasma.phosphorus,Phosphorus Plasma,10000,15,55536,10,false,null,null
+329,molten.platinum,Molten Platinum,2041,6,1000,1000,false,null,null
+330,plasma.platinum,Platinum Plasma,10000,15,55536,10,false,null,null
+331,molten.plutonium,Molten Plutonium 239,912,0,1000,1000,false,null,null
+332,plasma.plutonium,Plutonium 239 Plasma,10000,15,55536,10,false,null,null
+333,molten.potassium,Molten Potassium,336,0,1000,1000,false,null,null
+334,plasma.potassium,Potassium Plasma,10000,15,55536,10,false,null,null
+335,molten.praseodymium,Molten Praseodymium,1208,2,1000,1000,false,null,null
+336,plasma.praseodymium,Praseodymium Plasma,10000,15,55536,10,false,null,null
+337,molten.promethium,Molten Promethium,1315,2,1000,1000,false,null,null
+338,plasma.promethium,Promethium Plasma,10000,15,55536,10,false,null,null
+339,plasma.radon,Radon Plasma,10000,15,55536,10,false,null,null
+340,molten.rubidium,Molten Rubidium,312,0,1000,1000,false,null,null
+341,plasma.rubidium,Rubidium Plasma,10000,15,55536,10,false,null,null
+342,molten.samarium,Molten Samarium,1345,2,1000,1000,false,null,null
+343,plasma.samarium,Samarium Plasma,10000,15,55536,10,false,null,null
+344,molten.scandium,Molten Scandium,1814,5,1000,1000,false,null,null
+345,plasma.scandium,Scandium Plasma,10000,15,55536,10,false,null,null
+346,molten.silicon,Molten Raw Silicon,2273,8,1000,1000,false,null,null
+347,plasma.silicon,Raw Silicon Plasma,10000,15,55536,10,false,null,null
+348,molten.silver,Molten Silver,1234,2,1000,1000,false,null,null
+349,plasma.silver,Silver Plasma,10000,15,55536,10,false,null,null
+350,plasma.sodium,Sodium Plasma,10000,15,55536,10,false,null,null
+351,molten.strontium,Molten Strontium,1050,1,1000,1000,false,null,null
+352,plasma.strontium,Strontium Plasma,10000,15,55536,10,false,null,null
+353,plasma.sulfur,Sulfur Plasma,10000,15,55536,10,false,null,null
+354,molten.tantalum,Molten Tantalum,3290,13,1000,1000,false,null,null
+355,plasma.tantalum,Tantalum Plasma,10000,15,55536,10,false,null,null
+356,molten.tellurium,Molten Tellurium,722,0,1000,1000,false,null,null
+357,plasma.tellurium,Tellurium Plasma,10000,15,55536,10,false,null,null
+358,molten.terbium,Molten Terbium,1629,4,1000,1000,false,null,null
+359,plasma.terbium,Terbium Plasma,10000,15,55536,10,false,null,null
+360,molten.thorium,Molten Thorium,2115,7,1000,1000,false,null,null
+361,plasma.thorium,Thorium Plasma,10000,15,55536,10,false,null,null
+362,molten.thulium,Molten Thulium,1818,5,1000,1000,false,null,null
+363,plasma.thulium,Thulium Plasma,10000,15,55536,10,false,null,null
+364,molten.tin,Molten Tin,505,0,1000,1000,false,null,null
+365,plasma.tin,Tin Plasma,10000,15,55536,10,false,null,null
+366,molten.titanium,Molten Titanium,1941,6,1000,1000,false,null,null
+367,plasma.titanium,Titanium Plasma,10000,15,55536,10,false,null,null
+368,molten.tritanium,Molten Tritanium,9900,15,1000,1000,false,null,null
+369,plasma.tritanium,Tritanium Plasma,10000,15,55536,10,false,null,null
+370,molten.tungsten,Molten Tungsten,3695,15,1000,1000,false,null,null
+371,plasma.tungsten,Tungsten Plasma,10000,15,55536,10,false,null,null
+372,molten.uranium,Molten Uranium 238,1405,3,1000,1000,false,null,null
+373,plasma.uranium,Uranium 238 Plasma,10000,15,55536,10,false,null,null
+374,molten.vanadium,Molten Vanadium,2183,7,1000,1000,false,null,null
+375,plasma.vanadium,Vanadium Plasma,10000,15,55536,10,false,null,null
+376,molten.ytterbium,Molten Ytterbium,1097,1,1000,1000,false,null,null
+377,plasma.ytterbium,Ytterbium Plasma,10000,15,55536,10,false,null,null
+378,molten.yttrium,Molten Yttrium,1799,5,1000,1000,false,null,null
+379,plasma.yttrium,Yttrium Plasma,10000,15,55536,10,false,null,null
+380,molten.zinc,Molten Zinc,692,0,1000,1000,false,null,null
+381,plasma.zinc,Zinc Plasma,10000,15,55536,10,false,null,null
+382,plasma.deuterium,Deuterium Plasma,10000,15,55536,10,false,null,null
+383,plasma.helium_3,Helium-3 Plasma,10000,15,55536,10,false,null,null
+384,molten.plutonium241,Molten Plutonium 241,912,0,1000,1000,false,null,null
+385,plasma.plutonium241,Plutonium 241 Plasma,10000,15,55536,10,false,null,null
+386,plasma.tritium,Tritium Plasma,10000,15,55536,10,false,null,null
+387,molten.uranium235,Molten Uranium 235,1405,3,1000,1000,false,null,null
+388,plasma.uranium235,Uranium 235 Plasma,10000,15,55536,10,false,null,null
+389,flocculationwasteliquid,Flocculation Waste Liquid,273,0,1000,1000,false,null,null
+390,grade1purifiedwater,Filtered Water (Grade 1),273,0,1000,1000,false,null,null
+391,grade2purifiedwater,Ozonated Water (Grade 2),273,0,1000,1000,false,null,null
+392,grade3purifiedwater,Flocculated Water (Grade 3),273,0,1000,1000,false,null,null
+393,grade4purifiedwater,pH Neutralized Water (Grade 4),273,0,1000,1000,false,null,null
+394,grade5purifiedwater,Extreme-Temperature Treated Water (Grade 5),273,0,1000,1000,false,null,null
+395,grade6purifiedwater,Ultraviolet Treated Electrically Neutral Water (Grade 6),273,0,1000,1000,false,null,null
+396,grade7purifiedwater,Degassed Decontaminant-Free Water (Grade 7),273,0,1000,1000,false,null,null
+397,grade8purifiedwater,Subatomically Perfect Water (Grade 8),273,0,1000,1000,false,null,null
+398,molten.darkthaumium,Molten Dark Thaumium,1000,1,1000,1000,false,null,null
+399,molten.draconium,Molten Draconium,5000,15,1000,1000,false,null,null
+400,plasma.draconium,Draconium Plasma,10000,15,55536,10,false,null,null
+401,molten.draconiumawakened,Molten Awakened Draconium,9900,15,1000,1000,false,null,null
+402,plasma.draconiumawakened,Awakened Draconium Plasma,10000,15,55536,10,false,null,null
+403,molten.heeendium,Molten Endium,1000,1,1000,1000,false,null,null
+404,molten.phasedgold,Molten Phased Gold,1000,1,1000,1000,false,null,null
+405,molten.phasediron,Molten Phased Iron,3300,13,1000,1000,false,null,null
+406,molten.serpentine,Molten Serpentine,1000,1,1000,1000,false,null,null
+407,molten.teslatite,Molten Teslatite,1000,1,1000,1000,false,null,null
+408,molten.adamantium,Molten Adamantium,7200,15,1000,1000,false,null,null
+409,molten.adluorite,Molten Adluorite,1000,1,1000,1000,false,null,null
+410,molten.alduorite,Molten Alduorite,6600,15,1000,1000,false,null,null
+411,molten.amordrine,Molten Amordrine,1000,1,1000,1000,false,null,null
+412,molten.ardite,Molten Ardite,1600,4,1000,1000,false,null,null
+413,plasma.ardite,Ardite Plasma,10000,15,55536,10,false,null,null
+414,molten.aredrite,Molten Aredrite,1000,1,1000,1000,false,null,null
+415,molten.blutonium,Molten Blutonium,1000,1,1000,1000,false,null,null
+416,molten.ceruclase,Molten Ceruclase,6600,15,1000,1000,false,null,null
+417,molten.darkiron,Molten Deep Dark Iron,1000,1,1000,1000,false,null,null
+418,molten.desichalkos,Molten Desichalkos,1000,1,1000,1000,false,null,null
+419,molten.duranium,Molten Duranium,1000,1,1000,1000,false,null,null
+420,molten.electrumflux,Molten Fluxed Electrum,9000,15,1000,1000,false,null,null
+421,molten.enderiumbase,Molten Enderium Base,3600,15,1000,1000,false,null,null
+422,molten.fierysteel,Molten Fiery Steel,1811,5,1000,1000,false,null,null
+423,molten.force,Molten Force,1000,1,1000,1000,false,null,null
+424,molten.glowstone,Molten Glowstone,1000,1,1000,1000,false,null,null
+425,molten.hematite,Molten Hematite,1000,1,1000,1000,false,null,null
+426,molten.hsla,Molten HSLA Steel,1811,5,1000,1000,false,null,null
+427,molten.infusedgold,Molten Infused Gold,1000,1,1000,1000,false,null,null
+428,molten.mercassium,Molten Mercassium,1000,1,1000,1000,false,null,null
+429,molten.meteoricsteel,Molten Meteoric Steel,1811,5,1000,1000,false,null,null
+430,molten.naquadahalloy,Molten Naquadah Alloy,7200,15,1000,1000,false,null,null
+431,molten.naquadahenriched,Molten Enriched Naquadah,4500,15,1000,1000,false,null,null
+432,molten.naquadria,Molten Naquadria,9000,15,1000,1000,false,null,null
+433,plasma.naquadria,Naquadria Plasma,10000,15,55536,10,false,null,null
+434,molten.obsidianflux,Molten Fluxed Obsidian,1000,1,1000,1000,false,null,null
+435,molten.orichalcum,Molten Orichalcum,6000,15,1000,1000,false,null,null
+436,molten.osmonium,Molten Osmonium,1000,1,1000,1000,false,null,null
+437,molten.phoenixite,Molten Phoenixite,1000,1,1000,1000,false,null,null
+438,molten.rubracium,Molten Rubracium,1000,1,1000,1000,false,null,null
+439,molten.tartarite,Molten Tartarite,10400,15,1000,1000,false,null,null
+440,molten.void,Molten Void Metal,1000,1,1000,1000,false,null,null
+441,molten.vulcanite,Molten Vulcanite,8400,15,1000,1000,false,null,null
+442,molten.vyroxeres,Molten Vyroxeres,5400,15,1000,1000,false,null,null
+443,molten.yellorium,Molten Yellorium,1000,1,1000,1000,false,null,null
+444,molten.zectium,Molten Zectium,1000,1,1000,1000,false,null,null
+445,molten.cheese,Molten Cheese,320,0,1000,1000,false,null,null
+446,fermentedbiomass,Fermented Biomass,295,0,1000,1000,false,null,null
+447,advancedglue,Advanced Glue,295,0,1000,1000,false,null,null
+448,molten.reinforced,Molten Reinforced,1000,1,1000,1000,false,null,null
+449,weedex9000,Weed-EX 9000,295,0,1000,1000,false,null,null
+450,woodgas,Wood Gas,295,0,-100,200,false,null,null
+451,woodtar,Wood Tar,295,0,1000,1000,false,null,null
+452,woodvinegar,Wood Vinegar,295,0,1000,1000,false,null,null
+453,molten.aluminiumbrass,Molten Aluminium Brass,1000,1,1000,1000,false,null,null
+454,molten.osmiridium,Molten Osmiridium,3500,15,1000,1000,false,null,null
+455,molten.sunnarium,Molten Sunnarium,4200,15,1000,1000,false,null,null
+456,aceticacid,Acetic Acid,289,0,1000,1000,false,null,null
+457,acetone,Acetone,178,0,1000,1000,false,null,null
+458,allylchloride,Allyl Chloride,138,0,1000,1000,false,null,null
+459,molten.annealedcopper,Molten Annealed Copper,1357,2,1000,1000,false,null,null
+460,molten.batteryalloy,Molten Battery Alloy,660,0,1000,1000,false,null,null
+461,benzene,Benzene,279,0,1000,1000,false,null,null
+462,molten.brass,Molten Brass,1190,2,1000,1000,false,null,null
+463,molten.bronze,Molten Bronze,1144,1,1000,1000,false,null,null
+464,chlorobenzene,Chlorobenzene,228,0,1000,1000,false,null,null
+465,molten.chromiumdioxide,Molten Chromium Dioxide,650,0,1000,1000,false,null,null
+466,molten.cupronickel,Molten Cupronickel,1542,4,1000,1000,false,null,null
+467,molten.deepiron,Molten Deep Iron,7500,15,1000,1000,false,null,null
+468,dilutedhydrochloricacid_gt5u,Diluted Hydrochloric Acid,92,0,1000,1000,false,null,null
+469,molten.electrum,Molten Electrum,1285,2,1000,1000,false,null,null
+470,molten.epoxid,Molten Epoxid,400,0,1000,1000,false,null,null
+471,molten.invar,Molten Invar,1783,5,1000,1000,false,null,null
+472,molten.kanthal,Molten Kanthal,1800,5,1000,1000,false,null,null
+473,molten.magnalium,Molten Magnalium,929,0,1000,1000,false,null,null
+474,molten.nichrome,Molten Nichrome,2700,10,1000,1000,false,null,null
+475,molten.nickelzincferrite,Molten Nickel-Zinc Ferrite,721,0,1000,1000,false,null,null
+476,molten.niobiumnitride,Molten Niobium Nitride,2573,9,1000,1000,false,null,null
+477,molten.niobiumtitanium,Molten Niobium-Titanium,4500,15,1000,1000,false,null,null
+478,noblegases,Noble Gases,295,0,-100,200,false,null,null
+479,molten.obsidian,Molten Obsidian,642,0,1000,1000,false,null,null
+480,molten.pigiron,Molten Pig Iron,1000,1,1000,1000,false,null,null
+481,molten.polycaprolactam,Molten Polycaprolactam,500,0,1000,1000,false,null,null
+482,molten.plastic,Molten Polyethylene,400,0,1000,1000,false,null,null
+483,molten.polytetrafluoroethylene,Molten Polytetrafluoroethylene,600,0,1000,1000,false,null,null
+484,molten.rubber,Molten Rubber,400,0,1000,1000,false,null,null
+485,molten.silicone,Molten Silicone Rubber,900,0,1000,1000,false,null,null
+486,densesteam,Dense Steam,-1,0,-100,200,false,null,null
+487,densesuperheatedsteam,Dense Superheated Steam,-1,0,-100,200,false,null,null
+488,densesupercriticalsteam,Dense Supercritical Steam,-1,0,-100,200,false,null,null
+489,supercoolant,Super Coolant,1,0,1000,1000,false,null,null
+490,molten.enrichedholmium,Molten Enriched Holmium,3000,12,1000,1000,false,null,null
+491,molten.tengampurified,Molten Purified Tengam,1000,1,1000,1000,false,null,null
+492,molten.tengamattuned,Molten Attuned Tengam,1000,1,1000,1000,false,null,null
+493,lightlyhydrocracked.gas,Lightly Hydro-Cracked Refinery Gas,775,0,-100,200,false,null,null
+494,moderatelyhydrocracked.gas,Moderately Hydro-Cracked Refinery Gas,775,0,-100,200,false,null,null
+495,severelyhydrocracked.gas,Severely Hydro-Cracked Refinery Gas,775,0,-100,200,false,null,null
+496,lightlysteamcracked.gas,Lightly Steam-Cracked Refinery Gas,775,0,-100,200,false,null,null
+497,moderatelysteamcracked.gas,Moderately Steam-Cracked Refinery Gas,775,0,-100,200,false,null,null
+498,severelysteamcracked.gas,Severely Steam-Cracked Refinery Gas,775,0,-100,200,false,null,null
+499,lightlyhydrocracked.heavyfuel,Lightly Hydro-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+500,moderatelyhydrocracked.heavyfuel,Moderately Hydro-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+501,severelyhydrocracked.heavyfuel,Severely Hydro-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+502,lightlysteamcracked.heavyfuel,Lightly Steam-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+503,moderatelysteamcracked.heavyfuel,Moderately Steam-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+504,severelysteamcracked.heavyfuel,Severely Steam-Cracked Heavy Fuel,775,0,-100,200,false,null,null
+505,lightlyhydrocracked.lightfuel,Lightly Hydro-Cracked Light Fuel,775,0,-100,200,false,null,null
+506,moderatelyhydrocracked.lightfuel,Moderately Hydro-Cracked Light Fuel,775,0,-100,200,false,null,null
+507,severelyhydrocracked.lightfuel,Severely Hydro-Cracked Light Fuel,775,0,-100,200,false,null,null
+508,lightlysteamcracked.lightfuel,Lightly Steam-Cracked Light Fuel,775,0,-100,200,false,null,null
+509,moderatelysteamcracked.lightfuel,Moderately Steam-Cracked Light Fuel,775,0,-100,200,false,null,null
+510,severelysteamcracked.lightfuel,Severely Steam-Cracked Light Fuel,775,0,-100,200,false,null,null
+511,lightlyhydrocracked.naphtha,Lightly Hydro-Cracked Naphtha,775,0,-100,200,false,null,null
+512,moderatelyhydrocracked.naphtha,Moderately Hydro-Cracked Naphtha,775,0,-100,200,false,null,null
+513,severelyhydrocracked.naphtha,Severely Hydro-Cracked Naphtha,775,0,-100,200,false,null,null
+514,lightlysteamcracked.naphtha,Lightly Steam-Cracked Naphtha,775,0,-100,200,false,null,null
+515,moderatelysteamcracked.naphtha,Moderately Steam-Cracked Naphtha,775,0,-100,200,false,null,null
+516,severelysteamcracked.naphtha,Severely Steam-Cracked Naphtha,775,0,-100,200,false,null,null
+517,biomediumraw,Raw Bio Catalyst Medium,295,0,1000,1000,false,null,null
+518,biohmediumsterilized,Sterilized Bio Catalyst Medium,295,0,1000,1000,false,null,null
+519,molten.reinforcedglass,Molten Reinforced Glass,2000,6,1000,1000,false,null,null
+520,growthmediumraw,Raw Growth Catalyst Medium,295,0,1000,1000,false,null,null
+521,growthmediumsterilized,Growth Catalyst Medium,295,0,1000,1000,false,null,null
+522,biodiesel,Bio Diesel,295,0,1000,1000,false,null,null
+523,butadiene,Butadiene,295,0,-100,200,false,null,null
+524,lightlyhydrocracked.butadiene,Lightly Hydro-Cracked Butadiene,775,0,-100,200,false,null,null
+525,moderatelyhydrocracked.butadiene,Moderately Hydro-Cracked Butadiene,775,0,-100,200,false,null,null
+526,severelyhydrocracked.butadiene,Severely Hydro-Cracked Butadiene,775,0,-100,200,false,null,null
+527,lightlysteamcracked.butadiene,Lightly Steam-Cracked Butadiene,775,0,-100,200,false,null,null
+528,moderatelysteamcracked.butadiene,Moderately Steam-Cracked Butadiene,775,0,-100,200,false,null,null
+529,severelysteamcracked.butadiene,Severely Steam-Cracked Butadiene,775,0,-100,200,false,null,null
+530,butane,Butane,295,0,-100,200,false,null,null
+531,lightlyhydrocracked.butane,Lightly Hydro-Cracked Butane,775,0,-100,200,false,null,null
+532,moderatelyhydrocracked.butane,Moderately Hydro-Cracked Butane,775,0,-100,200,false,null,null
+533,severelyhydrocracked.butane,Severely Hydro-Cracked Butane,775,0,-100,200,false,null,null
+534,lightlysteamcracked.butane,Lightly Steam-Cracked Butane,775,0,-100,200,false,null,null
+535,moderatelysteamcracked.butane,Moderately Steam-Cracked Butane,775,0,-100,200,false,null,null
+536,severelysteamcracked.butane,Severely Steam-Cracked Butane,775,0,-100,200,false,null,null
+537,butene,Butene,295,0,-100,200,false,null,null
+538,lightlyhydrocracked.butene,Lightly Hydro-Cracked Butene,775,0,-100,200,false,null,null
+539,moderatelyhydrocracked.butene,Moderately Hydro-Cracked Butene,775,0,-100,200,false,null,null
+540,severelyhydrocracked.butene,Severely Hydro-Cracked Butene,775,0,-100,200,false,null,null
+541,lightlysteamcracked.butene,Lightly Steam-Cracked Butene,775,0,-100,200,false,null,null
+542,moderatelysteamcracked.butene,Moderately Steam-Cracked Butene,775,0,-100,200,false,null,null
+543,severelysteamcracked.butene,Severely Steam-Cracked Butene,775,0,-100,200,false,null,null
+544,calciumacetatesolution,Calcium Acetate Solution,433,0,1000,1000,false,null,null
+545,carbonmonoxide,Carbon Monoxide,295,0,-100,200,false,null,null
+546,chloramine,Chloramine,207,0,1000,1000,false,null,null
+547,chloroform,Chloroform,210,0,1000,1000,false,null,null
+548,chloromethane,Chloromethane,295,0,-100,200,false,null,null
+549,isopropylbenzene,Isopropylbenzene,177,0,1000,1000,false,null,null
+550,dichlorobenzene,Dichlorobenzene,327,0,1000,1000,false,null,null
+551,dimethylamine,Dimethylamine,295,0,-100,200,false,null,null
+552,dimethyldichlorosilane,Dimethyldichlorosilane,197,0,1000,1000,false,null,null
+553,"1,1dimethylhydrazine","1,1-Dimethylhydrazine",216,0,1000,1000,false,null,null
+554,dinitrogentetroxide,Dinitrogen Tetroxide,295,0,-100,200,false,null,null
+555,ethane,Ethane,295,0,-100,200,false,null,null
+556,lightlyhydrocracked.ethane,Lightly Hydro-Cracked Ethane,775,0,-100,200,false,null,null
+557,moderatelyhydrocracked.ethane,Moderately Hydro-Cracked Ethane,775,0,-100,200,false,null,null
+558,severelyhydrocracked.ethane,Severely Hydro-Cracked Ethane,775,0,-100,200,false,null,null
+559,lightlysteamcracked.ethane,Lightly Steam-Cracked Ethane,775,0,-100,200,false,null,null
+560,moderatelysteamcracked.ethane,Moderately Steam-Cracked Ethane,775,0,-100,200,false,null,null
+561,severelysteamcracked.ethane,Severely Steam-Cracked Ethane,775,0,-100,200,false,null,null
+562,ethenone,Ethenone,295,0,-100,200,false,null,null
+563,ethylene,Ethylene,295,0,-100,200,false,null,null
+564,lightlyhydrocracked.ethylene,Lightly Hydro-Cracked Ethylene,775,0,-100,200,false,null,null
+565,moderatelyhydrocracked.ethylene,Moderately Hydro-Cracked Ethylene,775,0,-100,200,false,null,null
+566,severelyhydrocracked.ethylene,Severely Hydro-Cracked Ethylene,775,0,-100,200,false,null,null
+567,lightlysteamcracked.ethylene,Lightly Steam-Cracked Ethylene,775,0,-100,200,false,null,null
+568,moderatelysteamcracked.ethylene,Moderately Steam-Cracked Ethylene,775,0,-100,200,false,null,null
+569,severelysteamcracked.ethylene,Severely Steam-Cracked Ethylene,775,0,-100,200,false,null,null
+570,glycerol,Glycerol,291,0,1000,1000,false,null,null
+571,hydrochloricacid_gt5u,Hydrochloric Acid,247,0,1000,1000,false,null,null
+572,hydrofluoricacid_gt5u,Hydrofluoric Acid,190,0,1000,1000,false,null,null
+573,hypochlorousacid,Hypochlorous Acid,161,0,1000,1000,false,null,null
+574,ironiiichloride,Iron III Chloride,273,0,1000,1000,false,null,null
+575,isoprene,Isoprene,129,0,1000,1000,false,null,null
+576,methanol,Methanol,176,0,1000,1000,false,null,null
+577,methylacetate,Methyl Acetate,190,0,1000,1000,false,null,null
+578,nitricacid,Nitric Acid,231,0,1000,1000,false,null,null
+579,nitricoxide,Nitric Oxide,295,0,-100,200,false,null,null
+580,phenol,Phenol,314,0,1000,1000,false,null,null
+581,phosphoricacid_gt5u,Phosphoric Acid,316,0,1000,1000,false,null,null
+582,molten.polyphenylenesulfide,Molten Polyphenylene Sulfide,554,0,1000,1000,false,null,null
+583,molten.polystyrene,Molten Polystyrene,513,0,1000,1000,false,null,null
+584,polyvinylacetate,Polyvinyl Acetate,333,0,1000,1000,false,null,null
+585,molten.polyvinylchloride,Molten Polyvinyl Chloride,433,0,1000,1000,false,null,null
+586,propane,Propane,295,0,-100,200,false,null,null
+587,lightlyhydrocracked.propane,Lightly Hydro-Cracked Propane,775,0,-100,200,false,null,null
+588,moderatelyhydrocracked.propane,Moderately Hydro-Cracked Propane,775,0,-100,200,false,null,null
+589,severelyhydrocracked.propane,Severely Hydro-Cracked Propane,775,0,-100,200,false,null,null
+590,lightlysteamcracked.propane,Lightly Steam-Cracked Propane,775,0,-100,200,false,null,null
+591,moderatelysteamcracked.propane,Moderately Steam-Cracked Propane,775,0,-100,200,false,null,null
+592,severelysteamcracked.propane,Severely Steam-Cracked Propane,775,0,-100,200,false,null,null
+593,propene,Propene,295,0,-100,200,false,null,null
+594,lightlyhydrocracked.propene,Lightly Hydro-Cracked Propene,775,0,-100,200,false,null,null
+595,moderatelyhydrocracked.propene,Moderately Hydro-Cracked Propene,775,0,-100,200,false,null,null
+596,severelyhydrocracked.propene,Severely Hydro-Cracked Propene,775,0,-100,200,false,null,null
+597,lightlysteamcracked.propene,Lightly Steam-Cracked Propene,775,0,-100,200,false,null,null
+598,moderatelysteamcracked.propene,Moderately Steam-Cracked Propene,775,0,-100,200,false,null,null
+599,severelysteamcracked.propene,Severely Steam-Cracked Propene,775,0,-100,200,false,null,null
+600,saltwater,Salt Water,271,0,1000,1000,false,null,null
+601,styrene,Styrene,243,0,1000,1000,false,null,null
+602,molten.styrenebutadienerubber,Molten Styrene-Butadiene Rubber,526,0,1000,1000,false,null,null
+603,sulfurdioxide,Sulfur Dioxide,295,0,-100,200,false,null,null
+604,sulfurtrioxide,Sulfur Trioxide,295,0,-100,200,false,null,null
+605,tetrafluoroethylene,Tetrafluoroethylene,295,0,-100,200,false,null,null
+606,tetranitromethane,Tetranitromethane,287,0,1000,1000,false,null,null
+607,vinylacetate,Vinyl Acetate,180,0,1000,1000,false,null,null
+608,vinylchloride,Vinyl Chloride,295,0,-100,200,false,null,null
+609,dichlorosilane,Dichlorosilane,295,0,-100,200,false,null,null
+610,hexachlorodisilane,Hexachlorodisilane,272,0,1000,1000,false,null,null
+611,silane,Silane,295,0,-100,200,false,null,null
+612,molten.siliconsolargrade,Molten Silicon Solar Grade (Poly SI),2273,8,1000,1000,false,null,null
+613,silicontetrachloride,Silicon Tetrachloride,204,0,1000,1000,false,null,null
+614,silicontetrafluoride,Silicon Tetrafluoride,295,0,-100,200,false,null,null
+615,trichlorosilane,Trichlorosilane,139,0,1000,1000,false,null,null
+616,molten.galliumarsenide,Molten Gallium Arsenide,696,0,1000,1000,false,null,null
+617,molten.indiumgalliumphosphide,Molten Indium Gallium Phosphide,349,0,1000,1000,false,null,null
+618,molten.solderingalloy,Molten Soldering Alloy,400,0,1000,1000,false,null,null
+619,molten.stainlesssteel,Molten Stainless Steel,1810,5,1000,1000,false,null,null
+620,molten.steel,Molten Steel,1811,5,1000,1000,false,null,null
+621,molten.tinalloy,Molten Tin Alloy,1158,1,1000,1000,false,null,null
+622,molten.ultimet,Molten Ultimet,2700,10,1000,1000,false,null,null
+623,molten.vanadiumgallium,Molten Vanadium-Gallium,4500,15,1000,1000,false,null,null
+624,molten.castiron,Molten Cast Iron,1811,5,1000,1000,false,null,null
+625,molten.yttriumbariumcuprate,Molten Yttrium Barium Cuprate,4500,15,1000,1000,false,null,null
+626,molten.alumite,Molten Obzinite,929,0,1000,1000,false,null,null
+627,molten.bismuthbronze,Molten Bismuth Bronze,1061,1,1000,1000,false,null,null
+628,molten.blackbronze,Molten Black Bronze,1328,2,1000,1000,false,null,null
+629,molten.blacksteel,Molten Black Steel,1697,4,1000,1000,false,null,null
+630,molten.chrysotile,Molten Chrysotile,9400,15,1000,1000,false,null,null
+631,molten.cobaltbrass,Molten Cobalt Brass,1178,1,1000,1000,false,null,null
+632,molten.damascussteel,Molten Damascus Steel,2000,6,1000,1000,false,null,null
+633,dilutedsulfuricacid,Diluted Sulfuric Acid,295,0,1000,1000,false,null,null
+634,molten.electricalsteel,Molten Electrical Steel,1811,5,1000,1000,false,null,null
+635,molten.epoxidfiberreinforced,Molten Fiber-Reinforced Epoxy Resin,400,0,1000,1000,false,null,null
+636,molten.knightmetal,Molten Knightmetal,2874,11,1000,1000,false,null,null
+637,molten.manyullyn,Molten Manyullyn,3600,15,1000,1000,false,null,null
+638,molten.realgar,Molten Realgar,739,0,1000,1000,false,null,null
+639,redmud,Red Mud,295,0,1000,1000,false,null,null
+640,plasma.redstone,Redstone Plasma,10000,15,55536,10,false,null,null
+641,molten.rosegold,Molten Rose Gold,1341,2,1000,1000,false,null,null
+642,molten.sterlingsilver,Molten Sterling Silver,1258,2,1000,1000,false,null,null
+643,molten.sugar,Molten Sugar,462,0,1000,1000,false,null,null
+644,molten.thaumium,Molten Thaumium,3405,14,1000,1000,false,null,null
+645,molten.tpvalloy,Molten TPV-Alloy,3000,12,1000,1000,false,null,null
+646,molten.tungstencarbide,Molten Tungstencarbide,2460,9,1000,1000,false,null,null
+647,molten.tungstensteel,Molten Tungstensteel,4000,15,1000,1000,false,null,null
+648,molten.vanadiumsteel,Molten Vanadiumsteel,1453,3,1000,1000,false,null,null
+649,molten.vinteum,Molten Vinteum,1000,1,1000,1000,false,null,null
+650,molten.bluesteel,Molten Blue Steel,1617,4,1000,1000,false,null,null
+651,molten.borosilicateglass,Molten Borosilicate Glass,1606,4,1000,1000,false,null,null
+652,molten.darksteel,Molten Dark Steel,817,0,1000,1000,false,null,null
+653,molten.hssg,Molten HSS-G,4500,15,1000,1000,false,null,null
+654,molten.ironwood,Molten Ironwood,1977,6,1000,1000,false,null,null
+655,molten.redalloy,Molten Red Alloy,500,0,1000,1000,false,null,null
+656,molten.redsteel,Molten Red Steel,1591,4,1000,1000,false,null,null
+657,molten.redstonealloy,Molten Redstone Alloy,671,0,1000,1000,false,null,null
+658,molten.conductiveiron,Molten Conductive Iron,1238,2,1000,1000,false,null,null
+659,molten.endsteel,Molten End Steel,940,0,1000,1000,false,null,null
+660,molten.hsse,Molten HSS-E,5400,15,1000,1000,false,null,null
+661,molten.hsss,Molten HSS-S,5400,15,1000,1000,false,null,null
+662,molten.pulsatingiron,Molten Pulsating Iron,1519,3,1000,1000,false,null,null
+663,molten.crystallinealloy,Molten Crystalline Alloy,4500,15,1000,1000,false,null,null
+664,molten.energeticalloy,Molten Energetic Alloy,1424,3,1000,1000,false,null,null
+665,molten.energeticsilver,Molten Energetic Silver,1389,3,1000,1000,false,null,null
+666,molten.melodicalloy,Molten Melodic Alloy,5400,15,1000,1000,false,null,null
+667,molten.crystallinepinkslime,Molten Crystalline Pink Slime,5000,15,1000,1000,false,null,null
+668,molten.stellaralloy,Molten Stellar Alloy,7200,15,1000,1000,false,null,null
+669,molten.vibrantalloy,Molten Vibrant Alloy,3300,13,1000,1000,false,null,null
+670,molten.vividalloy,Molten Vivid Alloy,3300,13,1000,1000,false,null,null
+671,"3,3diaminobenzidine","3,3-Diaminobenzidine",448,0,1000,1000,false,null,null
+672,"3,3dichlorobenzidine","3,3-Dichlorobenzidine",405,0,1000,1000,false,null,null
+673,dimethylbenzene,"1,2-Dimethylbenzene",248,0,1000,1000,false,null,null
+674,diphenylisophtalate,Diphenyl Isophthalate,409,0,1000,1000,false,null,null
+675,2nitrochlorobenzene,2-Nitrochlorobenzene,306,0,1000,1000,false,null,null
+676,phtalicacid,Phthalic Acid,207,0,1000,1000,false,null,null
+677,molten.polybenzimidazole,Molten Polybenzimidazole,1450,3,1000,1000,false,null,null
+678,ethyltertbutylether,Anti-Knock Agent,179,0,1000,1000,false,null,null
+679,highoctanegasoline,High Octane Gasoline,295,0,1000,1000,false,null,null
+680,rawgasoline,Raw Gasoline,295,0,1000,1000,false,null,null
+681,gasoline,Gasoline,295,0,1000,1000,false,null,null
+682,mtbereactionmixture(butene),MTBE Reaction Mixture (Butene),295,0,-100,200,false,null,null
+683,mtbereactionmixture(butane),MTBE Reaction Mixture (Butane),295,0,-100,200,false,null,null
+684,nitrousoxide,Nitrous Oxide,295,0,-100,200,false,null,null
+685,octane,Octane,216,0,1000,1000,false,null,null
+686,molten.bloodinfusediron,Molten Blood Infused Iron,2400,8,1000,1000,false,null,null
+687,molten.electrotine,Molten Electrotine,892,0,1000,1000,false,null,null
+688,molten.galgadorian,Molten Galgadorian,3000,12,1000,1000,false,null,null
+689,molten.enhancedgalgadorian,Molten Enhanced Galgadorian,4500,15,1000,1000,false,null,null
+690,molten.shadow,Molten Shadow Metal,1800,5,1000,1000,false,null,null
+691,molten.blackplutonium,Molten Black Plutonium,9000,15,1000,1000,false,null,null
+692,molten.callistoice,Molten Callisto Ice,1000,1,1000,1000,false,null,null
+693,molten.duralumin,Molten Duralumin,1600,4,1000,1000,false,null,null
+694,molten.ledox,Molten Ledox,1000,1,1000,1000,false,null,null
+695,molten.mysteriouscrystal,Molten Mysterious Crystal,7200,15,1000,1000,false,null,null
+696,molten.mytryl,Molten Mytryl,3600,15,1000,1000,false,null,null
+697,molten.quantium,Molten Quantium,9900,15,1000,1000,false,null,null
+698,molten.astralsilver,Molten Astral Silver,1957,6,1000,1000,false,null,null
+699,molten.bluealloy,Molten Blue Alloy,960,0,1000,1000,false,null,null
+700,molten.crudesteel,Molten Clay Compound,167,0,1000,1000,false,null,null
+701,molten.enderium,Molten Enderium,4500,15,1000,1000,false,null,null
+702,molten.mithril,Molten Mithril,6600,15,1000,1000,false,null,null
+703,molten.shadowiron,Molten Shadow Iron,8400,15,1000,1000,false,null,null
+704,molten.shadowsteel,Molten Shadow Steel,3006,12,1000,1000,false,null,null
+705,molten.soularium,Molten Soularium,800,0,1000,1000,false,null,null
+706,molten.bedrockium,Molten Bedrockium,9900,15,1000,1000,false,null,null
+707,molten.infinity,Molten Infinity,10800,15,1000,1000,false,null,null
+708,molten.infinitycatalyst,Molten Infinity Catalyst,10800,15,1000,1000,false,null,null
+709,molten.trinium,Molten Trinium,7200,15,1000,1000,false,null,null
+710,molten.pentacadmiummagnesiumhexaoxid,Molten Superconductor Base MV,2500,9,1000,1000,false,null,null
+711,molten.titaniumonabariumdecacoppereikosaoxid,Molten Superconductor Base HV,3300,13,1000,1000,false,null,null
+712,molten.uraniumtriplatinid,Molten Superconductor Base EV,4400,15,1000,1000,false,null,null
+713,molten.vanadiumtriindinid,Molten Superconductor Base IV,5200,15,1000,1000,false,null,null
+714,molten.tetraindiumditindibariumtitaniumheptacoppertetrakaidekaoxid,Molten Superconductor Base LuV,6000,15,1000,1000,false,null,null
+715,molten.tetranaquadahdiindiumhexaplatiumosminid,Molten Superconductor Base ZPM,8100,15,1000,1000,false,null,null
+716,molten.longasssuperconductornameforuvwire,Molten Superconductor Base UV,9900,15,1000,1000,false,null,null
+717,molten.longasssuperconductornameforuhvwire,Molten Superconductor Base UHV,10800,15,1000,1000,false,null,null
+718,molten.superconductoruevbase,Molten Superconductor Base UEV,11700,15,1000,1000,false,null,null
+719,molten.superconductoruivbase,Molten Superconductor Base UIV,12700,15,1000,1000,false,null,null
+720,molten.superconductorumvbase,Molten Superconductor Base UMV,13600,15,1000,1000,false,null,null
+721,polyaluminiumchloride,Polyaluminium Chloride,295,0,1000,1000,false,null,null
+722,ozone,Ozone,295,0,-100,200,false,null,null
+723,stablebaryonicmatter,Stabilised Baryonic Matter,295,0,1000,1000,false,null,null
+724,crackedradox,Cracked Radox,295,0,-100,200,false,null,null
+725,radoxgas,Radox Gas,295,0,-100,200,false,null,null
+726,heavyradox,Heavy Radox,295,0,1000,1000,false,null,null
+727,lightradox,Light Radox,295,0,-100,200,false,null,null
+728,molten.radoxpoly,Molten Radox Polymer,6203,15,1000,1000,false,null,null
+729,radoxpoly,Radox Polymer,6203,0,-100,200,false,null,null
+730,rawradox,Raw Radox,295,0,1000,1000,false,null,null
+731,superheavyradox,Super Heavy Radox,295,0,1000,1000,false,null,null
+732,superlightradox,Super Light Radox,295,0,-100,200,false,null,null
+733,xenoxene,Xenoxene,295,0,1000,1000,false,null,null
+734,dilutedxenoxene,Diluted Xenoxene,295,0,1000,1000,false,null,null
+735,netherair,Nether Air,295,0,1000,1000,false,null,null
+736,nethersemifluid,Nether Semifluid,295,0,1000,1000,false,null,null
+737,nefariousgas,Nefarious Gas,295,0,1000,1000,false,null,null
+738,nefariousoil,Nefarious Oil,295,0,1000,1000,false,null,null
+739,poornetherwaste,Poor Nether Waste,295,0,1000,1000,false,null,null
+740,richnetherwaste,Rich Nether Waste,295,0,1000,1000,false,null,null
+741,molten.hellishmetal,Molten Hellish Metal,1200,2,1000,1000,false,null,null
+742,prismarinesolution,Prismarine Solution,295,0,1000,1000,false,null,null
+743,prismarinecontaminatedhydrogenperoxide,Prismarine-Contaminated Hydrogen Peroxide,295,0,1000,1000,false,null,null
+744,prismarinerichnitrobenzenesolution,Prismarine-Rich Nitrobenzene Solution,295,0,1000,1000,false,null,null
+745,prismarinecontaminatednitrobenzenesolution,Prismarine-Contaminated Nitrobenzene Solution,295,0,1000,1000,false,null,null
+746,prismaticgas,Prismatic Gas,295,0,1000,1000,false,null,null
+747,prismaticacid,Prismatic Acid,295,0,1000,1000,false,null,null
+748,molten.prismaticnaquadah,Molten Prismatic Naquadah,1000,1,1000,1000,false,null,null
+749,prismaticnaquadahcompositeslurry,Prismatic Naquadah Composite Slurry,295,0,1000,1000,false,null,null
+750,impurefranciumsolution,Impure Francium Solution,295,0,1000,1000,false,null,null
+751,franciumslurry,Francium Slurry,295,0,1000,1000,false,null,null
+752,thoriumelutionadsorbent,Thorium Elution Adsorbent,295,0,1000,1000,false,null,null
+753,phosphoruschlorinemixture,Phosphorus-Chlorine Mixture,295,0,1000,1000,false,null,null
+754,phosphoruspentachloride,Phosphorus Pentachloride,434,0,1000,1000,false,null,null
+755,toxicair,Toxic Air,295,0,-100,200,false,null,null
+756,toxicslurry,Toxic Slurry,295,0,1000,1000,false,null,null
+757,destabilizationslurry,Destabilization Slurry,295,0,1000,1000,false,null,null
+758,agitatingslurry,Agitating Slurry,295,0,1000,1000,false,null,null
+759,ultracontaminatedgas,Ultra Contaminated Gas,295,0,-100,200,false,null,null
+760,stagnantwastewater,Stagnant Waste Water,295,0,1000,1000,false,null,null
+761,activatedwastewater,Activated Waste Water,295,0,1000,1000,false,null,null
+762,chlorosulfonicacid,Chlorosulfonic Acid,193,0,1000,1000,false,null,null
+763,poisonousslurry,Poisonous Slurry,295,0,1000,1000,false,null,null
+764,complexitycatalyst,Complexity Catalyst,295,0,1000,1000,false,null,null
+765,entropiccatalyst,Entropic Catalyst,295,0,1000,1000,false,null,null
+766,soulinfusedmedium,Soul Infused Medium,295,0,1000,1000,false,null,null
+767,molten.manasteel,Molten Manasteel,1500,3,1000,1000,false,null,null
+768,molten.terrasteel,Molten Terrasteel,5400,15,1000,1000,false,null,null
+769,molten.elvenelementium,Molten Elven Elementium,7200,15,1000,1000,false,null,null
+770,molten.gaiaspirit,Molten Gaia Spirit,1000,1,1000,1000,false,null,null
+771,diaminodiphenylmethanmixture,Diaminodiphenylmethane Mixture,365,0,1000,1000,false,null,null
+772,diphenylmethanediisocyanatemixture,Diphenylmethane Diisocyanate Mixture,310,0,1000,1000,false,null,null
+773,butyraldehyde,Butyraldehyde,176,0,1000,1000,false,null,null
+774,isobutyraldehyde,Isobutyraldehyde,208,0,1000,1000,false,null,null
+775,nickeltetracarbonyl,Nickel Tetracarbonyl,256,0,1000,1000,false,null,null
+776,ethyleneoxide,Ethylene Oxide,295,0,-100,200,false,null,null
+777,siliconoil,Silicon Oil,473,0,1000,1000,false,null,null
+778,ethyleneglycol,Ethylene Glycol,260,0,1000,1000,false,null,null
+779,acetaldehyde,Acetaldehyde,295,0,-100,200,false,null,null
+780,polyurethaneresin,Polyurethane Resin,295,0,1000,1000,false,null,null
+781,nmethylpyrolidone,N-Methyl-2-pyrrolidone,249,0,1000,1000,false,null,null
+782,acetylene,Acetylene,295,0,-100,200,false,null,null
+783,4nitroaniline,4-Nitroaniline,420,0,1000,1000,false,null,null
+784,methylamine,Methylamine,295,0,-100,200,false,null,null
+785,trimethylamine,Trimethylamine,295,0,-100,200,false,null,null
+786,gammabutyrolactone,gamma-Butyrolactone,229,0,1000,1000,false,null,null
+787,liquidcrystalkevlar,Liquid Crystal Kevlar,295,0,1000,1000,false,null,null
+788,molten.nickelaluminide,Molten Nickel Aluminide,1668,4,1000,1000,false,null,null
+789,thionylchloride,Thionyl Chloride,295,0,1000,1000,false,null,null
+790,sulfurdichloride,Sulfur Dichloride,295,0,1000,1000,false,null,null
+791,dimethylterephthalate,Dimethyl Terephthalate,415,0,1000,1000,false,null,null
+792,molten.kevlar,Molten Kevlar,1000,1,1000,1000,false,null,null
+793,terephthalicacid,Terephthalic Acid,480,0,1000,1000,false,null,null
+794,"1,3dimethylbenzene","1,3-Dimethylbenzene",225,0,1000,1000,false,null,null
+795,"1,4dimethylbenzene","1,4-Dimethylbenzene",286,0,1000,1000,false,null,null
+796,naphthenicacid,Naphthenic Acid,295,0,1000,1000,false,null,null
+797,phosphorustrichloride,Phosphorus Trichloride,179,0,1000,1000,false,null,null
+798,trimethylborate,Trimethyl Borate,239,0,1000,1000,false,null,null
+799,bauxiteslurry,Bauxite Slurry,295,0,1000,1000,false,null,null
+800,headedbauxiteslurry,Heated Bauxite Slurry,295,0,1000,1000,false,null,null
+801,sluicejuice,Sluice Juice,295,0,1000,1000,false,null,null
+802,greensapphirejuice,Green Sapphire Juice,295,0,1000,1000,false,null,null
+803,sapphirejuice,Sapphire Juice,295,0,1000,1000,false,null,null
+804,rubyjuice,Ruby Juice,295,0,1000,1000,false,null,null
+805,dimensionallytranscendentcrudecatalyst,Dimensionally Transcendent Crude Catalyst,25000000,0,1000,1000,false,null,null
+806,dimensionallytranscendentprosaiccatalyst,Dimensionally Transcendent Prosaic Catalyst,50000000,0,1000,1000,false,null,null
+807,dimensionallytranscendentresplendentcatalyst,Dimensionally Transcendent Resplendent Catalyst,75000000,0,1000,1000,false,null,null
+808,dimensionallytranscendentexoticcatalyst,Dimensionally Transcendent Exotic Catalyst,100000000,0,1000,1000,false,null,null
+809,dimensionallytranscendentstellarcatalyst,Dimensionally Transcendent Stellar Catalyst,100000000,0,1000,1000,false,null,null
+810,molten.spacetime,Molten SpaceTime,0,0,1000,1000,false,null,null
+811,molten.transcendentmetal,Molten Transcendent Metal,11700,15,1000,1000,false,null,null
+812,molten.magnetohydrodynamicallyconstrainedstarmatter,Molten Magnetohydrodynamically Constrained Star Matter,0,0,1000,1000,false,null,null
+813,molten.whitedwarfmatter,Molten White Dwarf Matter,0,0,1000,1000,false,null,null
+814,whitedwarfmatter,White Dwarf Matter,0,0,1000,1000,false,null,null
+815,molten.blackdwarfmatter,Molten Black Dwarf Matter,0,0,1000,1000,false,null,null
+816,blackdwarfmatter,Black Dwarf Matter,0,0,1000,1000,false,null,null
+817,molten.universium,Molten Universium,0,0,1000,1000,false,null,null
+818,molten.eternity,Molten Eternity,0,0,1000,1000,false,null,null
+819,molten.magmatter,Molten Magmatter,1000,1,1000,1000,false,null,null
+820,molten.sixphasedcopper,Molten Six-Phased Copper,1000,1,1000,1000,false,null,null
+821,plasma.sixphasedcopper,Six-Phased Copper Plasma,10000,15,55536,10,false,null,null
+822,molten.mellion,Molten Mellion,1000,1,1000,1000,false,null,null
+823,molten.creon,Molten Creon,1000,1,1000,1000,false,null,null
+824,plasma.creon,Creon Plasma,10000,15,55536,10,false,null,null
+825,dimensionallyshiftedsuperfluid,Dimensionally Shifted Superfluid,295,0,1000,1000,false,null,null
+826,protohalkonitebase,Molten Proto-Halkonite Steel Base,295,0,1000,1000,false,null,null
+827,moltenexohalkonitebase,Molten Exo-Halkonite Steel Preparation Base,295,0,1000,1000,false,null,null
+828,sgcrystalslurry,Stargate Crystal Slurry,295,0,1000,1000,false,null,null
+829,brightlumipodextract,Bright Lumipod Extract,298,0,1000,1000,false,null,null
+830,biocatalyzedpropulsionfluid,Biocatalyzed Propulsion Fluid,303,0,1000,1000,false,null,null
+831,molten.shijima,Molten Shijima,1000,1,1000,1000,false,null,null
+832,molten.churitsu,Molten Churitsu,1000,1,1000,1000,false,null,null
+833,molten.signalum,Molten Signalum,1000,1,1000,1000,false,null,null
+834,molten.lumium,Molten Lumium,1000,1,1000,1000,false,null,null
+835,unformed hexanite,Unformed Hexanite,9000,0,1000,1000,false,null,null
+836,potion.awkward,Awkward Brew,295,0,1000,1000,false,null,null
+837,potion.thick,Thick Brew,295,0,1000,1000,false,null,null
+838,potion.mundane,Mundane Brew,295,0,1000,1000,false,null,null
+839,potion.damage,Harming Brew,295,0,1000,1000,false,null,null
+840,potion.damage.strong,Strong Harming Brew,295,0,1000,1000,false,null,null
+841,potion.damage.splash,Splash Harming Brew,295,0,1000,1000,false,null,null
+842,potion.damage.strong.splash,Strong Splash Harming Brew,295,0,1000,1000,false,null,null
+843,potion.health,Healing Brew,295,0,1000,1000,false,null,null
+844,potion.health.strong,Strong Healing Brew,295,0,1000,1000,false,null,null
+845,potion.health.splash,Splash Healing Brew,295,0,1000,1000,false,null,null
+846,potion.health.strong.splash,Strong Splash Healing Brew,295,0,1000,1000,false,null,null
+847,potion.speed,Swiftness Brew,295,0,1000,1000,false,null,null
+848,potion.speed.strong,Strong Swiftness Brew,295,0,1000,1000,false,null,null
+849,potion.speed.long,Stretched Swiftness Brew,295,0,1000,1000,false,null,null
+850,potion.speed.splash,Splash Swiftness Brew,295,0,1000,1000,false,null,null
+851,potion.speed.strong.splash,Strong Splash Swiftness Brew,295,0,1000,1000,false,null,null
+852,potion.speed.long.splash,Stretched Splash Swiftness Brew,295,0,1000,1000,false,null,null
+853,potion.strength,Strength Brew,295,0,1000,1000,false,null,null
+854,potion.strength.strong,Strong Strength Brew,295,0,1000,1000,false,null,null
+855,potion.strength.long,Stretched Strength Brew,295,0,1000,1000,false,null,null
+856,potion.strength.splash,Splash Strength Brew,295,0,1000,1000,false,null,null
+857,potion.strength.strong.splash,Strong Splash Strength Brew,295,0,1000,1000,false,null,null
+858,potion.strength.long.splash,Stretched Splash Strength Brew,295,0,1000,1000,false,null,null
+859,potion.regen,Regenerating Brew,295,0,1000,1000,false,null,null
+860,potion.regen.strong,Strong Regenerating Brew,295,0,1000,1000,false,null,null
+861,potion.regen.long,Stretched Regenerating Brew,295,0,1000,1000,false,null,null
+862,potion.regen.splash,Splash Regenerating Brew,295,0,1000,1000,false,null,null
+863,potion.regen.strong.splash,Strong Splash Regenerating Brew,295,0,1000,1000,false,null,null
+864,potion.regen.long.splash,Stretched Splash Regenerating Brew,295,0,1000,1000,false,null,null
+865,potion.poison,Poisonous Brew,295,0,1000,1000,false,null,null
+866,potion.poison.strong,Strong Poisonous Brew,295,0,1000,1000,false,null,null
+867,potion.poison.long,Stretched Poisonous Brew,295,0,1000,1000,false,null,null
+868,potion.poison.splash,Splash Poisonous Brew,295,0,1000,1000,false,null,null
+869,potion.poison.strong.splash,Strong Splash Poisonous Brew,295,0,1000,1000,false,null,null
+870,potion.poison.long.splash,Stretched Splash Poisonous Brew,295,0,1000,1000,false,null,null
+871,potion.fireresistance,Fire Resistant Brew,375,0,1000,1000,false,null,null
+872,potion.fireresistance.long,Stretched Fire Resistant Brew,375,0,1000,1000,false,null,null
+873,potion.fireresistance.splash,Splash Fire Resistant Brew,375,0,1000,1000,false,null,null
+874,potion.fireresistance.long.splash,Stretched Splash Fire Resistant Brew,375,0,1000,1000,false,null,null
+875,potion.nightvision,Night Vision Brew,295,0,1000,1000,false,null,null
+876,potion.nightvision.long,Stretched Night Vision Brew,295,0,1000,1000,false,null,null
+877,potion.nightvision.splash,Splash Night Vision Brew,295,0,1000,1000,false,null,null
+878,potion.nightvision.long.splash,Stretched Splash Night Vision Brew,295,0,1000,1000,false,null,null
+879,potion.weakness,Weakening Brew,295,0,1000,1000,false,null,null
+880,potion.weakness.long,Stretched Weakening Brew,295,0,1000,1000,false,null,null
+881,potion.weakness.splash,Splash Weakening Brew,295,0,1000,1000,false,null,null
+882,potion.weakness.long.splash,Stretched Splash Weakening Brew,295,0,1000,1000,false,null,null
+883,potion.slowness,Lame Brew,295,0,1000,1000,false,null,null
+884,potion.slowness.long,Stretched Lame Brew,295,0,1000,1000,false,null,null
+885,potion.slowness.splash,Splash Lame Brew,295,0,1000,1000,false,null,null
+886,potion.slowness.long.splash,Stretched Splash Lame Brew,295,0,1000,1000,false,null,null
+887,potion.waterbreathing,Fishy Brew,295,0,1000,1000,false,null,null
+888,potion.waterbreathing.long,Stretched Fishy Brew,295,0,1000,1000,false,null,null
+889,potion.waterbreathing.splash,Splash Fishy Brew,295,0,1000,1000,false,null,null
+890,potion.waterbreathing.long.splash,Stretched Splash Fishy Brew,295,0,1000,1000,false,null,null
+891,potion.invisibility,Invisible Brew,295,0,1000,1000,false,null,null
+892,potion.invisibility.long,Stretched Invisible Brew,295,0,1000,1000,false,null,null
+893,potion.invisibility.splash,Splash Invisible Brew,295,0,1000,1000,false,null,null
+894,potion.invisibility.long.splash,Stretched Splash Invisible Brew,295,0,1000,1000,false,null,null
+895,potion.purpledrink,Purple Drink,275,0,1000,1000,false,null,null
+896,potion.grapejuice,Grape Juice,295,0,1000,1000,false,null,null
+897,potion.wine,Wine,295,0,1000,1000,false,null,null
+898,potion.vinegar,Vinegar,295,0,1000,1000,false,null,null
+899,potion.potatojuice,Potato Juice,295,0,1000,1000,false,null,null
+900,potion.vodka,Vodka,275,0,1000,1000,false,null,null
+901,potion.leninade,Leninade,275,0,1000,1000,false,null,null
+902,potion.mineralwater,Mineral Water,275,0,1000,1000,false,null,null
+903,potion.reedwater,Reed Water,295,0,1000,1000,false,null,null
+904,potion.rum,Rum,295,0,1000,1000,false,null,null
+905,potion.piratebrew,Pirate Brew,295,0,1000,1000,false,null,null
+906,potion.hopsjuice,Hops Juice,295,0,1000,1000,false,null,null
+907,potion.darkbeer,Dark Beer,275,0,1000,1000,false,null,null
+908,potion.dragonblood,Dragon Blood,375,0,1000,1000,false,null,null
+909,potion.wheatyjuice,Wheaty Juice,295,0,1000,1000,false,null,null
+910,potion.scotch,Scotch,275,0,1000,1000,false,null,null
+911,potion.glenmckenner,Glen McKenner,275,0,1000,1000,false,null,null
+912,potion.wheatyhopsjuice,Wheaty Hops Juice,295,0,1000,1000,false,null,null
+913,potion.beer,Beer,275,0,1000,1000,false,null,null
+914,potion.chillysauce,Chilly Sauce,375,0,1000,1000,false,null,null
+915,potion.hotsauce,Hot Sauce,380,0,1000,1000,false,null,null
+916,potion.diabolosauce,Diabolo Sauce,385,0,1000,1000,false,null,null
+917,potion.diablosauce,Diablo Sauce,390,0,1000,1000,false,null,null
+918,potion.diablosauce.strong,Old Man Snitches glitched Diablo Sauce,999,0,1000,1000,false,null,null
+919,potion.applejuice,Apple Juice,295,0,1000,1000,false,null,null
+920,potion.cider,Cider,295,0,1000,1000,false,null,null
+921,potion.goldenapplejuice,Golden Apple Juice,295,0,1000,1000,false,null,null
+922,potion.goldencider,Golden Cider,295,0,1000,1000,false,null,null
+923,potion.idunsapplejuice,Idun's Apple Juice,295,0,1000,1000,false,null,null
+924,potion.notchesbrew,Notches Brew,295,0,1000,1000,false,null,null
+925,potion.lemonjuice,Lemon Juice,295,0,1000,1000,false,null,null
+926,potion.limoncello,Limoncello,295,0,1000,1000,false,null,null
+927,potion.lemonade,Lemonade,275,0,1000,1000,false,null,null
+928,potion.alcopops,Alcopops,275,0,1000,1000,false,null,null
+929,potion.cavejohnsonsgrenadejuice,Cave Johnsons Grenade Juice,295,0,1000,1000,false,null,null
+930,potion.coffee,Coffee,295,0,1000,1000,false,null,null
+931,potion.sweetcoffee,Sweet Coffee,295,0,1000,1000,false,null,null
+932,potion.latte,Latte,295,0,1000,1000,false,null,null
+933,potion.sweetlatte,Sweet Latte,295,0,1000,1000,false,null,null
+934,potion.sweetjesuslatte,Sweet Jesus Latte,295,0,1000,1000,false,null,null
+935,potion.darkchocolatemilk,Dark Chocolate Milk,295,0,1000,1000,false,null,null
+936,potion.chocolatemilk,Chocolate Milk,295,0,1000,1000,false,null,null
+937,potion.tea,Tea,295,0,1000,1000,false,null,null
+938,potion.sweettea,Sweet Tea,295,0,1000,1000,false,null,null
+939,potion.icetea,Ice Tea,255,0,1000,1000,false,null,null
+940,liquid_sodium,Liquid Sodium,495,0,1000,1000,false,null,null
+941,entangled_neutronium,Entangled Neutronium Bose-Einstein Condensate,0,0,-100,200,false,null,null
+942,entangled_cosmicneutronium,Entangled Cosmic Neutronium Bose-Einstein Condensate,0,0,-100,200,false,null,null
+943,entangled_bedrockium,Entangled Bedrockium Bose-Einstein Condensate,0,0,-100,200,false,null,null
+944,entangled_chromaticglass,Entangled Chromatic Glass Bose-Einstein Condensate,0,0,-100,200,false,null,null
+945,entangled_celestialtungsten,Entangled Celestial Tungsten Bose-Einstein Condensate,0,0,-100,200,false,null,null
+946,entangled_infinity,Entangled Infinity Bose-Einstein Condensate,0,0,-100,200,false,null,null
+947,entangled_hypogen,Entangled Hypogen Bose-Einstein Condensate,0,0,-100,200,false,null,null
+948,entangled_transcendentmetal,Entangled Transcendent Metal Bose-Einstein Condensate,0,0,-100,200,false,null,null
+949,entangled_dimshiftedsuperfluid,Entangled Dimensionally Shifted Superfluid Bose-Einstein Condensate,0,0,-100,200,false,null,null
+950,entangled_phononmedium,Entangled Lossless Phonon Transfer Medium Bose-Einstein Condensate,0,0,-100,200,false,null,null
+951,entangled_quarkgluonplasma,Entangled Degenerate Quark Gluon Plasma Bose-Einstein Condensate,0,0,-100,200,false,null,null
+952,entangled_spacetime,Entangled SpaceTime Bose-Einstein Condensate,0,0,-100,200,false,null,null
+953,entangled_time,Entangled Tachyon Rich Bose-Einstein Condensate,0,0,-100,200,false,null,null
+954,entangled_space,Entangled Spatially Enlarged Bose-Einstein Condensate,0,0,-100,200,false,null,null
+955,entangled_cosmicsolder,Entangled Cosmic Solder Bose-Einstein Condensate,0,0,-100,200,false,null,null
+956,entangled_mhdcsm,Entangled MHDCSM Bose-Einstein Condensate,0,0,-100,200,false,null,null
+957,entangled_magmatter,Entangled MagMatter Bose-Einstein Condensate,0,0,-100,200,false,null,null
+958,entangled_universium,Entangled Universium Bose-Einstein Condensate,0,0,-100,200,false,null,null
+959,entangled_eternity,Entangled Eternity Bose-Einstein Condensate,0,0,-100,200,false,null,null
+960,lightlycrackednaquadahgas,Lightly Cracked Naquadah Gas,800,0,1000,1000,true,GoodGenerator:lightlyCrackedNaquadahGas,goodgenerator.blocks.myFluids.BaseFluid
+961,moderatelycrackednaquadahgas,Moderately Cracked Naquadah Gas,800,0,1000,1000,true,GoodGenerator:moderatelyCrackedNaquadahGas,goodgenerator.blocks.myFluids.BaseFluid
+962,heavilycrackednaquadahgas,Severely Cracked Naquadah Gas,800,0,1000,1000,true,GoodGenerator:heavilyCrackedNaquadahGas,goodgenerator.blocks.myFluids.BaseFluid
+963,lightlycrackedlightnaquadahfuel,Lightly Cracked Light Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:lightlyCrackedLightNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+964,moderatelycrackedlightnaquadahfuel,Moderately Cracked Light Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:moderatelyCrackedLightNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+965,heavilycrackedlightnaquadahfuel,Severely Cracked Light Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:heavilyCrackedLightNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+966,lightlycrackedheavynaquadahfuel,Lightly Cracked Heavy Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:lightlyCrackedHeavyNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+967,moderatelycrackedheavynaquadahfuel,Moderately Cracked Heavy Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:moderatelyCrackedHeavyNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+968,heavilycrackedheavynaquadahfuel,Severely Cracked Heavy Naquadah Fuel,1200,0,1000,1000,true,GoodGenerator:heavilyCrackedHeavyNaquadahFuel,goodgenerator.blocks.myFluids.BaseFluid
+969,lightlycrackednaquadahasphalt,Lightly Cracked Naquadah Asphalt,1800,0,20000,20000,true,GoodGenerator:lightlyCrackedNaquadahAsphalt,goodgenerator.blocks.myFluids.BaseFluid
+970,moderatelycrackednaquadahasphalt,Moderately Cracked Naquadah Asphalt,1800,0,20000,20000,true,GoodGenerator:moderatelyCrackedNaquadahAsphalt,goodgenerator.blocks.myFluids.BaseFluid
+971,heavilycrackednaquadahasphalt,Severely Cracked Naquadah Asphalt,1800,0,20000,20000,true,GoodGenerator:heavilyCrackedNaquadahAsphalt,goodgenerator.blocks.myFluids.BaseFluid
+972,combustionpromotor,Combustion Promoter,300,0,1000,1000,true,GoodGenerator:combustionPromotor,goodgenerator.blocks.myFluids.BaseFluid
+973,fluid.coaltar,Coal Tar,450,0,1000,1000,true,GoodGenerator:coalTar,goodgenerator.blocks.myFluids.BaseFluid
+974,supercriticalsteam,Supercritical Steam,648,0,1000,1000,true,GoodGenerator:supercriticalSteam,goodgenerator.blocks.myFluids.BaseFluid
+975,xpjuice,Liquid XP,300,10,800,1500,false,null,null
+976,neon,Neon,25,15,-10000,10,false,null,null
+977,plasma.neon,Neon Plasma,10000,15,-10000,10,false,null,null
+978,molten.germanium,Molten Germanium,1210,0,1000,1000,false,null,null
+979,plasma.germanium,Germanium Plasma,10000,15,-10000,10,false,null,null
+980,molten.selenium,Molten Selenium,490,0,1000,1000,false,null,null
+981,plasma.selenium,Selenium Plasma,10000,15,-10000,10,false,null,null
+982,molten.bromine,Bromine,265,0,1000,10000,false,null,null
+983,plasma.bromine,Bromine Plasma,10000,15,-10000,10,false,null,null
+984,krypton,Krypton,115,15,-10000,10,false,null,null
+985,plasma.krypton,Krypton Plasma,10000,15,-10000,10,false,null,null
+986,molten.zirconium,Molten Zirconium,2130,0,1000,1000,false,null,null
+987,plasma.zirconium,Zirconium Plasma,10000,15,-10000,10,false,null,null
+988,molten.ruthenium,Molten Ruthenium,2525,0,1000,1000,false,null,null
+989,plasma.ruthenium,Ruthenium Plasma,10000,15,-10000,10,false,null,null
+990,molten.rhodium,Molten Rhodium,2240,0,1000,1000,false,null,null
+991,plasma.rhodium,Rhodium Plasma,10000,15,-10000,10,false,null,null
+992,molten.technetium,Molten Technetium,2475,0,1000,1000,false,null,null
+993,plasma.technetium,Technetium Plasma,10000,15,-10000,10,false,null,null
+994,molten.neptunium,Molten Neptunium,915,0,1000,1000,false,null,null
+995,plasma.neptunium,Neptunium Plasma,10000,15,-10000,10,false,null,null
+996,molten.iodine,Molten Iodine,385,0,1000,1000,false,null,null
+997,plasma.iodine,Iodine Plasma,10000,15,-10000,10,false,null,null
+998,xenon,Xenon,160,15,-10000,10,false,null,null
+999,plasma.xenon,Xenon Plasma,10000,15,-10000,10,false,null,null
+1000,molten.hafnium,Molten Hafnium,2425,0,1000,1000,false,null,null
+1001,plasma.hafnium,Hafnium Plasma,10000,15,-10000,10,false,null,null
+1002,molten.rhenium,Molten Rhenium,3455,0,1000,1000,false,null,null
+1003,plasma.rhenium,Rhenium Plasma,10000,15,-10000,10,false,null,null
+1004,molten.thallium,Molten Thallium,575,0,1000,1000,false,null,null
+1005,plasma.thallium,Thallium Plasma,10000,15,-10000,10,false,null,null
+1006,molten.polonium,Molten Polonium,525,0,1000,1000,false,null,null
+1007,plasma.polonium,Polonium Plasma,10000,15,-10000,10,false,null,null
+1008,molten.radium,Molten Radium,975,0,1000,1000,false,null,null
+1009,plasma.radium,Radium Plasma,10000,15,-10000,10,false,null,null
+1010,molten.protactinium,Molten Protactinium,1840,0,1000,1000,false,null,null
+1011,plasma.protactinium,Protactinium Plasma,10000,15,-10000,10,false,null,null
+1012,molten.curium,Molten Curium,1615,0,1000,1000,false,null,null
+1013,plasma.curium,Curium Plasma,10000,15,-10000,10,false,null,null
+1014,molten.californium,Molten Californium,1170,0,1000,1000,false,null,null
+1015,plasma.californium,Californium Plasma,10000,15,-10000,10,false,null,null
+1016,molten.fermium,Fermium,1800,0,1000,10000,false,null,null
+1017,plasma.fermium,Fermium Plasma,10000,15,-10000,10,false,null,null
+1018,molten.lithium7,Molten Lithium 7,725,0,1000,1000,false,null,null
+1019,molten.uranium232,Molten Uranium 232,1405,0,1000,1000,false,null,null
+1020,plasma.uranium232,Uranium 232 Plasma,10000,15,-10000,10,false,null,null
+1021,molten.uranium233,Molten Uranium 233,1405,0,1000,1000,false,null,null
+1022,plasma.uranium233,Uranium 233 Plasma,10000,15,-10000,10,false,null,null
+1023,molten.thorium232,Molten Thorium 232,2390,0,1000,1000,false,null,null
+1024,plasma.thorium232,Thorium 232 Plasma,10000,15,-10000,10,false,null,null
+1025,molten.plutonium238,Molten Plutonium-238,1185,0,1000,1000,false,null,null
+1026,plasma.plutonium238,Plutonium-238 Plasma,10000,15,-10000,10,false,null,null
+1027,molten.energycrystal,Molten Energy Crystal,4935,0,1000,1000,false,null,null
+1028,molten.bloodsteel,Molten Blood Steel,2775,0,1000,1000,false,null,null
+1029,molten.staballoy,Molten Staballoy,3725,0,1000,1000,false,null,null
+1030,molten.tantalloy60,Molten Tantalloy-60,3300,0,1000,1000,false,null,null
+1031,molten.tantalloy61,Molten Tantalloy-61,3305,0,1000,1000,false,null,null
+1032,molten.tumbaga,Molten Tumbaga,1575,0,1000,1000,false,null,null
+1033,molten.potin,Molten Potin,1575,0,1000,1000,false,null,null
+1034,molten.inconel625,Molten Inconel-625,2700,0,1000,1000,false,null,null
+1035,molten.inconel690,Molten Inconel-690,3700,0,1000,1000,false,null,null
+1036,molten.inconel792,Molten Inconel-792,3700,0,1000,1000,false,null,null
+1037,molten.nitinol60,Molten Nitinol 60,5925,0,1000,1000,false,null,null
+1038,molten.zeron100,Molten Zeron-100,6375,0,1000,1000,false,null,null
+1039,molten.maragingsteel250,Molten Maraging Steel 250,2685,0,1000,1000,false,null,null
+1040,molten.maragingsteel300,Molten Maraging Steel 300,2685,0,1000,1000,false,null,null
+1041,molten.maragingsteel350,Molten Maraging Steel 350,2685,0,1000,1000,false,null,null
+1042,molten.watertightsteel,Molten Watertight Steel,2945,0,1000,1000,false,null,null
+1043,molten.stellite,Molten Stellite,4585,0,1000,1000,false,null,null
+1044,molten.talonite,Molten Talonite,3725,0,1000,1000,false,null,null
+1045,molten.hastelloyw,Molten Hastelloy-W,3625,0,1000,1000,false,null,null
+1046,molten.hastelloyx,Molten Hastelloy-X,3625,0,1000,1000,false,null,null
+1047,molten.hastelloyn,Molten Hastelloy-N,4625,0,1000,1000,false,null,null
+1048,molten.hastelloyc276,Molten Hastelloy-C276,4625,0,1000,1000,false,null,null
+1049,molten.incoloy020,Molten Incoloy-020,3700,0,1000,1000,false,null,null
+1050,molten.incoloyds,Molten Incoloy-DS,3700,0,1000,1000,false,null,null
+1051,molten.incoloyma956,Molten Incoloy-MA956,4700,0,1000,1000,false,null,null
+1052,molten.tungstentitaniumcarbide,Molten Tungsten Titanium Carbide,4695,0,1000,1000,false,null,null
+1053,molten.siliconcarbide,Molten Silicon Carbide,1685,0,1000,1000,false,null,null
+1054,molten.tantalumcarbide,Molten Tantalum Carbide,3255,0,1000,1000,false,null,null
+1055,molten.zirconiumcarbide,Molten Zirconium Carbide,1830,0,1000,1000,false,null,null
+1056,molten.niobiumcarbide,Molten Niobium Carbide,2750,0,1000,1000,false,null,null
+1057,molten.arcanite,Molten Arcanite,5940,0,1000,1000,false,null,null
+1058,molten.grisium,Molten Grisium,4125,0,1000,1000,false,null,null
+1059,molten.eglinsteelbasecompound,Molten Eglin Steel Base Compound,2070,0,1000,1000,false,null,null
+1060,molten.eglinsteel,Molten Eglin Steel,1320,0,1000,1000,false,null,null
+1061,molten.hg1223,HG-1223,6630,0,1000,10000,false,null,null
+1062,molten.hs188a,Molten HS188-A,5145,0,1000,1000,false,null,null
+1063,molten.triniumtitaniumalloy,Molten Trinium Titanium Alloy,4025,0,1000,1000,false,null,null
+1064,molten.triniumnaquadahalloy,Molten Trinium Naquadah Alloy,4475,0,1000,1000,false,null,null
+1065,molten.triniumnaquadahcarbonite,Molten Trinium Naquadah Carbonite,6775,0,1000,1000,false,null,null
+1066,molten.arceusalloy2b,Molten Arceus Alloy 2B,7830,0,1000,1000,false,null,null
+1067,molten.koboldite,Molten Koboldite,2585,0,1000,1000,false,null,null
+1068,molten.helicopter,Molten HeLiCoPtEr,6035,0,1000,1000,false,null,null
+1069,molten.lafiumcompound,Molten Lafium Compound,6625,0,1000,1000,false,null,null
+1070,molten.cinobitea243,Molten Cinobite A243,7625,0,1000,1000,false,null,null
+1071,molten.pikyonium64b,Molten Pikyonium 64B,7125,0,1000,1000,false,null,null
+1072,molten.abyssalalloy,Molten Abyssal Alloy,9925,0,1000,1000,false,null,null
+1073,molten.laurenium,Molten Laurenium,7100,0,1000,1000,false,null,null
+1074,molten.botmium,Molten Botmium,8495,0,1000,1000,false,null,null
+1075,molten.titansteel,Molten Titansteel,8525,0,1000,1000,false,null,null
+1076,molten.octiron,Molten Octiron,9395,0,1000,1000,false,null,null
+1077,molten.blacktitanium,Molten Black Titanium,8035,0,1000,1000,false,null,null
+1078,molten.babbitalloy,Molten Babbit Alloy,540,0,1000,1000,false,null,null
+1079,molten.indalloy140,Molten Indalloy 140,5475,0,1000,1000,false,null,null
+1080,molten.quantum,Molten Quantum,10775,0,1000,1000,false,null,null
+1081,molten.celestialtungsten,Molten Celestial Tungsten,9170,0,1000,1000,false,null,null
+1082,plasma.celestialtungsten,Celestial Tungsten Plasma,10000,15,-10000,10,false,null,null
+1083,molten.astraltitanium,Molten Astral Titanium,9715,0,1000,1000,false,null,null
+1084,plasma.astraltitanium,Astral Titanium Plasma,10000,15,-10000,10,false,null,null
+1085,molten.chromaticglass,Molten Chromatic Glass,9475,0,1000,1000,false,null,null
+1086,plasma.chromaticglass,Chromatic Glass Plasma,10000,15,-10000,10,false,null,null
+1087,molten.advancednitinol,Molten Advanced Nitinol,8675,0,1000,1000,false,null,null
+1088,plasma.advancednitinol,Advanced Nitinol Plasma,10000,15,-10000,10,false,null,null
+1089,molten.hypogen,Molten Hypogen,10530,0,1000,1000,false,null,null
+1090,plasma.hypogen,Hypogen Plasma,10000,15,-10000,10,false,null,null
+1091,molten.rhugnor,Molten Rhugnor,9025,0,1000,1000,false,null,null
+1092,plasma.rhugnor,Rhugnor Plasma,10000,15,-10000,10,false,null,null
+1093,plasma.force,Force Plasma,10000,15,-10000,10,false,null,null
+1094,molten.blackmetal,Molten Black Metal,2625,0,1000,1000,false,null,null
+1095,molten.ancientgranite,Molten Ancient Granite,775,0,1000,1000,false,null,null
+1096,molten.runite,Molten Runite,7025,0,1000,1000,false,null,null
+1097,plasma.runite,Runite Plasma,10000,15,-10000,10,false,null,null
+1098,molten.dragonblood,Molten Dragonblood,10435,0,1000,1000,false,null,null
+1099,plasma.dragonblood,Dragonblood Plasma,10000,15,-10000,10,false,null,null
+1100,molten.potassiumnitrate,Molten Potassium Nitrate,425,0,1000,1000,false,null,null
+1101,molten.sodiumnitrate,Molten Sodium Nitrate,435,0,1000,1000,false,null,null
+1102,molten.solarsaltcold,Solar Salt (Cold),430,0,1000,10000,false,null,null
+1103,molten.solarsalthot,Solar Salt (Hot),1475,0,1000,10000,false,null,null
+1104,molten.strontiumoxide,Molten Strontium Oxide,825,0,1000,1000,false,null,null
+1105,molten.seleniumdioxide,Selenium Dioxide,410,0,1000,10000,false,null,null
+1106,molten.seleniousacid,Selenious Acid,340,0,1000,10000,false,null,null
+1107,hydrogencyanide,Hydrogen Cyanide,275,15,-10000,10,false,null,null
+1108,molten.wood'sglass,Molten Wood's Glass,1615,0,1000,1000,false,null,null
+1109,molten.ammonium,Ammonium,310,0,1000,10000,false,null,null
+1110,molten.hydrogenchloridemix,Hydrogen Chloride Mix,365,0,1000,10000,false,null,null
+1111,molten.strontiumhydroxide,Molten Strontium Hydroxide,645,0,1000,1000,false,null,null
+1112,molten.aceticanhydride,Acetic Anhydride,200,0,1000,10000,false,null,null
+1113,molten.chloroaceticacid,Chloroacetic Acid,335,0,1000,10000,false,null,null
+1114,molten.dichloroaceticacid,Dichloroacetic Acid,285,0,1000,10000,false,null,null
+1115,molten.trichloroaceticacid,Trichloroacetic Acid,330,0,1000,10000,false,null,null
+1116,molten.chloroaceticmixture,Chloroacetic Mixture,315,0,1000,10000,false,null,null
+1117,molten.sodiumcyanide,Molten Sodium Cyanide,835,0,1000,1000,false,null,null
+1118,molten.cyanoaceticacid,Molten Cyanoacetic Acid,340,0,1000,1000,false,null,null
+1119,molten.solidacidcatalystmixture,Solid Acid Catalyst Mixture,265,0,1000,10000,false,null,null
+1120,molten.copperiisulfate,Molten Copper(II) Sulfate,865,0,1000,1000,false,null,null
+1121,molten.copperiisulfatepentahydrate,Molten Copper(II) Sulfate Pentahydrate,865,0,1000,1000,false,null,null
+1122,molten.ethylcyanoacetate,Ethyl Cyanoacetate,250,0,1000,10000,false,null,null
+1123,molten.cyanoacrylatepolymer,Cyanoacrylate Polymer,250,0,1000,10000,false,null,null
+1124,molten.ethylcyanoacrylatesuperglue,Ethyl Cyanoacrylate (Super Glue),250,0,1000,10000,false,null,null
+1125,molten.mutatedlivingsolder,Mutated Living Solder,75,0,1000,10000,false,null,null
+1126,molten.fluoritef,Molten Fluorite (F),325,0,1000,1000,false,null,null
+1127,molten.thoriumtetrafluoride,Thorium Tetrafluoride,1355,0,1000,10000,false,null,null
+1128,molten.thoriumhexafluoride,Thorium Hexafluoride,1700,0,1000,10000,false,null,null
+1129,molten.uraniumtetrafluoride,Uranium Tetrafluoride,865,0,1000,10000,false,null,null
+1130,molten.uraniumhexafluoride,Uranium Hexafluoride,595,0,1000,10000,false,null,null
+1131,molten.berylliumfluoride,Beryllium Fluoride,1080,0,1000,10000,false,null,null
+1132,molten.lithiumfluoride,Lithium Fluoride,525,0,1000,10000,false,null,null
+1133,molten.ammoniumbifluoride,Ammonium Bifluoride,400,0,1000,10000,false,null,null
+1134,molten.berylliumhydroxide,Beryllium Hydroxide,815,0,1000,10000,false,null,null
+1135,molten.ammoniumtetrafluoroberyllate,Ammonium Tetrafluoroberyllate,555,0,1000,10000,false,null,null
+1136,neptuniumhexafluoride,Neptunium Hexafluoride,620,15,-10000,10,false,null,null
+1137,technetiumhexafluoride,Technetium Hexafluoride,1400,15,-10000,10,false,null,null
+1138,seleniumhexafluoride,Selenium Hexafluoride,410,15,-10000,10,false,null,null
+1139,molten.sodiumfluoride,Sodium Fluoride,485,0,1000,10000,false,null,null
+1140,molten.lithiumtetrafluoroberyllatelftb,Lithium Tetrafluoroberyllate (LFTB),840,0,1000,10000,false,null,null
+1141,molten.lftrfuel3,LFTR Fuel 3,840,0,1000,10000,false,null,null
+1142,molten.lftrfuel2,LFTR Fuel 2,925,0,1000,10000,false,null,null
+1143,molten.lftrfuel1,LFTR Fuel 1,865,0,1000,10000,false,null,null
+1144,molten.burntreactorfueli,Burnt Reactor Fuel I,1130,0,1000,10000,false,null,null
+1145,molten.burntreactorfuelii,Burnt Reactor Fuel II,1130,0,1000,10000,false,null,null
+1146,molten.uraniumdepletedmoltensaltusalt,Uranium Depleted Molten Salt (U Salt),1075,0,1000,10000,false,null,null
+1147,molten.heliumspargedusalt,Helium Sparged U Salt,1075,0,1000,10000,false,null,null
+1148,molten.phosphorousuraniumhexafluoridepuf6,Phosphorous Uranium Hexafluoride (P-UF6),505,0,1000,10000,false,null,null
+1149,molten.stablemoltensaltbase,Stable Molten Salt Base,800,0,1000,10000,false,null,null
+1150,molten.lftrfuelbase,LFTR Fuel Base,835,0,1000,10000,false,null,null
+1151,molten.thoriumdepletedmoltensalttsalt,Thorium Depleted Molten Salt (T Salt),940,0,1000,10000,false,null,null
+1152,molten.thoriumberylliumdepletedmoltensalttbsalt,Thorium-Beryllium Depleted Molten Salt (TB Salt),985,0,1000,10000,false,null,null
+1153,molten.fluorinespargedtsalt,Fluorine Sparged T Salt,940,0,1000,10000,false,null,null
+1154,molten.fluorinespargedtbsalt,Fluorine Sparged TB Salt,985,0,1000,10000,false,null,null
+1155,molten.fluorinateduraniumhexafluoridefuf6,Fluorinated Uranium Hexafluoride (F-UF6),460,0,1000,10000,false,null,null
+1156,zirconiumtetrafluoride,Zirconium Tetrafluoride,500,0,1000,1000,false,null,null
+1157,fluid.sludge,fluidBlockSludge,295,8,8196,3000,true,miscutils:miscutils_fluidBlockSludge,gtPlusPlus.core.block.general.fluids.BlockFluidSludge
+1158,mud.red.slurry,Red Mud Slurry,207,0,1000,1000,false,null,null
+1159,propionicacid,Propionic Acid,200,0,1000,1000,false,null,null
+1160,fermentation.base,Fermentation Base,200,0,1000,1000,false,null,null
+1161,ureamix,Urea Mix,200,0,1000,1000,false,null,null
+1162,liquidresin,Liquid Resin,200,0,1000,1000,false,null,null
+1163,butanol,Butanol,200,0,1000,1000,false,null,null
+1164,froth.zincflotation,Sphalerite Froth,207,0,1000,1000,false,null,null
+1165,froth.copperflotation,Chalcopyrite Froth,207,0,1000,1000,false,null,null
+1166,froth.nickelflotation,Nickel Froth,207,0,1000,1000,false,null,null
+1167,froth.platinumflotation,Platinum Froth,207,0,1000,1000,false,null,null
+1168,froth.pentlanditeflotation,Pentlandite Froth,207,0,1000,1000,false,null,null
+1169,froth.redstoneflotation,Redstone Froth,207,0,1000,1000,false,null,null
+1170,froth.spessartineflotation,Spessartine Froth,207,0,1000,1000,false,null,null
+1171,froth.grossularflotation,Grossular Froth,207,0,1000,1000,false,null,null
+1172,froth.almandineflotation,Almandine Froth,207,0,1000,1000,false,null,null
+1173,froth.pyropeflotation,Pyrope Froth,207,0,1000,1000,false,null,null
+1174,froth.monaziteflotation,Monazite Froth,207,0,1000,1000,false,null,null
+1175,froth.netherrackflotation,Netherrack Froth,207,0,1000,1000,false,null,null
+1176,pineoil,Pine Oil,207,0,1000,1000,false,null,null
+1177,fluid.coalgas,Coal Gas,500,0,1000,1000,false,null,null
+1178,fluid.ethylbenzene,Ethylbenzene,136,0,1000,1000,false,null,null
+1179,fluid.anthracene,Anthracene,340,0,1000,1000,false,null,null
+1180,fluid.coaltaroil,Coal Tar Oil,240,0,1000,1000,false,null,null
+1181,fluid.sulfuriccoaltaroil,Sulfuric Coal Tar Oil,240,0,1000,1000,false,null,null
+1182,fluid.naphthalene,Naphthalene,115,0,1000,1000,false,null,null
+1183,nitrobenzene,Nitrobenzene,278,0,1000,1000,false,null,null
+1184,aniline,Aniline,266,0,1000,1000,false,null,null
+1185,boricacid,Boric Acid,278,0,1000,1000,false,null,null
+1186,polyurethane,Polyurethane,350,0,1000,1000,false,null,null
+1187,cyclohexane,Cyclohexane,207,0,1000,1000,false,null,null
+1188,cyclohexanone,Cyclohexanone,207,0,1000,1000,false,null,null
+1189,cadaverine,Cadaverine,207,0,1000,1000,false,null,null
+1190,putrescine,Putrescine,207,0,1000,1000,false,null,null
+1191,fluid.2ethylanthraquinone,2-Ethylanthraquinone,415,0,1000,1000,false,null,null
+1192,fluid.2ethylanthrahydroquinone,2-Ethylanthrahydroquinone,415,0,1000,1000,false,null,null
+1193,fluid.hydrogenperoxide,Hydrogen Peroxide,150,0,1000,1000,false,null,null
+1194,fluid.lithiumperoxide,Lithium Peroxide,446,0,1000,1000,false,null,null
+1195,carbondisulfide,Carbon Disulfide,350,0,1000,1000,false,null,null
+1196,fluid.kerosene,Kerosene,233,0,1000,1000,false,null,null
+1197,fluid.rp1fuel,RP-1,500,0,1000,1000,false,null,null
+1198,fluid.nitrogentetroxide,Nitrogen Tetroxide,261,0,1000,1000,false,null,null
+1199,fluid.hydrazine,Hydrazine,275,0,1000,1000,false,null,null
+1200,fluid.monomethylhydrazine,Monomethylhydrazine,221,0,1000,1000,false,null,null
+1201,fluid.ammoniumnitrateslurry,Hydrated Ammonium Nitrate Slurry,450,0,1000,1000,false,null,null
+1202,fluid.liquidhydrogen,Liquid Hydrogen,14,0,1000,1000,false,null,null
+1203,fluid.formaldehyde,Formaldehyde,185,0,1000,1000,false,null,null
+1204,fluid.rocketfuelmixa,H8N4C2O4 Rocket Fuel,216,0,1000,1000,false,null,null
+1205,fluid.rocketfuelmixb,Rp-1 Rocket Fuel,250,0,1000,1000,false,null,null
+1206,fluid.rocketfuelmixc,CN3H7O3 Rocket Fuel,221,0,1000,1000,false,null,null
+1207,fluid.rocketfuelmixd,Dense Hydrazine Fuel Mixture,275,0,1000,1000,false,null,null
+1208,fluid.burntlifbef2thf4uf4,Burnt LiFBeF2ThF4UF4 Salt,545,0,1000,1000,false,null,null
+1209,fluid.burntlifbef2zrf4uf4,Burnt LiFBeF2ZrF4UF4 Salt,520,0,1000,1000,false,null,null
+1210,fluid.burntlifbef2zrf4u235,Burnt LiFBeF2ZrF4U235 Salt,533,0,1000,1000,false,null,null
+1211,fluid.impurelifbef2,Impure Molten Salt Base,533,0,1000,1000,false,null,null
+1212,nuclear.waste,Nuclear Waste,1000,0,1000,10000,false,null,null
+1213,fluid.geneticmutagen,Genetic Mutagen,12,0,1000,1000,false,null,null
+1214,cryotheum,Gelid Cryotheum,5,0,1000,1000,true,miscutils:FluidCryotheum,gtPlusPlus.xmod.thermalfoundation.block.TFBlockFluidCryotheum
+1215,pyrotheum,Blazing Pyrotheum,4000,0,1000,1000,true,miscutils:FluidPyrotheum,gtPlusPlus.xmod.thermalfoundation.block.TFBlockFluidPyrotheum
+1216,hydrofluoricacid,Industrial Strength Hydrofluoric Acid,120,0,1000,1000,false,null,null
+1217,sulfurousacid,Sulfurous Acid,75,0,1000,1000,false,null,null
+1218,sulfuricapatite,Sulfuric Apatite Mix,500,0,1000,1000,false,null,null
+1219,hydrogenchloride,Industrial Strength Hydrogen Chloride,75,0,1000,1000,false,null,null
+1220,sulfuriclithium,Sulfuric Lithium Mix,280,0,1000,1000,false,null,null
+1221,lithiumhydroxide,Lithium Hydroxide,500,0,1000,1000,false,null,null
+1222,fluid.raisinjuice,Raisin Juice,2,0,1000,1000,false,null,null
+1223,mobessence,Mob Essence,0,0,1000,1000,false,null,null
+1224,cropsnh.fertilizer,Fertilizer,300,0,1000,1000,false,null,null
+1225,cropsnh.enrichedfertilizer,Enriched Fertilizer,300,0,1000,1000,false,null,null
+1226,cropsnh:fwheat,Fermented Wheat,295,0,1125,1125,false,null,null
+1227,cropsnh:korn,Korn,295,0,1125,1125,false,null,null
+1228,cropsnh:dkorn,Doppelkorn,295,0,1125,1125,false,null,null
+1229,cropsnh:freed,Fermented Reedwater,295,0,1125,1125,false,null,null
+1230,cropsnh:swhine,Sugar Whine,295,0,1125,1125,false,null,null
+1231,cropsnh:mash,Mash,295,0,1125,1125,false,null,null
+1232,cropsnh:wash,Wash,295,0,1125,1125,false,null,null
+1233,cropsnh:ghp,Generic High Proof,295,0,1125,1125,false,null,null
+1234,cropsnh:jagi,Real Jägermeister!,295,0,1125,1125,false,null,null
+1235,cropsnh:njagi,Fake Jägermeister,295,0,1125,1125,false,null,null
+1236,liquidmethane,Liquid Methane,300,0,400,2500,true,GalaxySpace:liquidmethane,galaxyspace.core.block.BlockMethane
+1237,biofuel,Biofuel,300,0,600,2500,true,GalaxySpace:biofuel,galaxyspace.core.block.BlockBioFuel
+1238,unknowwater,Unknown Liquid,300,0,400,3000,true,GalaxySpace:unknowwater,galaxyspace.BarnardsSystem.planets.barnardaC.block.BarnardaCBlockUnknowWater
+1239,sludge,Sludge,300,2,1800,25000,true,ToxicEverglades:fluidSludge,gtPlusPlus.core.block.base.BlockBaseFluid
+1240,pressurized_water,Pressurized Water,300,0,1000,1000,false,null,null
+1241,moltenaeonsteel,Molten Aeon Steel,1300,15,3000,6000,true,tinkersdefense:moltenaeonsteel,gmail.Lance5057.liquids.moltenAeonsteelFluid
+1242,moltenqueensgold,Molten Queen's Gold,1300,15,3000,6000,true,tinkersdefense:moltenQueensGold,gmail.Lance5057.liquids.moltenQueensGoldFluid
+1243,moltendogbearium,Molten Dogbearium,1300,15,3000,6000,true,tinkersdefense:moltenDogbearium,gmail.Lance5057.liquids.moltenDogbeariumFluid
+1244,molten.bedrockiumingots,Molten Bedrockium Ingots,1300,0,3000,6000,false,null,null
+1245,molten.unstableingots,Molten Unstable Ingots,1300,0,3000,6000,false,null,null
+1246,oilgc,oilgc,300,0,800,1500,false,null,null
+1247,fuelgc,fuelgc,300,0,400,900,false,null,null
+1248,atmosphericgases,Atmospheric Gases,295,0,1,13,false,null,null
+1249,liquidargon,Liquid Argon,87,0,900,100,false,null,null
+1250,bacterialsludge,Bacterial Sludge,300,0,800,1500,true,GalacticraftMars:tile.sludge,micdoodle8.mods.galacticraft.planets.mars.blocks.BlockSludge
+1251,betterquesting.placeholder,Placeholder,300,0,1000,1000,false,null,null
+1252,fulvic acid,Fulvic Acid,300,0,1000,1000,false,null,null
+1253,heated fulvic acid,Heated Fulvic Acid,720,0,1000,1000,false,null,null
+1254,kerogen,Kerogen,300,0,1000,1000,false,null,null
+1255,fluorecentddna,Fluorescent DNA,300,0,1000,1000,false,null,null
+1256,enzymessollution,Enzyme Solution,300,0,1000,1000,false,null,null
+1257,penicillin,Penicillin,300,0,1000,1000,false,null,null
+1258,polymerase,Polymerase,300,0,1000,1000,false,null,null
+1259,saccharomycescerevisiaefluid,Common Yeast Fluid,300,0,1000,1000,false,null,null
+1260,saccharomycescerevisiaevarbayanusfluid,Wine Yeast Fluid,300,0,1000,1000,false,null,null
+1261,saccharomycescerevisiaevarcerevisiaefluid,Beer Yeast Fluid,300,0,1000,1000,false,null,null
+1262,escherichiakolifluid,eColi Bacteria Fluid,300,0,1000,1000,false,null,null
+1263,pseudomonasveroniifluid,Anaerobic Oil Bacteria Fluid,300,0,1000,1000,false,null,null
+1264,saccharomycesescherichiafluid,General Purpose Fermenting Bacteria Fluid,300,0,1000,1000,false,null,null
+1265,barnadafisarboriatorisfluid,Barnadafis Arboriatoris Fluid,300,0,1000,1000,false,null,null
+1266,tcetieisfucusserratusfluid,TCetiEis Fucus Serratus Fluid,300,0,1000,1000,false,null,null
+1267,binnibacteriafluid,Binni Bacteria Fluid,300,0,1000,1000,false,null,null
+1268,oganesson,Oganesson,300,0,-100,200,false,null,null
+1269,molten.calcium,Molten Calcium,1115,1,1000,1000,false,null,null
+1270,molten.bartimaeusnek,Molten BArTiMaEuSNeK,9001,15,1000,1000,false,null,null
+1271,platinum concentrate,Platinum Concentrate,300,0,1000,1000,false,null,null
+1272,aqua regia,Aqua Regia,300,0,1000,1000,false,null,null
+1273,ammonium chloride,Ammonium Chloride,300,0,1000,1000,false,null,null
+1274,palladium enriched ammonia,Palladium Enriched Ammonia,300,0,1000,1000,false,null,null
+1275,sodium formate,Sodium Formate,300,0,1000,1000,false,null,null
+1276,formic acid,Formic Acid,300,0,1000,1000,false,null,null
+1277,molten.potassium disulfate,Molten Potassium Disulfate,1123,1,1000,1000,false,null,null
+1278,rhodium sulfate,Rhodium Sulfate,300,0,-100,200,false,null,null
+1279,rhodium sulfate solution,Rhodium Sulfate Solution,300,0,1000,1000,false,null,null
+1280,calcium chloride,Calcium Chloride,300,0,1000,1000,false,null,null
+1281,ruthenium tetroxide,Ruthenium Tetroxide,313,0,1000,1000,false,null,null
+1282,hot ruthenium tetroxide solution,Hot Ruthenium Tetroxide Solution,700,0,1000,1000,false,null,null
+1283,ruthenium tetroxide solution,Ruthenium Tetroxide Solution,313,0,1000,1000,false,null,null
+1284,acidic osmium solution,Acidic Osmium Solution,300,0,1000,1000,false,null,null
+1285,osmium solution,Osmium Solution,300,0,1000,1000,false,null,null
+1286,acidic iridium solution,Acidic Iridium Solution,300,0,1000,1000,false,null,null
+1287,rhodium salt solution,Rhodium Salt Solution,300,0,1000,1000,false,null,null
+1288,rhodium filter cake solution,Rhodium Filter Cake Solution,300,0,1000,1000,false,null,null
+1289,molten.rhodium-plated palladium,Molten Rhodium-Plated Palladium,4500,15,1000,1000,false,null,null
+1290,molten.ruridit,Molten Ruridit,4500,15,1000,1000,false,null,null
+1291,molten.high durability compound steel,Molten High Durability Compound Steel,9000,15,1000,1000,false,null,null
+1292,molten.ademic steel,Molten Ademic Steel,1800,5,1000,1000,false,null,null
+1293,hexafluorosilicic acid,Hexafluorosilicic Acid,300,0,1000,1000,false,null,null
+1294,unformed fluorophlogopite,Unformed Fluorophlogopite,300,0,1000,1000,false,null,null
+1295,liquid helium,Liquid Helium,4,0,1000,1000,false,null,null
+1296,molten.tantalum hafnium carbide,Molten Tantalum Hafnium Carbide,4263,15,1000,1000,false,null,null
+1297,molten.magnesia,Molten Magnesia,488,0,1000,1000,false,null,null
+1298,uranium based liquid fuel,Uranium Based Liquid Fuel,300,0,1000,1000,false,null,null
+1299,uranium based liquid fuel (excited state),Uranium Based Liquid Fuel (Excited State),300,0,1000,1000,false,null,null
+1300,uranium based liquid fuel (depleted),Uranium Based Liquid Fuel (Depleted),300,0,1000,1000,false,null,null
+1301,thorium based liquid fuel,Thorium Based Liquid Fuel,300,0,1000,1000,false,null,null
+1302,thorium based liquid fuel (excited state),Thorium Based Liquid Fuel (Excited State),300,0,1000,1000,false,null,null
+1303,thorium based liquid fuel (depleted),Thorium Based Liquid Fuel (Depleted),300,0,1000,1000,false,null,null
+1304,plutonium based liquid fuel,Plutonium Based Liquid Fuel,300,0,1000,1000,false,null,null
+1305,plutonium based liquid fuel (excited state),Plutonium Based Liquid Fuel (Excited State),300,0,1000,1000,false,null,null
+1306,plutonium based liquid fuel (depleted),Plutonium Based Liquid Fuel (Depleted),300,0,1000,1000,false,null,null
+1307,oxalic acid,Oxalic Acid,300,0,1000,1000,false,null,null
+1308,thorium nitrate,Thorium Nitrate,300,0,1000,1000,false,null,null
+1309,thorium tetrachloride,Thorium Tetrachloride,300,0,1000,1000,false,null,null
+1310,thorium tetrafluoride,Thorium Tetrafluoride,300,0,1000,1000,false,null,null
+1311,thorium-232 tetrafluoride,Thorium-232 Tetrafluoride,300,0,1000,1000,false,null,null
+1312,molten.orundum,Molten Orundum,1123,1,1000,1000,false,null,null
+1313,molten.atomic separation catalyst,Molten Atomic Separation Catalyst,5000,15,1000,1000,false,null,null
+1314,molten.extremely unstable naquadah,Molten Extremely Unstable Naquadah,7000,15,1000,1000,false,null,null
+1315,light naquadah fuel,Light Naquadah Fuel,300,0,1000,1000,false,null,null
+1316,heavy naquadah fuel,Heavy Naquadah Fuel,300,0,1000,1000,false,null,null
+1317,naquadah gas,Naquadah Gas,300,0,-100,200,false,null,null
+1318,naquadah asphalt,Naquadah Asphalt,300,0,1000,1000,false,null,null
+1319,ether,Ether,300,0,1000,1000,false,null,null
+1320,antimony trichloride solution,Antimony Trichloride Solution,300,0,1000,1000,false,null,null
+1321,antimony pentachloride solution,Antimony Pentachloride Solution,300,0,1000,1000,false,null,null
+1322,antimony pentachloride,Antimony Pentachloride,300,0,1000,1000,false,null,null
+1323,antimony pentafluoride,Antimony Pentafluoride,300,0,1000,1000,false,null,null
+1324,fluoroantimonic acid,Fluoroantimonic Acid,300,0,1000,1000,false,null,null
+1325,acid naquadah emulsion,Acid Naquadah Emulsion,300,0,1000,1000,false,null,null
+1326,naquadah emulsion,Naquadah Emulsion,300,0,1000,1000,false,null,null
+1327,naquadah solution,Naquadah Solution,300,0,1000,1000,false,null,null
+1328,naquadah based liquid fuel mki,Naquadah Based Liquid Fuel MkI,300,0,1000,1000,false,null,null
+1329,naquadah based liquid fuel mki (depleted),Naquadah Based Liquid Fuel MkI (Depleted),300,0,1000,1000,false,null,null
+1330,naquadah based liquid fuel mkii,Naquadah Based Liquid Fuel MkII,300,0,1000,1000,false,null,null
+1331,naquadah based liquid fuel mkii (depleted),Naquadah Based Liquid Fuel MkII (Depleted),300,0,1000,1000,false,null,null
+1332,naquadah based liquid fuel mkiii,Naquadah Based Liquid Fuel MkIII,300,0,1000,1000,false,null,null
+1333,naquadah based liquid fuel mkiii (depleted),Naquadah Based Liquid Fuel MkIII (Depleted),300,0,1000,1000,false,null,null
+1334,naquadah based liquid fuel mkiv,Naquadah Based Liquid Fuel MkIV,300,0,1000,1000,false,null,null
+1335,naquadah based liquid fuel mkiv (depleted),Naquadah Based Liquid Fuel MkIV (Depleted),300,0,1000,1000,false,null,null
+1336,naquadah based liquid fuel mkv,Naquadah Based Liquid Fuel MkV,300,0,1000,1000,false,null,null
+1337,naquadah based liquid fuel mkv (depleted),Naquadah Based Liquid Fuel MkV (Depleted),300,0,1000,1000,false,null,null
+1338,naquadah based liquid fuel mkvi,Naquadah Based Liquid Fuel MkVI,300,0,1000,1000,false,null,null
+1339,naquadah based liquid fuel mkvi (depleted),Naquadah Based Liquid Fuel MkVI (Depleted),300,0,1000,1000,false,null,null
+1340,molten.zn-th alloy,Molten Zn-Th Alloy,1123,1,1000,1000,false,null,null
+1341,low quality naquadah emulsion,Low Quality Naquadah Emulsion,300,0,1000,1000,false,null,null
+1342,low quality naquadah solution,Low Quality Naquadah Solution,300,0,1000,1000,false,null,null
+1343,2-ethyl-1-hexanol,2-Ethyl-1-Hexanol,300,0,1000,1000,false,null,null
+1344,p-507,P-507,300,0,1000,1000,false,null,null
+1345,naquadah-adamantium solution,Naquadah-Adamantium Solution,300,0,1000,1000,false,null,null
+1346,naquadah-rich solution,Naquadah-Rich Solution,300,0,1000,1000,false,null,null
+1347,fluorine-rich waste liquid,Fluorine-Rich Waste Liquid,300,0,1000,1000,false,null,null
+1348,waste liquid,Waste Liquid,300,0,1000,1000,false,null,null
+1349,enriched-naquadah-rich solution,Enriched-Naquadah-Rich Solution,300,0,1000,1000,false,null,null
+1350,naquadria-rich solution,Naquadria-Rich Solution,300,0,1000,1000,false,null,null
+1351,low quality naquadria sulphate,Low Quality Naquadria Sulphate,300,0,1000,1000,false,null,null
+1352,naquadah goo,Naquadah Goo,300,0,1000,1000,false,null,null
+1353,enriched naquadah goo,Enriched Naquadah Goo,300,0,1000,1000,false,null,null
+1354,naquadria goo,Naquadria Goo,300,0,1000,1000,false,null,null
+1355,molten.zircaloy-4,Molten Zircaloy-4,2800,11,1000,1000,false,null,null
+1356,molten.zircaloy-2,Molten Zircaloy-2,2800,11,1000,1000,false,null,null
+1357,molten.incoloy-903,Molten Incoloy-903,3700,15,1000,1000,false,null,null
+1358,molten.adamantium alloy,Molten Adamantium Alloy,5500,15,1000,1000,false,null,null
+1359,ethanol gasoline,Ethanol Gasoline,300,0,1000,1000,false,null,null
+1360,cyclopentadiene,Cyclopentadiene,300,0,1000,1000,false,null,null
+1361,iron ii chloride,Iron II Chloride,300,0,1000,1000,false,null,null
+1362,diethylamine,Diethylamine,300,0,1000,1000,false,null,null
+1363,impure ferrocene mixture,Impure Ferrocene Mixture,300,0,1000,1000,false,null,null
+1364,ferrocene solution,Ferrocene Solution,300,0,1000,1000,false,null,null
+1365,ferrocene waste,Ferrocene Waste,300,0,1000,1000,false,null,null
+1366,jet fuel no.3,Jet Fuel No.3,300,0,1000,1000,false,null,null
+1367,jet fuel a,Jet Fuel A,300,0,1000,1000,false,null,null
+1368,molten.mar-m200 steel,Molten MAR-M200 Steel,5000,15,1000,1000,false,null,null
+1369,molten.mar-ce-m200 steel,Molten MAR-Ce-M200 Steel,5000,15,1000,1000,false,null,null
+1370,molten.lithium chloride,Molten Lithium Chloride,1123,1,1000,1000,false,null,null
+1371,molten.signalium,Molten Signalium,4000,15,1000,1000,false,null,null
+1372,molten.lumiium,Molten Lumiium,4000,15,1000,1000,false,null,null
+1373,molten.artherium-sn,Molten Artherium-Sn,6500,15,1000,1000,false,null,null
+1374,molten.tanmolyium beta-c,Molten Tanmolyium Beta-C,5300,15,1000,1000,false,null,null
+1375,molten.dalisenite,Molten Dalisenite,8700,15,1000,1000,false,null,null
+1376,molten.hikarium,Molten Hikarium,5400,15,1000,1000,false,null,null
+1377,molten.tairitsu,Molten Tairitsu,7400,15,1000,1000,false,null,null
+1378,antimony pentafluoride solution,Antimony Pentafluoride Solution,300,0,1000,1000,false,null,null
+1379,molten.precious metals alloy,Molten Precious Metals Alloy,10000,15,1000,1000,false,null,null
+1380,molten.enriched naquadah alloy,Molten Enriched Naquadah Alloy,11000,15,1000,1000,false,null,null
+1381,molten.metastable oganesson,Molten Metastable Oganesson,11000,15,1000,1000,false,null,null
+1382,molten.shirabon,Molten Shirabon,13000,15,1000,1000,false,null,null
+1383,hafnium tetrachloride solution,Hafnium Tetrachloride Solution,300,0,1000,1000,false,null,null
+1384,zirconium tetrachloride solution,Zirconium Tetrachloride Solution,300,0,1000,1000,false,null,null
+1385,iodine,Iodine,484,0,-100,200,false,null,null
+1386,muddy monazite rare earth solution,Muddy Monazite Rare Earth Solution,300,0,1000,1000,false,null,null
+1387,diluted monazite rare earth mud,Diluted Monazite Rare Earth Mud,300,0,1000,1000,false,null,null
+1388,diluted monazite sulfate,Diluted Monazite Sulfate,300,0,1000,1000,false,null,null
+1389,nitrogenated monazite rare earth concentrate,Nitrogenated Monazite Rare Earth Concentrate,300,0,1000,1000,false,null,null
+1390,nitric monazite leached concentrate,Nitric Monazite Leached Concentrate,300,0,1000,1000,false,null,null
+1391,ammonium nitrate solution,Ammonium Nitrate Solution,300,0,1000,1000,false,null,null
+1392,seaweed concentrate,Seaweed Concentrate,300,0,1000,1000,false,null,null
+1393,potassium permanganate solution,Potassium Permanganate Solution,300,0,1000,1000,false,null,null
+1394,seaweed byproducts,Seaweed Byproducts,300,0,1000,1000,false,null,null
+1395,nitric-leached monazite mixture,Nitric-Leached Monazite Mixture,300,0,1000,1000,false,null,null
+1396,muddy bastnasite rare earth solution,Muddy Bastnasite Rare Earth Solution,300,0,1000,1000,false,null,null
+1397,sodiumfluorosilicate,Sodiumfluorosilicate,300,0,1000,1000,false,null,null
+1398,steam-cracked bastnasite mud,Steam-Cracked Bastnasite Mud,300,0,1000,1000,false,null,null
+1399,conditioned bastnasite mud,Conditioned Bastnasite Mud,300,0,1000,1000,false,null,null
+1400,diluted bastnasite mud,Diluted Bastnasite Mud,300,0,1000,1000,false,null,null
+1401,filtered bastnasite mud,Filtered Bastnasite Mud,300,0,1000,1000,false,null,null
+1402,nitrogenated bastnasite rarer earth oxides,Nitrogenated Bastnasite Rarer Earth Oxides,300,0,1000,1000,false,null,null
+1403,bastnasite rarer earth oxide suspension,Bastnasite Rarer Earth Oxide Suspension,300,0,1000,1000,false,null,null
+1404,calcium fluoride,Calcium Fluoride,300,0,1000,1000,false,null,null
+1405,"1,4-butanediol","1,4-Butanediol",300,0,1000,1000,false,null,null
+1406,dinitrotoluene,Dinitrotoluene,300,0,1000,1000,false,null,null
+1407,diaminotoluene,Diaminotoluene,300,0,1000,1000,false,null,null
+1408,molten.potassium chlorate,Molten Potassium Chlorate,1123,1,1000,1000,false,null,null
+1409,diluted acetone,Diluted Acetone,300,0,1000,1000,false,null,null
+1410,muddy samarium rare earth solution,Muddy Samarium Rare Earth Solution,300,0,1000,1000,false,null,null
+1411,samarium rare earth mud,Samarium Rare Earth Mud,300,0,1000,1000,false,null,null
+1412,diluted samarium rare earth solution,Diluted Samarium Rare Earth Solution,300,0,1000,1000,false,null,null
+1413,molten.samarium(iii)-chloride,Molten Samarium(III)-Chloride,1123,1,1000,1000,false,null,null
+1414,chlorinated rare earth concentrate,Chlorinated Rare Earth Concentrate,300,0,1000,1000,false,null,null
+1415,chlorinated rare earth enriched solution,Chlorinated Rare Earth Enriched Solution,300,0,1000,1000,false,null,null
+1416,chlorinated rare earth diluted solution,Chlorinated Rare Earth Diluted Solution,300,0,1000,1000,false,null,null
+1417,lanthanum extracting nano resin,Lanthanum Extracting Nano Resin,300,0,1000,1000,false,null,null
+1418,filled lanthanum extracting nano resin,Filled Lanthanum Extracting Nano Resin,300,0,1000,1000,false,null,null
+1419,praseodymium extracting nano resin,Praseodymium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1420,filled praseodymium extracting nano resin,Filled Praseodymium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1421,cerium extracting nano resin,Cerium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1422,filled cerium extracting nano resin,Filled Cerium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1423,neodymium extracting nano resin,Neodymium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1424,filled neodymium extracting nano resin,Filled Neodymium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1425,samarium extracting nano resin,Samarium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1426,filled samarium extracting nano resin,Filled Samarium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1427,europium extracting nano resin,Europium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1428,filled europium extracting nano resin,Filled Europium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1429,gadolinium extracting nano resin,Gadolinium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1430,filled gadolinium extracting nano resin,Filled Gadolinium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1431,terbium extracting nano resin,Terbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1432,filled terbium extracting nano resin,Filled Terbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1433,dysprosium extracting nano resin,Dysprosium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1434,filled dysprosium extracting nano resin,Filled Dysprosium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1435,holmium extracting nano resin,Holmium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1436,filled holmium extracting nano resin,Filled Holmium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1437,erbium extracting nano resin,Erbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1438,filled erbium extracting nano resin,Filled Erbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1439,thulium extracting nano resin,Thulium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1440,filled thulium extracting nano resin,Filled Thulium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1441,ytterbium extracting nano resin,Ytterbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1442,filled ytterbium extracting nano resin,Filled Ytterbium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1443,lutetium extracting nano resin,Lutetium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1444,filled lutetium extracting nano resin,Filled Lutetium Extracting Nano Resin,300,0,1000,1000,false,null,null
+1445,lanthanum chloride concentrate,Lanthanum Chloride Concentrate,300,0,1000,1000,false,null,null
+1446,praseodymium chloride concentrate,Praseodymium Chloride Concentrate,300,0,1000,1000,false,null,null
+1447,cerium chloride concentrate,Cerium Chloride Concentrate,300,0,1000,1000,false,null,null
+1448,neodymium chloride concentrate,Neodymium Chloride Concentrate,300,0,1000,1000,false,null,null
+1449,promethium chloride concentrate,Promethium Chloride Concentrate,300,0,1000,1000,false,null,null
+1450,samarium chloride concentrate,Samarium Chloride Concentrate,300,0,1000,1000,false,null,null
+1451,europium chloride concentrate,Europium Chloride Concentrate,300,0,1000,1000,false,null,null
+1452,gadolinium chloride concentrate,Gadolinium Chloride Concentrate,300,0,1000,1000,false,null,null
+1453,terbium chloride concentrate,Terbium Chloride Concentrate,300,0,1000,1000,false,null,null
+1454,dysprosium chloride concentrate,Dysprosium Chloride Concentrate,300,0,1000,1000,false,null,null
+1455,holmium chloride concentrate,Holmium Chloride Concentrate,300,0,1000,1000,false,null,null
+1456,erbium chloride concentrate,Erbium Chloride Concentrate,300,0,1000,1000,false,null,null
+1457,thulium chloride concentrate,Thulium Chloride Concentrate,300,0,1000,1000,false,null,null
+1458,ytterbium chloride concentrate,Ytterbium Chloride Concentrate,300,0,1000,1000,false,null,null
+1459,lutetium chloride concentrate,Lutetium Chloride Concentrate,300,0,1000,1000,false,null,null
+1460,molten.cerium-doped lutetium aluminium oxygen blend,Molten Cerium-doped Lutetium Aluminium Oxygen Blend,1123,1,1000,1000,false,null,null
+1461,fluoroform,Fluoroform,300,0,1000,1000,false,null,null
+1462,reactive-ion etching mixture,Reactive-Ion Etching Mixture,300,0,1000,1000,false,null,null
+1463,boron trichloride,Boron Trichloride,300,0,1000,1000,false,null,null
+1464,silane-nitrogen plasma mixture,Silane-Nitrogen Plasma Mixture,300,0,1000,1000,false,null,null
+1465,hot super coolant,Hot Super Coolant,300,0,1000,1000,false,null,null
+1466,sodium tungstate,Sodium Tungstate,300,0,1000,1000,false,null,null
+1467,phosgene,Phosgene,300,0,1000,1000,false,null,null
+1468,nitromethane,Nitromethane,300,0,1000,1000,false,null,null
+1469,solution.bluevitriol,Blue Vitriol Water Solution,295,0,1000,1000,false,null,null
+1470,solution.nickelsulfate,Nickel Sulfate Water Solution,295,0,1000,1000,false,null,null
+1471,solution.greenvitriol,Green Vitriol Water Solution,295,0,1000,1000,false,null,null
+1472,indiumconcentrate,Indium Concentrate,295,0,1000,1000,false,null,null
+1473,leadzincsolution,Lead-Zinc Solution,295,0,1000,1000,false,null,null
+1474,molten.blood_infused_iron,Molten Blood Infused Iron,1400,0,3000,6000,false,null,null
+1475,molten.brine,Brine,485,0,1000,10000,false,null,null
